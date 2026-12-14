@@ -37,7 +37,7 @@
     var scenes = [
       { dir: "3d-explainer", style: "3D Explainer", prompt: "Make a Short about what a blood clot does inside a vein", file: "videos/blood-clot.mp4", clip: "explainer-blood", cap: "What a clot does in a vein, 3D Explainer" },
       { dir: "roblox-stories", style: "Roblox Stories", prompt: "Make a Short: a door appears on your 13th birthday", file: "videos/birthday-door.mp4", clip: "roblox-x-door", cap: "The Door on Your 13th Birthday, Roblox Stories" },
-      { dir: "ps1-style", style: "PS1 style", prompt: "Make a Short: a casino dealer's confession", file: "videos/dealer-confession.mp4", clip: "ps1-casino", cap: "The dealer's confession, PS1 style" }
+      { dir: "ps1-style", style: "PS1", prompt: "Make a Short: a casino dealer's confession", file: "videos/dealer-confession.mp4", clip: "ps1-casino", cap: "The dealer's confession, PS1 style" }
     ];
     var q = function (s) { return stage.querySelector(s); };
     var dirEl = q("[data-dir]"), promptEl = q("[data-prompt]"), l1 = q("[data-l1]"), barEl = q("[data-bar]"),
