@@ -272,6 +272,18 @@ ul,ol{margin:0;padding:0;list-style:none}
   .panel__vid{max-width:240px}
   .steps{grid-template-columns:1fr}
   .beats{grid-template-columns:1fr;row-gap:44px}
+  .versus{min-width:0}
+  .versus thead{display:none}
+  .versus tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
+  .versus th,.versus td{display:block;width:auto!important;padding:0;border:0}
+  .versus tbody th{margin-bottom:8px}
+  .versus tbody td{font-size:15px;margin-top:4px}
+  .versus tbody td::before{display:block;font-size:13px;font-weight:600;color:var(--ink-3)}
+  .versus tbody td:nth-of-type(1)::before{content:"By hand"}
+  .versus tbody td:nth-of-type(2)::before{content:"With Reelsmith";color:var(--signal)}
+  .earn{min-width:0;font-size:15px}
+  .earn td:nth-child(2){width:auto}
+  .earn__bar{display:block;margin:0 0 6px;width:calc(var(--w) * .9)}
   .buybar{display:flex;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:50;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 16px;background:var(--ink);color:var(--paper);border-radius:12px;font-size:14px}
   .buybar strong{font-size:17px}
   .js .buybar{transform:translateY(160%);transition:transform .35s var(--ease)}
