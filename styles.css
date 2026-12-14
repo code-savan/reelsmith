@@ -244,7 +244,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .vs__side--without{background:var(--surface);color:var(--ink-2)}
 .vs__side--without h3{color:var(--ink-2)}
 .vs__chores{counter-reset:c;display:flex;flex-direction:column;gap:8px}
-.vs__chores li{counter-increment:c;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;background:var(--paper);font-size:15.5px;text-decoration:line-through;text-decoration-color:rgba(22,24,27,.25)}
+.vs__chores li{counter-increment:c;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;background:var(--paper);font-size:15.5px}
 .vs__chores li::before{content:counter(c);flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--line);font:600 12px/1 var(--f-body);color:var(--ink-2)}
 .vs__foot{font-size:15px;color:var(--ink-3);margin-top:auto}
 .vs__side--with{background:var(--ink);color:var(--paper)}
