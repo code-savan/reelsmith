@@ -43,7 +43,7 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.02em;margin:0}
 .nav{position:sticky;top:0;z-index:50;background:rgba(11,11,13,.78);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
 .nav__inner{display:flex;align-items:center;justify-content:space-between;height:62px;gap:20px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;letter-spacing:-.01em}
-.brand img{border-radius:7px}
+.brand__mark{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:linear-gradient(180deg,#ffc266,var(--accent));color:#1b1206;font-weight:800;font-size:16px;letter-spacing:0}
 .nav__links{display:none;gap:26px;font-size:15px}
 .nav__links a{text-decoration:none;color:var(--muted)}
 .nav__links a:hover{color:var(--text)}
