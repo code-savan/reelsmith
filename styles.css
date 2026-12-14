@@ -85,7 +85,8 @@ h1{font-size:clamp(36px,6.4vw,64px);font-weight:750;letter-spacing:-.035em}
 .clip video{width:100%;height:100%;object-fit:cover}
 .clip figcaption{position:absolute;left:10px;bottom:10px;font-size:12px;font-weight:650;padding:5px 10px;border-radius:999px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 @media (min-width:980px){
-  .hero__media{gap:16px}
+  .hero__media{gap:16px;max-width:480px;width:100%;justify-self:end}
+  .clip{aspect-ratio:3/4}
   .clip--b,.clip--d{transform:translateY(34px)}
 }
 
