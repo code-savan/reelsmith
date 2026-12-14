@@ -289,7 +289,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .idea-list li.is-pick em{opacity:1;transform:none}
 .clipcard{display:flex;align-items:center;gap:14px;padding:10px;border:1px solid var(--c-line);border-radius:12px;background:#fff;font-family:var(--f-body)}
 .clipcard .vwrap{flex:none;width:96px}
-.clipcard video{width:96px;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#000}
+.clipcard video{width:96px;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#000}
 .clipcard p{display:flex;flex-direction:column;gap:4px;font-size:14px}
 .clipcard b{font:400 13px/1.3 var(--f-mono)}
 .clipcard p span{color:var(--c-dim);font-size:13px}
