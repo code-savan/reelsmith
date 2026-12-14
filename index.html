@@ -22,9 +22,7 @@
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="mark" viewBox="0 0 32 32">
-    <rect width="32" height="32" rx="8" fill="#16181b"/>
-    <rect x="10" y="5" width="12" height="22" rx="2.5" fill="#f2f3ef"/>
-    <path d="M14 12.2v7.6c0 .6.7 1 1.2.7l5.9-3.8c.5-.3.5-1 0-1.3l-5.9-3.8c-.5-.4-1.2 0-1.2.6z" fill="#2f5bff"/>
+    <rect width="32" height="32" rx="8" fill="#2f5bff"/><path d="M10.5 10.2v12.6c0 1 1.1 1.6 1.9 1l9.4-6.3c.7-.5.7-1.5 0-2l-9.4-6.3c-.8-.6-1.9 0-1.9 1z" fill="#fff"/><path d="M24.6 4.2c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8z" fill="#fff"/><circle cx="27.4" cy="13.6" r="1.1" fill="#fff" opacity=".7"/>
   </symbol>
 </svg>
 
@@ -62,26 +60,41 @@
     </div>
 
     <figure class="stage" data-stage>
-      <div class="term" aria-hidden="true">
-        <div class="term__top"><span data-dir>~/Reelsmith Styles/3d-explainer</span><span class="term__app">claude</span></div>
-        <div class="term__body">
-          <p class="t-prompt"><span class="t-gt">&gt;</span> <span data-prompt>Make a Short about what a blood clot does inside a vein</span><span class="t-cursor"></span></p>
-          <ol class="t-log" data-log>
-            <li><span data-l1>Loading the 3D Explainer style</span></li>
-            <li>Writing the script: a hook, one open loop, a looping ending</li>
-            <li>Building the scenes in Blender</li>
-            <li>Rendering <span class="t-bar" data-bar>▰▰▰▰▰▰▰▰▰▰ 100%</span></li>
-            <li class="t-ok">✓ Saved <span data-file>videos/blood-clot.mp4</span></li>
-          </ol>
+      <div class="chat" aria-hidden="true">
+        <div class="chat__top">
+          <span class="chat__title">New Short</span>
+          <span class="chat__proj"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M2 4.5A1.5 1.5 0 0 1 3.5 3h3l1.5 1.5h4.5A1.5 1.5 0 0 1 14 6v5.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 11.5z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span data-dir>Reelsmith Styles</span></span>
         </div>
+        <div class="chat__body">
+          <div class="bubble bubble--me"><span data-prompt>Make a Short about what a blood clot does inside a vein</span><span class="caret"></span></div>
+          <div class="ai">
+            <p class="ai__line" data-step="1"><span data-l1>On it. I'll use your 3D Explainer style.</span></p>
+            <ul class="ai__todo">
+              <li data-step="2"><span class="tick"></span>Wrote the script: a hook, one open loop, a looping ending</li>
+              <li data-step="3"><span class="tick"></span>Built 6 scenes in Blender</li>
+              <li data-step="4"><span class="tick"></span>Rendering the video <span class="pct" data-pct>100%</span></li>
+            </ul>
+            <div class="frames" data-step="3">
+              <span style="--d:0"></span><span style="--d:1"></span><span style="--d:2"></span><span style="--d:3"></span><span style="--d:4"></span><span style="--d:5"></span>
+            </div>
+            <p class="ai__line ai__done" data-step="5">Done. Your Short is saved as <b data-file>blood-clot.mp4</b> and ready to post.</p>
+          </div>
+        </div>
+        <div class="chat__input"><span>Reply to Claude</span><i></i></div>
       </div>
       <div class="phone">
         <div class="phone__screen">
-          <video data-stage-video muted playsinline loop preload="none" poster="https://makeable-app.com/media/clips/explainer-blood.webp" src="https://makeable-app.com/media/clips/explainer-blood.mp4" width="270" height="480" aria-label="Sample Short made with the style"></video>
+          <video data-stage-video muted playsinline loop preload="none" poster="https://makeable-app.com/media/clips/explainer-blood.webp" src="https://makeable-app.com/media/clips/explainer-blood.mp4" width="270" height="480"></video>
+          <div class="render" aria-hidden="true">
+            <svg class="render__ring" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><circle class="render__arc" cx="24" cy="24" r="20" pathLength="100"/></svg>
+            <span class="render__txt">Rendering <b data-ppct>0%</b></span>
+            <i class="render__sweep"></i>
+          </div>
+          <button class="sound" type="button" data-sound aria-pressed="false"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 8h3l4-3.5v11L6 12H3z" fill="currentColor"/><path class="sound__off" d="M13 7.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="sound__on" d="M13.2 7.2a4 4 0 0 1 0 5.6M15.4 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Tap for sound</span></button>
         </div>
         <p class="phone__cap" data-cap>What a clot does in a vein, 3D Explainer</p>
       </div>
-      <figcaption class="stage__note">An illustrated session. Each clip is a real render made with that style.</figcaption>
+      <figcaption class="stage__note">An illustrated chat in the Claude app. Each clip is a real render made with that style.</figcaption>
     </figure>
 
     <p class="hero__facts">No subscription. No credits. No limit on videos. Refund if it won't run on your computer.</p>
@@ -104,20 +117,113 @@
   </div>
 </section>
 
-<section class="sec sec--tint" id="why">
+<section class="sec" id="why">
   <div class="wrap">
-    <h2 class="h-wide">By hand, one Short needs a 3D artist. Here it needs a sentence.</h2>
-    <div class="versus-wrap">
-      <table class="versus">
-        <thead><tr><td></td><th scope="col">By hand</th><th scope="col">With Reelsmith</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Getting a video</th><td>Write, model, light, animate and render it yourself</td><td>Type one sentence. Claude does every step</td></tr>
-          <tr><th scope="row">Skills you need</th><td>3D modelling, animation, lighting, editing</td><td>None. You never write code</td></tr>
-          <tr><th scope="row">What it costs</th><td>Video apps charge monthly, with credits and caps</td><td>One payment. No credits, no cap</td></tr>
-          <tr><th scope="row">The look</th><td>Changes every time you start over</td><td>The same recognisable style on every topic</td></tr>
-          <tr><th scope="row">Ownership</th><td>A tool you rent</td><td>A folder you keep, with every 1.x update</td></tr>
-        </tbody>
-      </table>
+    <div class="split-head">
+      <h2>Without Reelsmith, a 3D Short takes real 3D skills. With it, one sentence.</h2>
+      <p>Here's what it takes to make a Short in these styles, side by side.</p>
+    </div>
+    <div class="vs">
+      <div class="vs__side vs__side--without">
+        <h3>Without Reelsmith</h3>
+        <ol class="vs__chores">
+          <li>Learn Blender</li>
+          <li>Write a script that holds attention</li>
+          <li>Model every character and set</li>
+          <li>Light, animate and frame each shot</li>
+          <li>Render, then fix what broke</li>
+          <li>Edit, add captions, export</li>
+          <li>Or pay a video app monthly for credits</li>
+        </ol>
+        <p class="vs__foot">Every new topic starts from zero, and the look changes every time.</p>
+      </div>
+      <div class="vs__side vs__side--with">
+        <h3>With Reelsmith</h3>
+        <div class="vs__flow">
+          <div class="vs__say">"Make a Short about the tree beside the empty road"</div>
+          <svg class="vs__arrow" viewBox="0 0 24 40" aria-hidden="true"><path d="M12 2v34m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <video data-lazy muted loop playsinline preload="none" data-src="https://makeable-app.com/media/clips/roblox-stories-tree.mp4" poster="https://makeable-app.com/media/clips/roblox-stories-tree.webp" width="180" height="320"></video>
+        </div>
+        <ul class="vs__wins">
+          <li>No 3D skills, no code</li>
+          <li>The same look on every topic</li>
+          <li>Pay once, make as many as you want</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tint" id="ideas">
+  <div class="wrap ideas">
+    <div class="ideas__copy">
+      <h2>Stuck on what to post? Ask for ideas.</h2>
+      <p>Reelsmith also comes with an idea generator. Pick a style and ask for ideas. You get topics shaped by our research into what goes viral in that style. Pick one and Claude makes it.</p>
+      <ol class="ideas__steps">
+        <li><b>Ask</b> for ideas in your style</li>
+        <li><b>Pick</b> the one you like</li>
+        <li><b>Get</b> the finished Short</li>
+      </ol>
+      <p class="ideas__fine">The ideas give you a strong start. No tool can promise views.</p>
+    </div>
+    <div class="ideas__demo" aria-hidden="true">
+      <div class="bubble bubble--me">Give me 5 Roblox Stories ideas that could go viral</div>
+      <ol class="idea-list">
+        <li><span>A door appears on your 13th birthday. Only you can see it.</span></li>
+        <li><span>Every lie you tell makes your avatar one block shorter.</span></li>
+        <li class="is-pick"><span>You wake up as the last player on a server that never shuts down.</span><em>Picked</em></li>
+        <li><span>The shop sells luck, and the price goes up every time you buy.</span></li>
+        <li><span>Your pet starts warning you about the other players.</span></li>
+      </ol>
+      <div class="bubble bubble--me">Make number 3</div>
+      <p class="ideas__note">Sample ideas, written for this page.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="get">
+  <div class="wrap">
+    <div class="split-head">
+      <h2>Here's exactly what you get.</h2>
+      <p>Everything below comes in the bundle for $41.74, paid once. It all runs inside the Claude app on your own computer.</p>
+    </div>
+    <div class="bento">
+      <div class="tile tile--styles">
+        <h3>4 ready-made video styles</h3>
+        <p>Each style is a folder with its own presets, sets and tools, so every Short keeps the same look.</p>
+        <ul class="tile__looks">
+          <li><img src="https://makeable-app.com/media/clips/explainer-field.webp" alt="" loading="lazy" width="135" height="240"><span>3D Explainer</span></li>
+          <li><img src="https://makeable-app.com/media/clips/roblox-x-door.webp" alt="" loading="lazy" width="135" height="240"><span>Roblox Stories</span></li>
+          <li><img src="https://makeable-app.com/media/clips/ps1-chips.webp" alt="" loading="lazy" width="135" height="240"><span>PS1 style</span></li>
+          <li><img src="https://makeable-app.com/media/clips/toon-story.webp" alt="" loading="lazy" width="135" height="240"><span>Toon Story</span></li>
+        </ul>
+      </div>
+      <div class="tile tile--script">
+        <h3>A script writer built in</h3>
+        <p>The script skill and its 10 master prompts shape every video for watch time.</p>
+        <ol class="beatline">
+          <li><b>Hook</b> in the first line</li>
+          <li><b>Open loop</b> that keeps them watching</li>
+          <li><b>Ending</b> that loops back to the start</li>
+        </ol>
+      </div>
+      <div class="tile tile--ideas">
+        <h3>Idea generator</h3>
+        <p>Never stare at a blank page. Ask for ideas in your style, then pick one.</p>
+        <a class="tile__link" href="#ideas">See how it works</a>
+      </div>
+      <div class="tile tile--setup">
+        <h3>One-step setup</h3>
+        <ul class="checks">
+          <li>Checks your computer</li>
+          <li>Installs Blender</li>
+          <li>Installs Python and ffmpeg</li>
+        </ul>
+      </div>
+      <div class="tile tile--ink">
+        <p class="tile__big">No limit</p>
+        <p>Make as many videos as you want. No credits, no monthly bill, and every 1.x update of each style is included.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -269,11 +375,11 @@
   <div class="wrap">
     <h2>From checkout to your first Short.</h2>
     <ol class="steps">
-      <li><h3>Open it on Whop</h3><p>Whop emails your order confirmation. Sign in on Whop with the same email to download one zip per style, plus the script skill.</p></li>
-      <li><h3>Unzip somewhere simple</h3><p>For example Documents/Reelsmith Styles. For PS1, keep the two face-pack zips next to the folder.</p></li>
-      <li><h3>Open the folder in Claude</h3><p>In the Claude desktop app, open it as a Project or folder. Use the Code tab if you see one.</p></li>
-      <li><h3>Type <code>read START.md</code></h3><p>Setup checks your computer and installs Blender, Python and ffmpeg if they're missing.</p></li>
-      <li><h3>Say your idea</h3><p>One sentence. The finished MP4 lands in the videos folder, ready to post.</p></li>
+      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 19h14"/></svg><h3>Open it on Whop</h3><p>Whop emails your order confirmation. Sign in on Whop with the same email to download one zip per style, plus the script skill.</p></li>
+      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4l2 2h9A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg><h3>Unzip somewhere simple</h3><p>For example Documents/Reelsmith Styles. For PS1, keep the two face-pack zips next to the folder.</p></li>
+      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4 3v-3H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg><h3>Open the folder in Claude</h3><p>In the Claude desktop app, open it as a Project or folder. Use the Code tab if you see one.</p></li>
+      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l5 6-5 6M12 18h8"/></svg><h3>Type <code>read START.md</code></h3><p>Setup checks your computer and installs Blender, Python and ffmpeg if they're missing.</p></li>
+      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg><h3>Say your idea</h3><p>One sentence. The finished MP4 lands in the videos folder, ready to post.</p></li>
     </ol>
     <p class="note">The skills are new, so there are no buyer reviews yet. 117 creators in 49 countries already use these styles in our app.</p>
   </div>
@@ -298,6 +404,7 @@
 </section>
 
 <section class="final">
+  <img class="final__bg" src="/img/final-bg.webp" alt="" loading="lazy" width="1600" height="887">
   <div class="wrap final__in">
     <h2>Your first Short could be rendering tonight.</h2>
     <p>All four styles and the script skill, $41.74 once. The year-end price ends Dec 31.</p>

@@ -30,71 +30,93 @@
     setInterval(tick, 30000);
   }
 
-  /* Hero stage: prompt typed, steps stream, the Short plays */
+  /* Hero stage: a chat in the Claude app, a render, then the Short */
   var stage = document.querySelector("[data-stage]");
   if (stage) {
     var base = "https://makeable-app.com/media/clips/";
     var scenes = [
-      { dir: "3d-explainer", style: "3D Explainer", prompt: "Make a Short about what a blood clot does inside a vein", file: "videos/blood-clot.mp4", clip: "explainer-blood", cap: "What a clot does in a vein, 3D Explainer" },
-      { dir: "roblox-stories", style: "Roblox Stories", prompt: "Make a Short: a door appears on your 13th birthday", file: "videos/birthday-door.mp4", clip: "roblox-x-door", cap: "The Door on Your 13th Birthday, Roblox Stories" },
-      { dir: "ps1-style", style: "PS1", prompt: "Make a Short: a casino dealer's confession", file: "videos/dealer-confession.mp4", clip: "ps1-casino", cap: "The dealer's confession, PS1 style" }
+      { style: "3D Explainer", prompt: "Make a Short about what a blood clot does inside a vein", file: "blood-clot.mp4", clip: "explainer-blood", cap: "What a clot does in a vein, 3D Explainer" },
+      { style: "Roblox Stories", prompt: "Make a Short: a door appears on your 13th birthday", file: "birthday-door.mp4", clip: "roblox-x-door", cap: "The Door on Your 13th Birthday, Roblox Stories" },
+      { style: "PS1", prompt: "Make a Short: a casino dealer's confession", file: "dealer-confession.mp4", clip: "ps1-casino", cap: "The dealer's confession, PS1 style" }
     ];
     var q = function (s) { return stage.querySelector(s); };
-    var dirEl = q("[data-dir]"), promptEl = q("[data-prompt]"), l1 = q("[data-l1]"), barEl = q("[data-bar]"),
-        fileEl = q("[data-file]"), capEl = q("[data-cap]"), vid = q("[data-stage-video]");
-    var lines = stage.querySelectorAll("[data-log] li");
-    var timers = [], running = false, idx = 0, visible = false;
+    var promptEl = q("[data-prompt]"), l1 = q("[data-l1]"), fileEl = q("[data-file]"), capEl = q("[data-cap]"),
+        vid = q("[data-stage-video]"), pctEl = q("[data-pct]"), ppctEl = q("[data-ppct]"), frames = q(".frames"),
+        ring = q(".render"), sound = q("[data-sound]"), soundTxt = sound ? sound.querySelector("span") : null;
+    var steps = Array.prototype.slice.call(stage.querySelectorAll("[data-step]"));
+    var timers = [], running = false, idx = 0, visible = false, soundOn = false;
 
     var later = function (fn, ms) { timers.push(setTimeout(fn, ms)); };
     var clear = function () { timers.forEach(clearTimeout); timers = []; };
+    var show = function (n) { steps.forEach(function (el) { if (+el.dataset.step === n) el.classList.add("is-on"); }); };
+    var setPct = function (n) {
+      if (pctEl) pctEl.textContent = n + "%";
+      if (ppctEl) ppctEl.textContent = n + "%";
+      if (ring) ring.style.setProperty("--p", n);
+    };
+
+    var setSound = function (on) {
+      soundOn = on;
+      vid.muted = !on;
+      sound.setAttribute("aria-pressed", on ? "true" : "false");
+      soundTxt.textContent = on ? "Sound on" : "Tap for sound";
+      if (on) { play(vid); }
+    };
+    if (sound) {
+      sound.addEventListener("click", function () {
+        setSound(!soundOn);
+        if (soundOn) { clear(); running = true; }
+        else if (stage.classList.contains("is-live")) { clear(); later(next, 5000); }
+      });
+    }
+
+    var next = function () { idx++; if (visible) run(); else running = false; };
+
+    var run = function () {
+      var s = scenes[idx % scenes.length];
+      clear();
+      stage.classList.remove("is-done");
+      steps.forEach(function (el) { el.classList.remove("is-on"); });
+      l1.textContent = "On it. I'll use your " + s.style + " style.";
+      fileEl.textContent = s.file;
+      capEl.textContent = s.cap;
+      promptEl.textContent = "";
+      setPct(0);
+      if (frames) frames.style.setProperty("--img", "url(" + base + s.clip + ".webp)");
+      vid.pause();
+      vid.poster = base + s.clip + ".webp";
+      vid.src = base + s.clip + ".mp4";
+      vid.load();
+
+      var t = 500;
+      for (var i = 1; i <= s.prompt.length; i++) {
+        (function (n) { later(function () { promptEl.textContent = s.prompt.slice(0, n); }, t + n * 36); })(i);
+      }
+      t += s.prompt.length * 36 + 500;
+      later(function () { show(1); }, t); t += 800;
+      later(function () { show(2); }, t); t += 1000;
+      later(function () { show(3); }, t); t += 1300;
+      later(function () { show(4); }, t);
+      for (var p = 1; p <= 20; p++) {
+        (function (n) { later(function () { setPct(n * 5); }, t + n * 120); })(p);
+      }
+      t += 2600;
+      later(function () { show(5); }, t); t += 400;
+      later(function () { stage.classList.add("is-done"); vid.currentTime = 0; play(vid); }, t);
+      t += 8000;
+      later(next, t);
+    };
 
     if (reduce) {
       onView(stage, function (inView) { if (inView) play(vid); else vid.pause(); }, { threshold: 0.2 });
     } else {
-      var run = function () {
-        var s = scenes[idx % scenes.length];
-        clear();
-        stage.classList.remove("is-done");
-        lines.forEach(function (li) { li.classList.remove("is-on"); });
-        dirEl.textContent = "~/Reelsmith Styles/" + s.dir;
-        l1.textContent = "Loading the " + s.style + " style";
-        fileEl.textContent = s.file;
-        capEl.textContent = s.cap;
-        promptEl.textContent = "";
-        barEl.textContent = "▱▱▱▱▱▱▱▱▱▱ 0%";
-        vid.pause();
-        vid.poster = base + s.clip + ".webp";
-        vid.src = base + s.clip + ".mp4";
-        vid.load();
-
-        var t = 500;
-        for (var i = 1; i <= s.prompt.length; i++) {
-          (function (n) { later(function () { promptEl.textContent = s.prompt.slice(0, n); }, t + n * 38); })(i);
-        }
-        t += s.prompt.length * 38 + 450;
-        later(function () { lines[0].classList.add("is-on"); }, t); t += 650;
-        later(function () { lines[1].classList.add("is-on"); }, t); t += 900;
-        later(function () { lines[2].classList.add("is-on"); }, t); t += 800;
-        later(function () { lines[3].classList.add("is-on"); }, t);
-        for (var b = 1; b <= 10; b++) {
-          (function (n) {
-            later(function () { barEl.textContent = "▰".repeat(n) + "▱".repeat(10 - n) + " " + n * 10 + "%"; }, t + n * 140);
-          })(b);
-        }
-        t += 1700;
-        later(function () { lines[4].classList.add("is-on"); }, t); t += 450;
-        later(function () { stage.classList.add("is-done"); vid.currentTime = 0; play(vid); }, t);
-        t += 7000;
-        later(function () { idx++; if (visible) run(); else running = false; }, t);
-      };
-
       stage.classList.add("is-live");
       promptEl.textContent = "";
       onView(stage, function (inView) {
         visible = inView;
         if (inView && !running) { running = true; run(); }
         else if (inView && stage.classList.contains("is-done")) { play(vid); }
-        else if (!inView) { vid.pause(); }
+        else if (!inView) { vid.pause(); if (soundOn) { setSound(false); clear(); running = false; } }
       }, { threshold: 0.3 });
     }
   }
