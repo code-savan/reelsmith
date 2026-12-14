@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reelsmith: type an idea, get a 3D Short</title>
-<meta name="description" content="Four 3D Shorts styles that already pull billions of views, packed for your own Claude. Type the idea; Claude writes it, builds it and renders it in Blender. Pay once, no limit on videos.">
+<meta name="description" content="Turn your own Claude into a 3D Shorts studio. Type one sentence and it writes the script, builds the scenes in Blender, renders the video and can post it for you. Four styles with billions of views. Pay once, no limit on videos.">
 <meta property="og:title" content="Reelsmith: type an idea, get a 3D Short">
-<meta property="og:description" content="Four proven 3D Shorts styles your own Claude builds and renders. One payment, no subscription, no limit on videos.">
+<meta property="og:description" content="Four proven 3D Shorts styles your own Claude writes, builds, renders and posts. One payment, no subscription, no limit on videos.">
 <meta property="og:image" content="https://www.usereelsmith.com/media/stills/toon-story.webp">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f2f3ef">
+<meta name="theme-color" content="#07080b">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/instrument-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,6 +23,14 @@
   <symbol id="mark" viewBox="0 0 32 32">
     <rect width="32" height="32" rx="8" fill="#2f5bff"/><path d="M10.5 10.2v12.6c0 1 1.1 1.6 1.9 1l9.4-6.3c.7-.5.7-1.5 0-2l-9.4-6.3c-.8-.6-1.9 0-1.9 1z" fill="#fff"/><path d="M24.6 4.2c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8z" fill="#fff"/><circle cx="27.4" cy="13.6" r="1.1" fill="#fff" opacity=".7"/>
   </symbol>
+  <symbol id="i-folder" viewBox="0 0 16 16"><path d="M2 4.5A1.5 1.5 0 0 1 3.5 3h3l1.5 1.5h4.5A1.5 1.5 0 0 1 14 6v5.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 11.5z" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="i-film" viewBox="0 0 16 16"><rect x="2.5" y="2.5" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M6.6 5.8v4.4l3.6-2.2z" fill="currentColor"/></symbol>
+  <symbol id="i-send" viewBox="0 0 16 16"><path d="M8 13V3m-4 4 4-4 4 4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 20 20"><rect x="1.5" y="4" width="17" height="12" rx="3.5" fill="currentColor"/><path d="M8.3 7.4v5.2l4.4-2.6z" fill="#fff"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 20 20"><rect x="2.5" y="2.5" width="15" height="15" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="10" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="14.4" cy="5.7" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 20 20"><path d="M3.5 3.5l13 13m0-13l-13 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h10m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
 <a class="skip" href="#main">Skip to content</a>
@@ -34,106 +42,173 @@
       <span>Reelsmith</span>
     </a>
     <nav class="nav__links" aria-label="Sections">
+      <a href="#how">How it works</a>
       <a href="#styles">Styles</a>
       <a href="#money">Earnings</a>
       <a href="#offer">Pricing</a>
       <a href="#faq">Questions</a>
     </nav>
-    <a class="btn btn--sm" data-buy="bundle" href="https://whop.com/checkout/plan_W1FhfYmLG8v2B/">Get all four for $41.74</a>
+    <a class="btn btn--sm" data-buy="bundle" href="https://whop.com/checkout/plan_W1FhfYmLG8v2B/">Get all four · $41.74</a>
   </div>
+  <i class="nav__progress" aria-hidden="true"></i>
 </header>
 
 <main id="main">
 
+<!-- HERO -->
 <section class="hero" id="top">
+  <div class="hero__glow" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero__head">
-      <h1>Type an idea. Get a&nbsp;3D&nbsp;Short.</h1>
-      <div class="hero__side">
-        <p class="hero__lede">Four 3D Shorts styles with billions of views, built and rendered by your own Claude in Blender.</p>
-        <div class="hero__actions">
-          <a class="btn" data-buy="bundle" href="https://whop.com/checkout/plan_W1FhfYmLG8v2B/">Get all four styles</a>
-          <p class="hero__price"><strong>$41.74</strong> <s>$59.99</s> paid once, until Dec 31</p>
-        </div>
+      <p class="pill" data-reveal><span class="pill__dot"></span>4 proven 3D styles, built for your own Claude</p>
+      <h1 data-reveal>Type an idea.<br><span class="grad">Get a 3D Short.</span></h1>
+      <p class="hero__lede" data-reveal>Reelsmith turns your Claude into a 3D Shorts studio. One sentence in, and it writes the script, builds every scene in Blender, renders the video and can post it for you.</p>
+      <div class="hero__actions" data-reveal>
+        <a class="btn btn--lg btn--glow" data-buy="bundle" href="https://whop.com/checkout/plan_W1FhfYmLG8v2B/">Get all four styles · $41.74</a>
+        <a class="btn btn--lg btn--ghost" href="#how">See how it works <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
+      <ul class="facts" data-reveal>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Pay once. $59.99 after Dec 31</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>No credits, no limit on videos</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Refund if it won't run</li>
+      </ul>
     </div>
 
-    <figure class="stage" data-stage>
-      <div class="chat" aria-hidden="true">
-        <div class="chat__top">
-          <span class="chat__title">New Short</span>
-          <span class="chat__proj"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M2 4.5A1.5 1.5 0 0 1 3.5 3h3l1.5 1.5h4.5A1.5 1.5 0 0 1 14 6v5.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 11.5z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span data-dir>Reelsmith Styles</span></span>
-        </div>
-        <div class="chat__body">
-          <div class="bubble bubble--me" data-step="0" data-sent><span class="cmd">/roblox-stories</span> a door appears on your 13th birthday</div>
-          <div class="ai">
-            <p class="ai__line" data-step="1"><span data-l1>On it. I'll use your Roblox Stories style.</span></p>
-            <ul class="ai__todo" data-step="2">
-              <li data-step="2"><span class="tick"></span>Wrote the script: a hook, one open loop, a looping ending</li>
-              <li data-step="3"><span class="tick"></span>Built 6 scenes in Blender</li>
-              <li data-step="4"><span class="tick"></span>Rendering the video <span class="pct" data-pct>100%</span></li>
-            </ul>
-            <div class="frames" data-step="3">
-              <span style="--d:0"></span><span style="--d:1"></span><span style="--d:2"></span><span style="--d:3"></span><span style="--d:4"></span><span style="--d:5"></span>
-            </div>
-            <p class="ai__line ai__done" data-step="5">Done. Your Short is saved as <b data-file>birthday-door.mp4</b> and ready to post.</p>
-          </div>
-        </div>
-        <div class="slash" data-slash>
-          <p class="slash__head">Styles</p>
-          <ul>
-            <li data-cmd="/3d-explainer"><b>/3d-explainer</b><span>Body facts and science</span></li>
-            <li data-cmd="/roblox-stories"><b>/roblox-stories</b><span>Blocky story Shorts</span></li>
-            <li data-cmd="/ps1-style"><b>/ps1-style</b><span>Retro low-poly</span></li>
-            <li data-cmd="/toon-story"><b>/toon-story</b><span>Cartoon stories</span></li>
-          </ul>
-        </div>
-        <div class="chat__input" data-input><span class="chat__field"><span class="chat__ph" data-ph>Reply to Claude</span><span data-prompt></span><span class="caret"></span></span><i data-send><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3m-4 4 4-4 4 4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
+    <figure class="stage" data-stage data-reveal>
+      <div class="pipe" aria-hidden="true">
+        <ol>
+          <li data-p="0">Idea</li>
+          <li data-p="1">Script</li>
+          <li data-p="2">Scenes</li>
+          <li data-p="3">Render</li>
+          <li data-p="4">Ready</li>
+        </ol>
+        <i class="pipe__bar"><b data-pipebar></b></i>
       </div>
-      <div class="phone">
-        <div class="phone__screen">
-          <video data-stage-video muted playsinline loop preload="none" poster="/media/clips/roblox-x-door.webp" src="/media/clips/roblox-x-door.mp4" width="270" height="480"></video>
-          <div class="render" aria-hidden="true">
-            <svg class="render__ring" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><circle class="render__arc" cx="24" cy="24" r="20" pathLength="100"/></svg>
-            <span class="render__txt">Rendering <b data-ppct>0%</b></span>
-            <i class="render__sweep"></i>
-          </div>
-          <button class="sound" type="button" data-sound aria-pressed="false"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 8h3l4-3.5v11L6 12H3z" fill="currentColor"/><path class="sound__off" d="M13 7.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="sound__on" d="M13.2 7.2a4 4 0 0 1 0 5.6M15.4 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Tap for sound</span></button>
-        </div>
-        <p class="phone__cap" data-cap>The Door on Your 13th Birthday, Roblox Stories</p>
-      </div>
-      <figcaption class="stage__note">An illustrated chat in the Claude app. Each clip is a real render made with that style.</figcaption>
-    </figure>
 
-    <p class="hero__facts">No subscription. No credits. No limit on videos. Refund if it won't run on your computer.</p>
+      <div class="stage__row">
+        <div class="app" aria-hidden="true">
+          <aside class="app__side">
+            <p class="app__label">Project</p>
+            <ul class="tree">
+              <li class="tree__root"><svg><use href="#i-folder"/></svg>Reelsmith Styles</li>
+              <li><svg><use href="#i-folder"/></svg>3d-explainer</li>
+              <li><svg><use href="#i-folder"/></svg>roblox-stories</li>
+              <li><svg><use href="#i-folder"/></svg>ps1-style</li>
+              <li><svg><use href="#i-folder"/></svg>toon-story</li>
+              <li class="tree__open"><svg><use href="#i-folder"/></svg>videos</li>
+            </ul>
+            <ul class="tree tree--files" data-files>
+              <li><svg><use href="#i-film"/></svg>tree-road.mp4</li>
+              <li><svg><use href="#i-film"/></svg>dealer.mp4</li>
+            </ul>
+          </aside>
+
+          <div class="chat">
+            <div class="chat__top">
+              <span class="chat__title">New Short</span>
+              <span class="chat__proj"><svg width="14" height="14"><use href="#i-folder"/></svg><span>Reelsmith Styles</span></span>
+            </div>
+            <div class="chat__body">
+              <div class="bubble bubble--me" data-step="0" data-sent><span class="cmd">/roblox-stories</span> a door appears on your 13th birthday</div>
+              <div class="ai">
+                <p class="ai__line" data-step="1"><span class="spark"></span><span data-l1>On it. Using your Roblox Stories style.</span></p>
+                <div class="script" data-step="2">
+                  <p class="script__head"><span>script.md</span><em data-scount>3 beats</em></p>
+                  <ol data-script></ol>
+                </div>
+                <ul class="ai__todo" data-step="3">
+                  <li data-step="3"><span class="tick"></span>Built 6 scenes in Blender</li>
+                  <li data-step="4" class="ai__render"><span class="tick"></span>Rendering the video <span class="pct" data-pct>0%</span><i class="bar"><b data-bar></b></i></li>
+                </ul>
+                <div class="frames" data-step="4">
+                  <span style="--d:0"></span><span style="--d:1"></span><span style="--d:2"></span><span style="--d:3"></span><span style="--d:4"></span><span style="--d:5"></span>
+                </div>
+                <p class="ai__line ai__done" data-step="5">Done. Saved as <b data-file>birthday-door.mp4</b>, ready to post.</p>
+              </div>
+            </div>
+            <div class="slash" data-slash>
+              <p class="slash__head">Styles</p>
+              <ul>
+                <li data-cmd="/3d-explainer"><b>/3d-explainer</b><span>Body facts and science</span></li>
+                <li data-cmd="/roblox-stories"><b>/roblox-stories</b><span>Blocky story Shorts</span></li>
+                <li data-cmd="/ps1-style"><b>/ps1-style</b><span>Retro low-poly</span></li>
+                <li data-cmd="/toon-story"><b>/toon-story</b><span>Cartoon stories</span></li>
+              </ul>
+            </div>
+            <div class="chat__input" data-input><span class="chat__field"><span class="chat__ph" data-ph>Reply to Claude</span><span data-prompt></span><span class="caret"></span></span><i><svg width="14" height="14"><use href="#i-send"/></svg></i></div>
+          </div>
+        </div>
+
+        <div class="phone">
+          <div class="phone__screen">
+            <video data-stage-video muted playsinline loop preload="none" poster="/media/clips/roblox-x-door.webp" src="/media/clips/roblox-x-door.mp4" width="270" height="480"></video>
+            <div class="render" aria-hidden="true">
+              <svg class="render__ring" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><circle class="render__arc" cx="24" cy="24" r="20" pathLength="100"/></svg>
+              <span class="render__txt" data-rlabel>Waiting for an idea</span>
+              <i class="render__sweep"></i>
+            </div>
+            <button class="sound" type="button" data-sound aria-pressed="false"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 8h3l4-3.5v11L6 12H3z" fill="currentColor"/><path class="sound__off" d="M13 7.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="sound__on" d="M13.2 7.2a4 4 0 0 1 0 5.6M15.4 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Tap for sound</span></button>
+          </div>
+          <p class="phone__cap" data-cap>The Door on Your 13th Birthday · Roblox Stories</p>
+        </div>
+      </div>
+      <figcaption class="stage__note">An illustrated chat in the Claude app. Every clip is a real render made with that style.</figcaption>
+    </figure>
   </div>
 </section>
 
+<!-- REEL WALL -->
+<div class="reel" aria-hidden="true">
+  <div class="reel__track">
+    <span><img src="/media/clips/roblox-x-door.webp" alt="" width="135" height="240"><em>Roblox Stories</em></span>
+    <span><img src="/media/clips/explainer-field.webp" alt="" width="135" height="240"><em>3D Explainer</em></span>
+    <span><img src="/media/clips/toon-story.webp" alt="" width="135" height="240"><em>Toon Story</em></span>
+    <span><img src="/media/clips/ps1-chips.webp" alt="" width="135" height="240"><em>PS1 style</em></span>
+    <span><img src="/media/clips/roblox-stories-tree.webp" alt="" width="135" height="240"><em>Roblox Stories</em></span>
+    <span><img src="/media/clips/explainer-blood.webp" alt="" width="135" height="240"><em>3D Explainer</em></span>
+    <span><img src="/media/full/prisoner.webp" alt="" width="135" height="240"><em>Toon Story</em></span>
+    <span><img src="/media/clips/ps1-casino.webp" alt="" width="135" height="240"><em>PS1 style</em></span>
+    <span><img src="/media/clips/roblox-hyper-luck.webp" alt="" width="135" height="240"><em>Roblox Stories</em></span>
+    <span><img src="/media/full/instinct.webp" alt="" width="135" height="240"><em>Toon Story</em></span>
+    <span><img src="/media/clips/roblox-fast-door.webp" alt="" width="135" height="240"><em>Roblox Stories</em></span>
+  </div>
+</div>
+
+<!-- PROOF -->
 <section class="sec" id="proof">
   <div class="wrap">
-    <div class="split-head">
-      <h2>These four styles have already pulled 95.1 billion views.</h2>
-      <p>That's public views across channels making Shorts in exactly these looks, with 39.6 million subscribers between them. The audience is already there. You only have to post.</p>
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">The proof</p>
+      <h2>These four looks have already pulled <span class="grad">95.1 billion views.</span></h2>
+      <p>That's public views across channels making Shorts in exactly these styles. The demand is proven. You just have to show up and post.</p>
     </div>
+    <dl class="stats" data-reveal>
+      <div><dt>Public views across the niche</dt><dd data-count="95.1" data-suffix="B">95.1B</dd></div>
+      <div><dt>Subscribers between those channels</dt><dd data-count="39.6" data-suffix="M">39.6M</dd></div>
+      <div><dt>Views on the single biggest Short</dt><dd data-count="88" data-suffix="M" data-dec="0">88M</dd></div>
+    </dl>
     <ul class="shorts">
-      <li><a href="https://www.youtube.com/shorts/ayT3dvFIdWI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ayT3dvFIdWI/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="shorts__v">88M views</span><span class="shorts__t">What To Do If You Puncture A Lung</span><span class="shorts__c">Zack D. Films, 3D Explainer</span></a></li>
-      <li><a href="https://www.youtube.com/shorts/wQiOezOSMAM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/wQiOezOSMAM/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="shorts__v">86M views</span><span class="shorts__t">Roblox Forsaken Slap</span><span class="shorts__c">Potemer, Roblox Stories</span></a></li>
-      <li><a href="https://www.youtube.com/shorts/KyOQzJsx3Oc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/KyOQzJsx3Oc/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="shorts__v">62.3M views</span><span class="shorts__t">The Surgery To Become Taller</span><span class="shorts__c">Zack D. Films, 3D Explainer</span></a></li>
-      <li><a href="https://www.youtube.com/shorts/SbyuZFZV4Bg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SbyuZFZV4Bg/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="shorts__v">53.8M views</span><span class="shorts__t">Which Treadmill Should You Choose?</span><span class="shorts__c">NYKentertain, 3D Explainer</span></a></li>
+      <li data-reveal><a href="https://www.youtube.com/shorts/ayT3dvFIdWI" target="_blank" rel="noopener"><span class="shorts__img"><img src="https://i.ytimg.com/vi/ayT3dvFIdWI/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="shorts__v">88M views</span></span><span class="shorts__t">What To Do If You Puncture A Lung</span><span class="shorts__c">Zack D. Films · 3D Explainer</span></a></li>
+      <li data-reveal><a href="https://www.youtube.com/shorts/wQiOezOSMAM" target="_blank" rel="noopener"><span class="shorts__img"><img src="https://i.ytimg.com/vi/wQiOezOSMAM/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="shorts__v">86M views</span></span><span class="shorts__t">Roblox Forsaken Slap</span><span class="shorts__c">Potemer · Roblox Stories</span></a></li>
+      <li data-reveal><a href="https://www.youtube.com/shorts/KyOQzJsx3Oc" target="_blank" rel="noopener"><span class="shorts__img"><img src="https://i.ytimg.com/vi/KyOQzJsx3Oc/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="shorts__v">62.3M views</span></span><span class="shorts__t">The Surgery To Become Taller</span><span class="shorts__c">Zack D. Films · 3D Explainer</span></a></li>
+      <li data-reveal><a href="https://www.youtube.com/shorts/SbyuZFZV4Bg" target="_blank" rel="noopener"><span class="shorts__img"><img src="https://i.ytimg.com/vi/SbyuZFZV4Bg/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="shorts__v">53.8M views</span></span><span class="shorts__t">Which Treadmill Should You Choose?</span><span class="shorts__c">NYKentertain · 3D Explainer</span></a></li>
     </ul>
-    <p class="note">Public YouTube counts read on Dec 10, 2026. These channels are not connected to Reelsmith and don't use these skills. They show the niche works.</p>
+    <p class="note">Public YouTube counts read on Dec 10, 2026, with 39.6 million subscribers across these channels. These channels are not connected to Reelsmith and don't use these skills. They show the niche works.</p>
   </div>
 </section>
 
+<!-- WHY -->
 <section class="sec" id="why">
   <div class="wrap">
-    <div class="split-head">
-      <h2>Without Reelsmith, a 3D Short takes real 3D skills. With it, one sentence.</h2>
-      <p>Here's what it takes to make a Short in these styles, side by side.</p>
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">The shortcut</p>
+      <h2>The 3D skills come <span class="grad">already packed in.</span></h2>
+      <p>A Short in these styles normally takes Blender skills, a script that holds attention and hours of fixing renders. Reelsmith hands all of it to your Claude. You bring the idea.</p>
     </div>
-    <div class="vs">
-      <div class="vs__side vs__side--without">
-        <h3>Without Reelsmith</h3>
+    <div class="vs" data-vs>
+      <div class="vs__side vs__side--without" data-reveal>
+        <h3>The old way</h3>
         <ol class="vs__chores">
           <li>Learn Blender</li>
           <li>Write a script that holds attention</li>
@@ -143,9 +218,9 @@
           <li>Edit, add captions, export</li>
           <li>Or pay a video app monthly for credits</li>
         </ol>
-        <p class="vs__foot">Every new topic starts from zero, and the look changes every time.</p>
+        <p class="vs__foot">And every new topic starts from zero, with a different look each time.</p>
       </div>
-      <div class="vs__side vs__side--with">
+      <div class="vs__side vs__side--with" data-reveal>
         <h3>With Reelsmith</h3>
         <div class="vs__flow">
           <div class="vs__say">"Make a Short about the tree beside the empty road"</div>
@@ -162,14 +237,140 @@
   </div>
 </section>
 
-<section class="sec sec--tint" id="ideas">
+<!-- HOW: scroll story -->
+<section class="sec how" id="how">
   <div class="wrap">
-    <div class="split-head">
-      <h2>Stuck on what to post? Claude picks it, makes it and posts it.</h2>
-      <p>Ask for ideas in your style and you get topics shaped by our research into what goes viral there. Pick one yourself or let Claude choose. It makes the Short, writes the captions and posts it to YouTube, Instagram and X for you.</p>
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">How it works</p>
+      <h2>From one sentence to a <span class="grad">posted Short.</span></h2>
+      <p>Here's everything Claude does after you press enter. Keep scrolling and watch it happen.</p>
     </div>
 
-    <figure class="iwin" data-idemo>
+    <div class="how__grid" data-how>
+      <div class="how__stickwrap">
+        <div class="how__stage" data-howstage data-active="0" aria-hidden="true">
+          <div class="how__tabs">
+            <span data-t="0">Idea</span><span data-t="1">Script</span><span data-t="2">Scenes</span><span data-t="3">Render</span><span data-t="4">Post</span>
+          </div>
+
+          <!-- 0: idea -->
+          <div class="scene scene--idea" data-scene="0">
+            <div class="compose">
+              <p class="compose__hello"><span class="spark"></span>What should we make today?</p>
+              <div class="slash is-static" data-hslash>
+                <p class="slash__head">Styles</p>
+                <ul>
+                  <li data-cmd="/3d-explainer"><b>/3d-explainer</b><span>Body facts and science</span></li>
+                  <li data-cmd="/roblox-stories"><b>/roblox-stories</b><span>Blocky story Shorts</span></li>
+                  <li data-cmd="/ps1-style"><b>/ps1-style</b><span>Retro low-poly</span></li>
+                  <li data-cmd="/toon-story"><b>/toon-story</b><span>Cartoon stories</span></li>
+                  <li data-cmd="/pick-idea"><b>/pick-idea</b><span>5 ideas for your style</span></li>
+                </ul>
+              </div>
+              <div class="chat__input chat__input--big" data-hinput><span class="chat__field"><span class="chat__ph" data-ph>Type an idea, or / for styles</span><span data-prompt></span><span class="caret"></span></span><i><svg width="14" height="14"><use href="#i-send"/></svg></i></div>
+            </div>
+          </div>
+
+          <!-- 1: script -->
+          <div class="scene scene--script" data-scene="1">
+            <div class="doc">
+              <p class="doc__top"><span>instinct / script.md</span><em>Toon Story</em></p>
+              <ol class="doc__beats">
+                <li style="--i:0"><b class="tag tag--hook">Hook</b><span class="doc__t">0:00</span><p>Your eyes steer your hands.</p></li>
+                <li style="--i:1"><b class="tag tag--loop">Open loop</b><span class="doc__t">0:03</span><p>That's why he's about to hit the only pole on the street.</p></li>
+                <li style="--i:2"><b class="tag tag--turn">Turn</b><span class="doc__t">0:09</span><p>He sees it. He tries not to look at it. That's the mistake.</p></li>
+                <li style="--i:3"><b class="tag tag--turn">Turn</b><span class="doc__t">0:16</span><p>Riders call it target fixation: you go where you stare.</p></li>
+                <li style="--i:4"><b class="tag tag--end">Loop end</b><span class="doc__t">0:24</span><p>So look at the gap, never the pole. Your eyes steer your&hellip;</p></li>
+              </ol>
+              <svg class="doc__loop" viewBox="0 0 40 200" preserveAspectRatio="none"><path d="M6 192 C 36 192, 36 8, 6 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" pathLength="100"/><path d="M12 2 6 8l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <ul class="doc__checks"><li>Hook in line one</li><li>One open loop</li><li>A turn every few seconds</li><li>Ending loops to the start</li></ul>
+            </div>
+          </div>
+
+          <!-- 2: blender -->
+          <div class="scene scene--blend" data-scene="2">
+            <div class="b3d">
+              <div class="b3d__bar"><span class="b3d__logo"></span><span class="is-on">Layout</span><span>Modeling</span><span>Shading</span><span>Animation</span><span>Rendering</span><em data-bshot>Scene 1 of 6</em></div>
+              <div class="b3d__main">
+                <div class="b3d__tools"><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="b3d__view" data-bview>
+                  <img src="/media/stills/toon-story.webp" alt="" loading="lazy" width="450" height="800">
+                  <span class="b3d__grid"></span>
+                  <span class="b3d__sel"></span>
+                  <span class="b3d__cam"></span>
+                  <svg class="b3d__gizmo" viewBox="0 0 60 60"><line x1="30" y1="30" x2="52" y2="36" stroke="#ff5a6a" stroke-width="2.5"/><line x1="30" y1="30" x2="18" y2="50" stroke="#8bd35b" stroke-width="2.5"/><line x1="30" y1="30" x2="30" y2="6" stroke="#5a9bff" stroke-width="2.5"/><circle cx="52" cy="36" r="5" fill="#ff5a6a"/><circle cx="18" cy="50" r="5" fill="#8bd35b"/><circle cx="30" cy="6" r="5" fill="#5a9bff"/></svg>
+                  <span class="b3d__mode" data-bmode>Wireframe</span>
+                </div>
+                <div class="b3d__out">
+                  <p>Scene collection</p>
+                  <ul data-bout>
+                    <li>Street set</li><li>Character rig</li><li>Bike</li><li>Key light</li><li>Fill light</li><li>Camera move</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="b3d__time"><span class="b3d__ruler"></span><i style="--x:8%"></i><i style="--x:22%"></i><i style="--x:37%"></i><i style="--x:55%"></i><i style="--x:71%"></i><i style="--x:88%"></i><b class="b3d__head"></b></div>
+            </div>
+          </div>
+
+          <!-- 3: render -->
+          <div class="scene scene--render" data-scene="3">
+            <div class="rnd">
+              <div class="rnd__frame">
+                <img src="/media/stills/toon-story.webp" alt="" loading="lazy" width="450" height="800">
+                <div class="rnd__tiles" data-tiles></div>
+              </div>
+              <div class="rnd__info">
+                <p class="rnd__title">Rendering on your computer</p>
+                <p class="rnd__big"><b data-rpct>0</b>%</p>
+                <i class="bar bar--dark"><b data-rbar></b></i>
+                <dl class="rnd__stats">
+                  <dt>Frame</dt><dd><b data-rframe>1</b> of 720</dd>
+                  <dt>Format</dt><dd>Vertical MP4</dd>
+                  <dt>Credits used</dt><dd>0</dd>
+                </dl>
+                <p class="rnd__file" data-rfile>Saving to videos/instinct.mp4</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4: post -->
+          <div class="scene scene--post" data-scene="4">
+            <div class="pst">
+              <div class="pst__phone">
+                <video data-hvid muted playsinline loop preload="none" poster="/media/clips/toon-story.webp" data-src="/media/clips/toon-story.mp4" width="270" height="480"></video>
+              </div>
+              <ul class="pst__list">
+                <li style="--i:0"><span class="pst__ic pst__ic--yt"><svg width="16" height="16"><use href="#i-yt"/></svg></span><div><b>YouTube Shorts</b><p>Your eyes steer your hands. Here's why. #shorts</p></div><em>Posted</em></li>
+                <li style="--i:1"><span class="pst__ic pst__ic--ig"><svg width="16" height="16"><use href="#i-ig"/></svg></span><div><b>Instagram Reels</b><p>You go where you stare. Watch to the end.</p></div><em>Posted</em></li>
+                <li style="--i:2"><span class="pst__ic pst__ic--x"><svg width="16" height="16"><use href="#i-x"/></svg></span><div><b>X</b><p>The instinct that makes you crash, in 30 seconds.</p></div><em>Posted</em></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ol class="how__steps">
+        <li class="how__step" data-hstep="0"><span class="how__n">01 · Idea</span><h3>Say what it's about.</h3><p>One sentence in plain words. Pick a style with a slash command, or ask Claude for ideas that fit your niche.</p></li>
+        <li class="how__step" data-hstep="1"><span class="how__n">02 · Script</span><h3>It writes a script people finish.</h3><p>A hook in the first line, one open loop, a turn every few seconds and an ending that loops back to the start. Shaped by 49 sections of story craft and 10 master prompts.</p></li>
+        <li class="how__step" data-hstep="2"><span class="how__n">03 · Scenes</span><h3>It builds every shot in Blender.</h3><p>Sets, characters, lights and camera moves come from the style's own presets, so your 50th Short looks as good as your first.</p></li>
+        <li class="how__step" data-hstep="3"><span class="how__n">04 · Render</span><h3>It renders on your computer.</h3><p>No credits and no cloud queue. The finished MP4 lands in your videos folder, ready to post.</p></li>
+        <li class="how__step" data-hstep="4"><span class="how__n">05 · Post</span><h3>It captions and posts it for you.</h3><p>Claude writes the captions and posts to YouTube, Instagram and X through a scheduler like Buffer. Connect your accounts once, then it's hands-off.</p></li>
+      </ol>
+    </div>
+    <p class="note">Illustrated. The script lines and captions are samples written for this page; the clip is a real Toon Story render. Posting runs through a scheduler like Buffer on free plans, within each tool's limits.</p>
+  </div>
+</section>
+
+<!-- IDEAS -->
+<section class="sec" id="ideas">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">Never stuck</p>
+      <h2>Out of ideas? <span class="grad">Ask for five.</span></h2>
+      <p>Type <code>/pick-idea</code> and Claude suggests topics shaped by our research into what goes viral in your style. Pick one or let Claude choose. It makes the Short, writes the captions and posts it.</p>
+    </div>
+
+    <figure class="iwin" data-idemo data-reveal>
       <div class="iwin__app" aria-hidden="true">
         <div class="iwin__top">
           <span class="iwin__dots"><i></i><i></i><i></i></span>
@@ -179,23 +380,23 @@
             <li data-stage="3">Render</li>
             <li data-stage="4">Post</li>
           </ol>
-          <span class="chat__proj"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M2 4.5A1.5 1.5 0 0 1 3.5 3h3l1.5 1.5h4.5A1.5 1.5 0 0 1 14 6v5.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 11.5z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span>Reelsmith Styles</span></span>
+          <span class="chat__proj"><svg width="14" height="14"><use href="#i-folder"/></svg><span>Reelsmith Styles</span></span>
         </div>
         <div class="iwin__main">
           <div class="iwin__chat">
             <div class="iwin__body">
               <div class="bubble bubble--me" data-step="0"><span class="cmd">/pick-idea</span> <span class="cmd">/roblox-stories</span></div>
-              <p class="ai__line" data-step="1">Here are 5 Roblox Stories ideas, ranked for watch time:</p>
+              <p class="ai__line" data-step="1"><span class="spark"></span>Here are 5 Roblox Stories ideas, ranked for watch time:</p>
               <ol class="idea-list">
-                <li data-step="2"><span>Every lie you tell makes your avatar one block shorter.</span></li>
-                <li data-step="2"><span>The shop sells luck, and the price goes up every time you buy.</span></li>
-                <li data-step="2" data-pick><span>A door appears on your 13th birthday. Only you can see it.</span><em>Picked</em></li>
-                <li data-step="2"><span>You wake up as the last player on a server that never shuts down.</span></li>
-                <li data-step="2"><span>Your pet starts warning you about the other players.</span></li>
+                <li data-step="2"><span>Every lie you tell makes your avatar one block shorter.</span><i class="idea-list__s" style="--s:.62"></i></li>
+                <li data-step="2"><span>The shop sells luck, and the price goes up every time you buy.</span><i class="idea-list__s" style="--s:.74"></i></li>
+                <li data-step="2" data-pick><span>A door appears on your 13th birthday. Only you can see it.</span><i class="idea-list__s" style="--s:.95"></i><em>Picked</em></li>
+                <li data-step="2"><span>You wake up as the last player on a server that never shuts down.</span><i class="idea-list__s" style="--s:.81"></i></li>
+                <li data-step="2"><span>Your pet starts warning you about the other players.</span><i class="idea-list__s" style="--s:.58"></i></li>
               </ol>
               <p class="ai__line" data-step="3">Number 3 opens on a mystery and pays it off in the last line. Making it now.</p>
             </div>
-            <div class="chat__input"><span class="chat__field"><span class="chat__ph" data-ph>Reply to Claude</span><span data-prompt></span><span class="caret"></span></span><i><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3m-4 4 4-4 4 4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
+            <div class="chat__input"><span class="chat__field"><span class="chat__ph" data-ph>Reply to Claude</span><span data-prompt></span><span class="caret"></span></span><i><svg width="14" height="14"><use href="#i-send"/></svg></i></div>
           </div>
           <div class="iwin__out">
             <div class="iwin__phone">
@@ -206,121 +407,88 @@
               </div>
             </div>
             <ul class="posts" data-step="4">
-              <li><span class="posts__ic"><svg viewBox="0 0 20 20" width="16" height="16"><rect x="1.5" y="4" width="17" height="12" rx="3.5" fill="currentColor"/><path d="M8.3 7.4v5.2l4.4-2.6z" fill="#fff"/></svg></span>YouTube<em data-post>Posting</em></li>
-              <li><span class="posts__ic"><svg viewBox="0 0 20 20" width="16" height="16"><rect x="2.5" y="2.5" width="15" height="15" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="10" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="14.4" cy="5.7" r="1" fill="currentColor"/></svg></span>Instagram<em data-post>Posting</em></li>
-              <li><span class="posts__ic"><svg viewBox="0 0 20 20" width="16" height="16"><path d="M3.5 3.5l13 13m0-13l-13 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>X<em data-post>Posting</em></li>
+              <li><span class="posts__ic"><svg width="16" height="16"><use href="#i-yt"/></svg></span>YouTube<em data-post>Posting</em></li>
+              <li><span class="posts__ic"><svg width="16" height="16"><use href="#i-ig"/></svg></span>Instagram<em data-post>Posting</em></li>
+              <li><span class="posts__ic"><svg width="16" height="16"><use href="#i-x"/></svg></span>X<em data-post>Posting</em></li>
             </ul>
           </div>
         </div>
       </div>
-      <figcaption class="iwin__note">An illustrated chat. The ideas are samples written for this page; the clip is a real Roblox Stories render. Posting runs through a scheduler like Buffer after you connect your accounts once by following the guide. It works on free plans, within each tool's limits. Reelsmith isn't made by or partnered with Buffer, YouTube, Instagram or X, and no tool can promise views.</figcaption>
+      <figcaption class="note">An illustrated chat. The ideas are samples written for this page; the clip is a real Roblox Stories render. Posting runs through a scheduler like Buffer after you connect your accounts once by following the guide. It works on free plans, within each tool's limits. Reelsmith isn't made by or partnered with Buffer, YouTube, Instagram or X, and no tool can promise views.</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="sec" id="get">
-  <div class="wrap">
-    <div class="split-head">
-      <h2>Here's exactly what you get.</h2>
-      <p>Everything below comes in the bundle for $41.74, paid once. It all runs inside the Claude app on your own computer.</p>
-    </div>
-    <div class="bento">
-      <div class="tile tile--styles">
-        <h3>4 ready-made video styles</h3>
-        <p>Each style is a folder with its own presets, sets and tools, so every Short keeps the same look.</p>
-        <ul class="tile__looks">
-          <li><img src="/media/clips/explainer-field.webp" alt="" loading="lazy" width="135" height="240"><span>3D Explainer</span></li>
-          <li><img src="/media/clips/roblox-x-door.webp" alt="" loading="lazy" width="135" height="240"><span>Roblox Stories</span></li>
-          <li><img src="/media/clips/ps1-chips.webp" alt="" loading="lazy" width="135" height="240"><span>PS1 style</span></li>
-          <li><img src="/media/clips/toon-story.webp" alt="" loading="lazy" width="135" height="240"><span>Toon Story</span></li>
-        </ul>
-      </div>
-      <div class="tile tile--script">
-        <h3>A script writer built in</h3>
-        <p>The script skill and its 10 master prompts shape every video for watch time.</p>
-        <ol class="beatline">
-          <li><b>Hook</b> in the first line</li>
-          <li><b>Open loop</b> that keeps them watching</li>
-          <li><b>Ending</b> that loops back to the start</li>
-        </ol>
-      </div>
-      <div class="tile tile--ideas">
-        <h3>Ideas and auto-posting</h3>
-        <p>Claude picks an idea, makes the Short, writes captions and posts it to YouTube, Instagram and X through Buffer.</p>
-        <a class="tile__link" href="#ideas">See how it works</a>
-      </div>
-      <div class="tile tile--setup">
-        <h3>One-step setup</h3>
-        <ul class="checks">
-          <li>Checks your computer</li>
-          <li>Installs Blender</li>
-          <li>Installs Python and ffmpeg</li>
-        </ul>
-      </div>
-      <div class="tile tile--ink">
-        <p class="tile__big">No limit</p>
-        <p>Make as many videos as you want. No credits, no monthly bill, and every 1.x update of each style is included.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
+<!-- STYLES -->
 <section class="sec" id="styles">
   <div class="wrap">
-    <h2>Pick the style that fits your channel.</h2>
-    <div class="picker" data-tabs>
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">The styles</p>
+      <h2>Four looks. <span class="grad">Pick the one that fits your channel.</span></h2>
+      <p>Each one is a complete style with its own presets, sets and tools. Get all four in the bundle, or just the one you need.</p>
+    </div>
+    <div class="picker" data-tabs data-reveal>
       <div class="picker__list" role="tablist" aria-label="Styles" aria-orientation="vertical">
-        <button type="button" role="tab" id="t-explainer" aria-controls="p-explainer" aria-selected="true"><span class="picker__name">3D Explainer</span><span class="picker__meta">87.7B niche views</span></button>
-        <button type="button" role="tab" id="t-roblox" aria-controls="p-roblox" aria-selected="false" tabindex="-1"><span class="picker__name">Roblox Stories</span><span class="picker__meta">6.7B niche views</span></button>
-        <button type="button" role="tab" id="t-ps1" aria-controls="p-ps1" aria-selected="false" tabindex="-1"><span class="picker__name">PS1 style</span><span class="picker__meta">203.7M niche views</span></button>
-        <button type="button" role="tab" id="t-toon" aria-controls="p-toon" aria-selected="false" tabindex="-1"><span class="picker__name">Toon Story</span><span class="picker__meta">489.7M niche views</span></button>
+        <button type="button" role="tab" id="t-explainer" aria-controls="p-explainer" aria-selected="true"><img src="/media/clips/explainer-field.webp" alt="" width="40" height="72" loading="lazy"><span class="picker__name">3D Explainer</span><span class="picker__meta">87.7B niche views</span></button>
+        <button type="button" role="tab" id="t-roblox" aria-controls="p-roblox" aria-selected="false" tabindex="-1"><img src="/media/clips/roblox-hyper-luck.webp" alt="" width="40" height="72" loading="lazy"><span class="picker__name">Roblox Stories</span><span class="picker__meta">6.7B niche views</span></button>
+        <button type="button" role="tab" id="t-ps1" aria-controls="p-ps1" aria-selected="false" tabindex="-1"><img src="/media/clips/ps1-chips.webp" alt="" width="40" height="72" loading="lazy"><span class="picker__name">PS1 style</span><span class="picker__meta">203.7M niche views</span></button>
+        <button type="button" role="tab" id="t-toon" aria-controls="p-toon" aria-selected="false" tabindex="-1"><img src="/media/clips/toon-story.webp" alt="" width="40" height="72" loading="lazy"><span class="picker__name">Toon Story</span><span class="picker__meta">489.7M niche views</span></button>
       </div>
 
-      <article class="panel" role="tabpanel" id="p-explainer" aria-labelledby="t-explainer">
-        <video class="panel__vid" data-tabvid muted loop playsinline preload="none" poster="/media/clips/explainer-field.webp" src="/media/clips/explainer-field.mp4" width="270" height="480"></video>
-        <div class="panel__body">
-          <h3>3D Explainer</h3>
-          <p class="panel__for">Body facts, how things work and what-if science. The biggest Short in this niche has 88M views.</p>
-          <ul class="ticks"><li>Approved studio and story-scene presets</li><li>Cutaway, cross-section and camera-whip tools</li><li>Free models and materials in one command</li></ul>
-          <p class="panel__fine">People on screen: bring a rigged character or use a free one.</p>
-          <a class="btn btn--quiet" data-buy="explainer" href="https://whop.com/checkout/plan_K46lMgdJm9zz1/">Get 3D Explainer for $34</a>
-        </div>
-      </article>
+      <div class="panels">
+        <article class="panel" role="tabpanel" id="p-explainer" aria-labelledby="t-explainer">
+          <div class="panel__media"><video class="panel__vid" muted loop playsinline preload="none" poster="/media/clips/explainer-field.webp" data-src="/media/clips/explainer-field.mp4" width="270" height="480"></video></div>
+          <div class="panel__body">
+            <p class="panel__views">Top Short in this niche: <b>88M views</b></p>
+            <h3>3D Explainer</h3>
+            <p class="panel__for">Body facts, how things work and what-if science, in the clean studio look that made this the biggest niche on the page.</p>
+            <ul class="ticks"><li>Approved studio and story-scene presets</li><li>Cutaway, cross-section and camera-whip tools</li><li>Free models and materials in one command</li></ul>
+            <p class="panel__fine">People on screen: bring a rigged character or use a free one.</p>
+            <a class="btn btn--quiet" data-buy="explainer" href="https://whop.com/checkout/plan_K46lMgdJm9zz1/">Get 3D Explainer for $34</a>
+          </div>
+        </article>
 
-      <article class="panel" role="tabpanel" id="p-roblox" aria-labelledby="t-roblox">
-        <video data-audio class="panel__vid" data-tabvid muted loop playsinline preload="none" poster="/media/clips/roblox-hyper-luck.webp" src="/media/clips/roblox-hyper-luck.mp4" width="270" height="480"></video>
-        <div class="panel__body">
-          <h3>Roblox Stories</h3>
-          <p class="panel__for">Roblox what-ifs, game rules and kid-safe comedy. The biggest Short in this niche has 86M views.</p>
-          <ul class="ticks"><li>All three Roblox tiers</li><li>Its Blender style and set libraries</li><li>Its written standard of real Roblox Shorts</li></ul>
-          <a class="btn btn--quiet" data-buy="roblox" href="https://whop.com/checkout/plan_okOrlBxP8VYPL/">Get Roblox Stories for $34</a>
-        </div>
-      </article>
+        <article class="panel" role="tabpanel" id="p-roblox" aria-labelledby="t-roblox" hidden>
+          <div class="panel__media"><video data-audio class="panel__vid" muted loop playsinline preload="none" poster="/media/clips/roblox-hyper-luck.webp" data-src="/media/clips/roblox-hyper-luck.mp4" width="270" height="480"></video></div>
+          <div class="panel__body">
+            <p class="panel__views">Top Short in this niche: <b>86M views</b></p>
+            <h3>Roblox Stories</h3>
+            <p class="panel__for">Roblox what-ifs, game rules and kid-safe comedy, in the blocky look a huge young audience already binges.</p>
+            <ul class="ticks"><li>All three Roblox tiers</li><li>Its Blender style and set libraries</li><li>Its written standard of real Roblox Shorts</li></ul>
+            <a class="btn btn--quiet" data-buy="roblox" href="https://whop.com/checkout/plan_okOrlBxP8VYPL/">Get Roblox Stories for $34</a>
+          </div>
+        </article>
 
-      <article class="panel" role="tabpanel" id="p-ps1" aria-labelledby="t-ps1">
-        <video class="panel__vid" data-tabvid muted loop playsinline preload="none" poster="/media/clips/ps1-chips.webp" src="/media/clips/ps1-chips.mp4" width="270" height="480"></video>
-        <div class="panel__body">
-          <h3>PS1 style</h3>
-          <p class="panel__for">Casino stories, confessions, schemes and retro nostalgia. The biggest Short in this niche has 38.5M views.</p>
-          <ul class="ticks"><li>20 photo-face actors with 18 expressions each</li><li>Set kits, rig, lighting and the calibrated grade</li><li>The retro finish: pixel grid, bloom, grain</li></ul>
-          <p class="panel__fine">Bodies: bring low-poly PS1 characters. The bodies in our clips come from a pack you add.</p>
-          <a class="btn btn--quiet" data-buy="ps1" href="https://whop.com/checkout/plan_G6NevVNBYrJxX/">Get PS1 style for $34</a>
-        </div>
-      </article>
+        <article class="panel" role="tabpanel" id="p-ps1" aria-labelledby="t-ps1" hidden>
+          <div class="panel__media"><video class="panel__vid" muted loop playsinline preload="none" poster="/media/clips/ps1-chips.webp" data-src="/media/clips/ps1-chips.mp4" width="270" height="480"></video></div>
+          <div class="panel__body">
+            <p class="panel__views">Top Short in this niche: <b>38.5M views</b></p>
+            <h3>PS1 style</h3>
+            <p class="panel__for">Casino stories, confessions, schemes and retro nostalgia, with the crunchy low-poly finish people stop scrolling for.</p>
+            <ul class="ticks"><li>20 photo-face actors with 18 expressions each</li><li>Set kits, rig, lighting and the calibrated grade</li><li>The retro finish: pixel grid, bloom, grain</li></ul>
+            <p class="panel__fine">Bodies: bring low-poly PS1 characters. The bodies in our clips come from a pack you add.</p>
+            <a class="btn btn--quiet" data-buy="ps1" href="https://whop.com/checkout/plan_G6NevVNBYrJxX/">Get PS1 style for $34</a>
+          </div>
+        </article>
 
-      <article class="panel" role="tabpanel" id="p-toon" aria-labelledby="t-toon">
-        <video data-audio class="panel__vid" data-tabvid muted loop playsinline preload="none" poster="/media/clips/toon-story.webp" src="/media/clips/toon-story.mp4" width="270" height="480"></video>
-        <div class="panel__body">
-          <h3>Toon Story</h3>
-          <p class="panel__for">True stories, twists and life lessons in a warm cartoon look. The biggest Short in this niche has 36.2M views.</p>
-          <ul class="ticks"><li>The full playbook and code kit</li><li>Lighting presets and the set check</li><li>Character, prop and camera tools</li></ul>
-          <a class="btn btn--quiet" data-buy="toon" href="https://whop.com/checkout/plan_dlq78x1DGRh0v/">Get Toon Story for $34</a>
-        </div>
-      </article>
+        <article class="panel" role="tabpanel" id="p-toon" aria-labelledby="t-toon" hidden>
+          <div class="panel__media"><video data-audio class="panel__vid" muted loop playsinline preload="none" poster="/media/clips/toon-story.webp" data-src="/media/clips/toon-story.mp4" width="270" height="480"></video></div>
+          <div class="panel__body">
+            <p class="panel__views">Top Short in this niche: <b>36.2M views</b></p>
+            <h3>Toon Story</h3>
+            <p class="panel__for">True stories, twists and life lessons in a warm cartoon look that works for any topic you can tell as a story.</p>
+            <ul class="ticks"><li>The full playbook and code kit</li><li>Lighting presets and the set check</li><li>Character, prop and camera tools</li></ul>
+            <a class="btn btn--quiet" data-buy="toon" href="https://whop.com/checkout/plan_dlq78x1DGRh0v/">Get Toon Story for $34</a>
+          </div>
+        </article>
+      </div>
     </div>
 
-    <h3 class="strip-title">More Shorts made with these styles</h3>
-    <ul class="strip" aria-label="More sample Shorts">
+    <div class="strip-head">
+      <h3>More Shorts made with these styles</h3>
+      <div class="strip-nav"><button type="button" data-strip="-1" aria-label="Scroll back"><svg width="16" height="16" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button><button type="button" data-strip="1" aria-label="Scroll forward"><svg width="16" height="16"><use href="#i-arrow"/></svg></button></div>
+    </div>
+    <ul class="strip" aria-label="More sample Shorts" data-stripl>
       <li><video data-audio data-lazy muted loop playsinline preload="none" data-src="/media/full/instinct.mp4" poster="/media/full/instinct.webp" width="200" height="356"></video><p>The Instinct That Makes You Crash<span>Toon Story</span></p></li>
       <li><video data-audio data-lazy muted loop playsinline preload="none" data-src="/media/clips/roblox-stories-tree.mp4" poster="/media/clips/roblox-stories-tree.webp" width="200" height="356"></video><p>The Tree Beside the Empty Road<span>Roblox Stories</span></p></li>
       <li><video data-lazy muted loop playsinline preload="none" data-src="/media/clips/ps1-casino.mp4" poster="/media/clips/ps1-casino.webp" width="200" height="356"></video><p>The dealer's confession<span>PS1 style</span></p></li>
@@ -332,122 +500,194 @@
   </div>
 </section>
 
-<section class="sec sec--ink" id="script">
+<!-- WHAT YOU GET -->
+<section class="sec" id="get">
   <div class="wrap">
-    <div class="split-head">
-      <h2>Every script is written to be watched to the end.</h2>
-      <p>The script skill carries 49 sections of story knowledge and 10 master prompts. It shapes every Short the same way, because watch time is what gets a Short shown to more people.</p>
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">What's inside</p>
+      <h2>Everything you get <span class="grad">for $41.74.</span></h2>
+      <p>It all runs inside the Claude app on your own computer. Pay once and it's yours.</p>
     </div>
-    <ol class="beats">
-      <li><span class="beats__at">First line</span><strong>A hook in the first line</strong><span>The reason to stay arrives before anyone can swipe.</span></li>
-      <li><span class="beats__at">Early</span><strong>One open loop</strong><span>A question raised early and answered late.</span></li>
-      <li><span class="beats__at">All the way</span><strong>A turn every few seconds</strong><span>Something new keeps landing, so attention holds.</span></li>
-      <li><span class="beats__at">Last line</span><strong>An ending that loops</strong><span>The last line leads back into the first, so it plays again.</span></li>
-    </ol>
+    <div class="bento">
+      <div class="tile tile--styles" data-reveal>
+        <h3>4 ready-made video styles</h3>
+        <p>Each style is a folder with its own presets, sets and tools, so every Short keeps the same look.</p>
+        <ul class="tile__looks">
+          <li><span class="look"><img src="/media/clips/explainer-field.webp" alt="" loading="lazy" width="135" height="240"><video muted loop playsinline preload="none" data-src="/media/clips/explainer-field.mp4"></video></span><span>3D Explainer</span></li>
+          <li><span class="look"><img src="/media/clips/roblox-x-door.webp" alt="" loading="lazy" width="135" height="240"><video muted loop playsinline preload="none" data-src="/media/clips/roblox-x-door.mp4"></video></span><span>Roblox Stories</span></li>
+          <li><span class="look"><img src="/media/clips/ps1-chips.webp" alt="" loading="lazy" width="135" height="240"><video muted loop playsinline preload="none" data-src="/media/clips/ps1-chips.mp4"></video></span><span>PS1 style</span></li>
+          <li><span class="look"><img src="/media/clips/toon-story.webp" alt="" loading="lazy" width="135" height="240"><video muted loop playsinline preload="none" data-src="/media/clips/toon-story.mp4"></video></span><span>Toon Story</span></li>
+        </ul>
+      </div>
+      <div class="tile tile--script" data-reveal>
+        <h3>A script writer built in</h3>
+        <p>The script skill and its 10 master prompts shape every video for watch time.</p>
+        <ol class="beatline">
+          <li><b>Hook</b> in the first line</li>
+          <li><b>Open loop</b> that keeps them watching</li>
+          <li><b>Ending</b> that loops back to the start</li>
+        </ol>
+      </div>
+      <div class="tile tile--ideas" data-reveal>
+        <h3>Ideas and auto-posting</h3>
+        <p>Claude picks an idea, makes the Short, writes captions and posts it to YouTube, Instagram and X through Buffer.</p>
+        <div class="mini-posts" aria-hidden="true"><span><svg width="14" height="14"><use href="#i-yt"/></svg></span><span><svg width="14" height="14"><use href="#i-ig"/></svg></span><span><svg width="14" height="14"><use href="#i-x"/></svg></span></div>
+        <a class="tile__link" href="#ideas">See it pick an idea <svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="tile tile--setup" data-reveal>
+        <h3>One-step setup</h3>
+        <p>Type one line and it gets your computer ready.</p>
+        <div class="term" aria-hidden="true">
+          <p><span class="term__p">›</span> read START.md</p>
+          <p style="--i:1"><span class="term__ok">✓</span> Checked your computer</p>
+          <p style="--i:2"><span class="term__ok">✓</span> Installed Blender</p>
+          <p style="--i:3"><span class="term__ok">✓</span> Installed Python and ffmpeg</p>
+          <p style="--i:4" class="term__ready">Ready. Tell me your first idea.</p>
+        </div>
+      </div>
+      <div class="tile tile--ink" data-reveal>
+        <p class="tile__big">No limit</p>
+        <p>Make as many videos as you want. No credits, no monthly bill, and every 1.x update of each style is included.</p>
+        <div class="files" aria-hidden="true"><ul>
+          <li>birthday-door.mp4</li><li>blood-clot.mp4</li><li>instinct.mp4</li><li>dealer.mp4</li><li>tree-road.mp4</li><li>hyper-luck.mp4</li>
+          <li>birthday-door.mp4</li><li>blood-clot.mp4</li><li>instinct.mp4</li><li>dealer.mp4</li><li>tree-road.mp4</li><li>hyper-luck.mp4</li>
+        </ul></div>
+      </div>
+      <div class="tile tile--long" data-reveal>
+        <h3>Long videos too</h3>
+        <p>The long-form prompt makes 8 to 12 minute YouTube videos in the same style.</p>
+        <div class="longbar" aria-hidden="true"><span>0:00</span><i><b></b></i><span>12:00</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
+<!-- MONEY -->
 <section class="sec" id="money">
   <div class="wrap">
-    <div class="split-head">
-      <h2>You don't need to be the biggest channel to get paid.</h2>
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">The upside</p>
+      <h2>You don't need to be the biggest channel <span class="grad">to get paid.</span></h2>
       <p>Channels with 200K to 900K subscribers in these same styles, and what their views are estimated to be worth.</p>
     </div>
-    <div class="earn-wrap">
-      <table class="earn">
+    <div class="earn-wrap" data-reveal>
+      <table class="earn" data-earn>
         <thead><tr><th scope="col">Channel</th><th scope="col">Views</th><th scope="col">Estimated earnings</th></tr></thead>
         <tbody>
-          <tr><th scope="row"><a href="https://www.youtube.com/@Potemer" target="_blank" rel="noopener">Potemer</a></th><td><span class="earn__bar" style="--w:100%"></span>4.2B</td><td>$126K to $421K</td></tr>
-          <tr><th scope="row"><a href="https://www.youtube.com/@Gneef" target="_blank" rel="noopener">Gneef</a></th><td><span class="earn__bar" style="--w:55%"></span>2.3B</td><td>$68K to $228K</td></tr>
-          <tr><th scope="row"><a href="https://www.youtube.com/@nykentertain" target="_blank" rel="noopener">NYKentertain</a></th><td><span class="earn__bar" style="--w:38%"></span>1.6B</td><td>$47K to $158K</td></tr>
-          <tr><th scope="row"><a href="https://www.youtube.com/@zeckfelms" target="_blank" rel="noopener">Zeck Felms</a></th><td><span class="earn__bar" style="--w:28.6%"></span>1.2B</td><td>$35K to $116K</td></tr>
-          <tr><th scope="row"><a href="https://www.youtube.com/@RicksClips3000" target="_blank" rel="noopener">Ricks Clips</a></th><td><span class="earn__bar" style="--w:11.7%"></span>489.7M</td><td>$15K to $49K</td></tr>
-          <tr><th scope="row"><a href="https://www.youtube.com/@sensbloxx" target="_blank" rel="noopener">SensBlox</a></th><td><span class="earn__bar" style="--w:4.9%"></span>205.5M</td><td>$6.2K to $21K</td></tr>
-          <tr><th scope="row"><a href="https://www.youtube.com/@LoadedDiceShorts" target="_blank" rel="noopener">Loaded Dice</a></th><td><span class="earn__bar" style="--w:4.85%"></span>203.7M</td><td>$6.1K to $20K</td></tr>
+          <tr><th scope="row"><a href="https://www.youtube.com/@Potemer" target="_blank" rel="noopener">Potemer</a></th><td><span class="earn__bar" style="--w:1"></span>4.2B</td><td>$126K to $421K</td></tr>
+          <tr><th scope="row"><a href="https://www.youtube.com/@Gneef" target="_blank" rel="noopener">Gneef</a></th><td><span class="earn__bar" style="--w:.55"></span>2.3B</td><td>$68K to $228K</td></tr>
+          <tr><th scope="row"><a href="https://www.youtube.com/@nykentertain" target="_blank" rel="noopener">NYKentertain</a></th><td><span class="earn__bar" style="--w:.38"></span>1.6B</td><td>$47K to $158K</td></tr>
+          <tr><th scope="row"><a href="https://www.youtube.com/@zeckfelms" target="_blank" rel="noopener">Zeck Felms</a></th><td><span class="earn__bar" style="--w:.286"></span>1.2B</td><td>$35K to $116K</td></tr>
+          <tr><th scope="row"><a href="https://www.youtube.com/@RicksClips3000" target="_blank" rel="noopener">Ricks Clips</a></th><td><span class="earn__bar" style="--w:.117"></span>489.7M</td><td>$15K to $49K</td></tr>
+          <tr><th scope="row"><a href="https://www.youtube.com/@sensbloxx" target="_blank" rel="noopener">SensBlox</a></th><td><span class="earn__bar" style="--w:.049"></span>205.5M</td><td>$6.2K to $21K</td></tr>
+          <tr><th scope="row"><a href="https://www.youtube.com/@LoadedDiceShorts" target="_blank" rel="noopener">Loaded Dice</a></th><td><span class="earn__bar" style="--w:.0485"></span>203.7M</td><td>$6.1K to $20K</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="earn__top">At the top of the niche, <a href="https://www.youtube.com/@zackdfilms" target="_blank" rel="noopener">Zack D. Films</a> has 30M subscribers and 84.9B views, an estimated $2.5M to $8.5M.</p>
+    <p class="earn__top" data-reveal>At the top of the niche, <a href="https://www.youtube.com/@zackdfilms" target="_blank" rel="noopener">Zack D. Films</a> has 30M subscribers and 84.9B views, an estimated <b>$2.5M to $8.5M</b>.</p>
     <p class="note">Public counts read on Dec 10, 2026. These channels are not connected to Reelsmith and don't use these skills. Estimates only: views times $30 to $100 per million Shorts views (sources: <a href="https://vidiq.com/blog/post/youtube-shorts-monetization/" target="_blank" rel="noopener">vidIQ</a>, <a href="https://www.shopify.com/blog/youtube-shorts-monetization" target="_blank" rel="noopener">Shopify</a>, <a href="https://influencermarketinghub.com/youtube-shorts-rpm/" target="_blank" rel="noopener">Influencer Marketing Hub</a>). Your results depend on your ideas and how consistently you post.</p>
   </div>
 </section>
 
-<section class="sec sec--tint" id="offer">
-  <div class="wrap offer">
-    <div class="offer__main">
-      <h2>All four styles for less than the price of two.</h2>
-      <p class="offer__price"><span class="offer__now">$41.74</span><span class="offer__was">instead of <s>$59.99</s></span></p>
-      <p class="offer__sub">That's $10.44 a style. Bought one by one, the four cost $136.</p>
-      <ul class="ticks">
-        <li>All 4 style folders, each with its own presets, sets and tools</li>
-        <li>The script-writing skill and its 10 master prompts</li>
-        <li>A setup that checks your computer and installs what's missing</li>
-        <li>Every 1.x update of each style</li>
-        <li>Idea picking and auto-posting to YouTube, Instagram and X</li>
-        <li>No limit on how many videos you make</li>
-      </ul>
-      <a class="btn btn--lg" data-buy="bundle" href="https://whop.com/checkout/plan_W1FhfYmLG8v2B/">Get all four styles for $41.74</a>
-      <p class="offer__ends">The year-end price ends Dec 31. <span data-countdown></span></p>
-      <p class="offer__fine">Prices in US dollars. Secure checkout and payments by Whop. Only want one? <a href="#styles">Each style is $34.</a></p>
-    </div>
-    <div class="offer__side">
-      <div class="block">
-        <h3>If it won't run, you get your money back</h3>
-        <p>If it won't run on your computer after you follow the setup guide, email <a href="mailto:hello@usereelsmith.com">hello@usereelsmith.com</a> within 14 days of buying and we'll refund you in full.</p>
+<!-- OFFER -->
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="offer" data-reveal>
+      <div class="offer__main">
+        <p class="eyebrow">Year-end price</p>
+        <h2>All four styles for less than the price of two.</h2>
+        <p class="offer__price"><span class="offer__now">$41.74</span><span class="offer__was">instead of <s>$59.99</s></span></p>
+        <p class="offer__sub">That's $10.44 a style. Bought one by one, the four cost $136.</p>
+        <ul class="ticks">
+          <li>All 4 style folders, each with its own presets, sets and tools</li>
+          <li>The script-writing skill and its 10 master prompts</li>
+          <li>A setup that checks your computer and installs what's missing</li>
+          <li>Every 1.x update of each style</li>
+          <li>Idea picking and auto-posting to YouTube, Instagram and X</li>
+          <li>No limit on how many videos you make</li>
+        </ul>
+        <a class="btn btn--lg btn--glow btn--full" data-buy="bundle" href="https://whop.com/checkout/plan_W1FhfYmLG8v2B/">Get all four styles for $41.74</a>
+        <div class="clock" data-countdown aria-label="Time left at this price">
+          <p>The year-end price ends Dec 31</p>
+          <ol><li><b data-cd="d">--</b>days</li><li><b data-cd="h">--</b>hours</li><li><b data-cd="m">--</b>min</li><li><b data-cd="s">--</b>sec</li></ol>
+        </div>
+        <p class="offer__fine">Prices in US dollars. Secure checkout and payments by Whop. Only want one? <a href="#styles">Each style is $34.</a></p>
       </div>
-      <div class="block">
-        <h3>Check your computer first</h3>
-        <dl class="reqs">
-          <dt>Computer</dt><dd>Mac with M1 or newer, or a PC with an NVIDIA RTX card</dd>
-          <dt>Memory</dt><dd>16 GB RAM and 30 GB free space</dd>
-          <dt>Claude</dt><dd>A Pro or Max plan</dd>
-          <dt>Free tools</dt><dd>Blender, Python and ffmpeg. The setup installs them.</dd>
-        </dl>
-        <p class="block__warn">Every video renders on your own computer. It won't work on a phone, tablet or Chromebook.</p>
+      <div class="offer__side">
+        <div class="block block--refund">
+          <h3>If it won't run, you get your money back</h3>
+          <p>If it won't run on your computer after you follow the setup guide, email <a href="mailto:hello@usereelsmith.com">hello@usereelsmith.com</a> within 14 days of buying and we'll refund you in full.</p>
+        </div>
+        <div class="block">
+          <h3>Check your computer first</h3>
+          <dl class="reqs">
+            <dt>Computer</dt><dd>Mac with M1 or newer, or a PC with an NVIDIA RTX card</dd>
+            <dt>Memory</dt><dd>16 GB RAM and 30 GB free space</dd>
+            <dt>Claude</dt><dd>A Pro or Max plan</dd>
+            <dt>Free tools</dt><dd>Blender, Python and ffmpeg. The setup installs them.</dd>
+          </dl>
+          <p class="block__warn">Every video renders on your own computer. It won't work on a phone, tablet or Chromebook.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- AFTER -->
 <section class="sec" id="after">
   <div class="wrap">
-    <h2>From checkout to your first Short.</h2>
-    <ol class="steps">
-      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 19h14"/></svg><h3>Open it on Whop</h3><p>Whop emails your order confirmation. Sign in on Whop with the same email to download one zip per style, plus the script skill.</p></li>
-      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4l2 2h9A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg><h3>Unzip somewhere simple</h3><p>For example Documents/Reelsmith Styles. For PS1, keep the two face-pack zips next to the folder.</p></li>
-      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4 3v-3H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg><h3>Open the folder in Claude</h3><p>In the Claude desktop app, open it as a Project or folder. Use the Code tab if you see one.</p></li>
-      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l5 6-5 6M12 18h8"/></svg><h3>Type <code>read START.md</code></h3><p>Setup checks your computer and installs Blender, Python and ffmpeg if they're missing.</p></li>
-      <li><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg><h3>Say your idea</h3><p>One sentence. The finished MP4 lands in the videos folder, ready to post.</p></li>
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">After you buy</p>
+      <h2>From checkout to your first Short.</h2>
+      <p>Five steps, about as hard as opening a folder.</p>
+    </div>
+    <ol class="steps" data-steps>
+      <li data-reveal><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 19h14"/></svg><h3>Open it on Whop</h3><p>Whop emails your order confirmation. Sign in on Whop with the same email to download one zip per style, plus the script skill.</p></li>
+      <li data-reveal><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4l2 2h9A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg><h3>Unzip somewhere simple</h3><p>For example Documents/Reelsmith Styles. For PS1, keep the two face-pack zips next to the folder.</p></li>
+      <li data-reveal><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4 3v-3H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg><h3>Open the folder in Claude</h3><p>In the Claude desktop app, open it as a Project or folder. Use the Code tab if you see one.</p></li>
+      <li data-reveal><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l5 6-5 6M12 18h8"/></svg><h3>Type <code>read START.md</code></h3><p>Setup checks your computer and installs Blender, Python and ffmpeg if they're missing.</p></li>
+      <li data-reveal><svg class="step__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg><h3>Say your idea</h3><p>One sentence. The finished MP4 lands in the videos folder, ready to post.</p></li>
     </ol>
     <p class="note">The skills are new, so there are no buyer reviews yet. 117 creators in 49 countries already use these styles in our app.</p>
   </div>
 </section>
 
-<section class="sec sec--tint" id="faq">
+<!-- FAQ -->
+<section class="sec" id="faq">
   <div class="wrap faq-wrap">
-    <h2>Questions before you buy</h2>
-    <div class="faq">
-      <details><summary>Do Shorts really pay?</summary><p>They can. Channels in these four styles have over 95 billion public views, and at the usual estimate of $30 to $100 per million Shorts views that adds up to millions. Those are estimates, not promises. <a href="#money">See the numbers and the method.</a></p></details>
-      <details><summary>I can't code. Can I still use it?</summary><p>Yes. You never write code. You type your idea in plain words and Claude writes the script, builds the scene and renders the video. Setup installs the tools it needs.</p></details>
-      <details><summary>Will it run on my computer?</summary><p>You need a Mac with M1 or newer, or a PC with an NVIDIA RTX card, 16 GB RAM, 30 GB free space and a Claude Pro or Max plan. If it won't run after you follow the setup guide, email <a href="mailto:hello@usereelsmith.com">hello@usereelsmith.com</a> within 14 days for a full refund.</p></details>
-      <details><summary>Why pay once instead of a subscription?</summary><p>Because it's a folder, not a service. It runs on your computer with your own Claude, so there are no credits, no monthly fee and no cap on videos.</p></details>
-      <details><summary>What isn't included?</summary><p>Your Claude plan and music for your videos. For 3D Explainer, people on screen are a rigged character you bring or a free one. For PS1, the low-poly bodies come from a pack you add.</p></details>
-      <details><summary>How does auto-posting work?</summary><p>The posting skill walks you through connecting your YouTube, Instagram and X accounts to a scheduler like Buffer, once. After that, Claude writes the captions and posts each Short for you, on free plans, within each tool's limits.</p></details>
-      <details><summary>Can I make long videos too?</summary><p>Yes. The long-form prompt makes 8 to 12 minute YouTube videos in the same style.</p></details>
-      <details><summary>How do I get it after paying?</summary><p>You pay on Whop and get an order confirmation email. Sign in on Whop with that same email to open Reelsmith and download the files: one zip per style, plus the script skill.</p></details>
-      <details><summary>Is it a Claude skill I install?</summary><p>The style folders open in the Claude desktop app as a Project or folder, starting with <code>read START.md</code>. The script-writing skill goes into <code>~/.claude/skills/</code>.</p></details>
-      <details><summary>Can I share it?</summary><p>No. One purchase is for one person. You may sell and post the videos you make with it.</p></details>
-      <details><summary>Who do I contact for help?</summary><p>Email <a href="mailto:hello@usereelsmith.com">hello@usereelsmith.com</a> and we'll help you get your first video out.</p></details>
+    <div class="faq-side" data-reveal>
+      <p class="eyebrow">Questions</p>
+      <h2>Before you buy.</h2>
+      <p>Still unsure? Email <a href="mailto:hello@usereelsmith.com">hello@usereelsmith.com</a> and a real person answers.</p>
+    </div>
+    <div class="faq" data-reveal>
+      <details><summary>Do Shorts really pay?</summary><div><p>They can. Channels in these four styles have over 95 billion public views, and at the usual estimate of $30 to $100 per million Shorts views that adds up to millions. Those are estimates, not promises. <a href="#money">See the numbers and the method.</a></p></div></details>
+      <details><summary>I can't code. Can I still use it?</summary><div><p>Yes. You never write code. You type your idea in plain words and Claude writes the script, builds the scene and renders the video. Setup installs the tools it needs.</p></div></details>
+      <details><summary>Will it run on my computer?</summary><div><p>You need a Mac with M1 or newer, or a PC with an NVIDIA RTX card, 16 GB RAM, 30 GB free space and a Claude Pro or Max plan. If it won't run after you follow the setup guide, email <a href="mailto:hello@usereelsmith.com">hello@usereelsmith.com</a> within 14 days for a full refund.</p></div></details>
+      <details><summary>Why pay once instead of a subscription?</summary><div><p>Because it's a folder, not a service. It runs on your computer with your own Claude, so there are no credits, no monthly fee and no cap on videos.</p></div></details>
+      <details><summary>What isn't included?</summary><div><p>Your Claude plan and music for your videos. For 3D Explainer, people on screen are a rigged character you bring or a free one. For PS1, the low-poly bodies come from a pack you add.</p></div></details>
+      <details><summary>How does auto-posting work?</summary><div><p>The posting skill walks you through connecting your YouTube, Instagram and X accounts to a scheduler like Buffer, once. After that, Claude writes the captions and posts each Short for you, on free plans, within each tool's limits.</p></div></details>
+      <details><summary>Can I make long videos too?</summary><div><p>Yes. The long-form prompt makes 8 to 12 minute YouTube videos in the same style.</p></div></details>
+      <details><summary>How do I get it after paying?</summary><div><p>You pay on Whop and get an order confirmation email. Sign in on Whop with that same email to open Reelsmith and download the files: one zip per style, plus the script skill.</p></div></details>
+      <details><summary>Is it a Claude skill I install?</summary><div><p>The style folders open in the Claude desktop app as a Project or folder, starting with <code>read START.md</code>. The script-writing skill goes into <code>~/.claude/skills/</code>.</p></div></details>
+      <details><summary>Can I share it?</summary><div><p>No. One purchase is for one person. You may sell and post the videos you make with it.</p></div></details>
+      <details><summary>Who do I contact for help?</summary><div><p>Email <a href="mailto:hello@usereelsmith.com">hello@usereelsmith.com</a> and we'll help you get your first video out.</p></div></details>
     </div>
   </div>
 </section>
 
+<!-- FINAL -->
 <section class="final">
-  <img class="final__bg" src="/img/final-bg.webp" alt="" loading="lazy" width="1600" height="887">
-  <div class="wrap final__in">
-    <h2>Your first Short could be rendering tonight.</h2>
-    <p>All four styles and the script skill, $41.74 once. The year-end price ends Dec 31.</p>
-    <a class="btn btn--lg btn--invert" data-buy="bundle" href="https://whop.com/checkout/plan_W1FhfYmLG8v2B/">Get all four styles</a>
+  <div class="final__wall" aria-hidden="true">
+    <div class="final__col"><img src="/media/clips/roblox-x-door.webp" alt="" loading="lazy"><img src="/media/clips/explainer-blood.webp" alt="" loading="lazy"><img src="/media/clips/toon-story.webp" alt="" loading="lazy"><img src="/media/clips/roblox-x-door.webp" alt="" loading="lazy"><img src="/media/clips/explainer-blood.webp" alt="" loading="lazy"><img src="/media/clips/toon-story.webp" alt="" loading="lazy"></div>
+    <div class="final__col final__col--up"><img src="/media/clips/ps1-chips.webp" alt="" loading="lazy"><img src="/media/full/instinct.webp" alt="" loading="lazy"><img src="/media/clips/roblox-hyper-luck.webp" alt="" loading="lazy"><img src="/media/clips/ps1-chips.webp" alt="" loading="lazy"><img src="/media/full/instinct.webp" alt="" loading="lazy"><img src="/media/clips/roblox-hyper-luck.webp" alt="" loading="lazy"></div>
+    <div class="final__col"><img src="/media/clips/explainer-field.webp" alt="" loading="lazy"><img src="/media/full/prisoner.webp" alt="" loading="lazy"><img src="/media/clips/roblox-stories-tree.webp" alt="" loading="lazy"><img src="/media/clips/explainer-field.webp" alt="" loading="lazy"><img src="/media/full/prisoner.webp" alt="" loading="lazy"><img src="/media/clips/roblox-stories-tree.webp" alt="" loading="lazy"></div>
+    <div class="final__col final__col--up"><img src="/media/clips/ps1-casino.webp" alt="" loading="lazy"><img src="/media/clips/roblox-fast-door.webp" alt="" loading="lazy"><img src="/media/clips/explainer-field.webp" alt="" loading="lazy"><img src="/media/clips/ps1-casino.webp" alt="" loading="lazy"><img src="/media/clips/roblox-fast-door.webp" alt="" loading="lazy"><img src="/media/clips/explainer-field.webp" alt="" loading="lazy"></div>
+  </div>
+  <div class="wrap final__in" data-reveal>
+    <h2>Your first Short could be <span class="grad">rendering tonight.</span></h2>
+    <p>All four styles and the script skill for $41.74, paid once. The year-end price ends Dec 31.</p>
+    <a class="btn btn--lg btn--glow" data-buy="bundle" href="https://whop.com/checkout/plan_W1FhfYmLG8v2B/">Get all four styles</a>
   </div>
 </section>
 
