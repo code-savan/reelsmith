@@ -189,55 +189,68 @@
     }
   }
 
-  /* Idea generator chat: ask, Claude picks, then renders */
+  /* Idea window: ask, Claude picks, renders, posts. Everything stays in place. */
   var idemo = document.querySelector("[data-idemo]");
   if (idemo) {
     var ivid = idemo.querySelector("[data-ivid]");
     var isteps = Array.prototype.slice.call(idemo.querySelectorAll("[data-step]"));
-    var ipick = idemo.querySelector("[data-pick]"), ipct = idemo.querySelector("[data-ipct]");
-    var iinput = idemo.querySelector(".chat__input");
+    var itrack = Array.prototype.slice.call(idemo.querySelectorAll("[data-stage]"));
+    var ipick = idemo.querySelector("[data-pick]"), irender = idemo.querySelector("[data-irender]"),
+        ilabel = idemo.querySelector("[data-ilabel]"), iinput = idemo.querySelector(".chat__input");
     var iposts = Array.prototype.slice.call(idemo.querySelectorAll("[data-post]"));
     idemo.querySelectorAll(".idea-list li").forEach(function (li, i) { li.style.setProperty("--n", i); });
     var itimers = [], irun = false;
     var ilater = function (fn, ms) { itimers.push(setTimeout(fn, ms)); };
     var ishow = function (n) { isteps.forEach(function (el) { if (+el.dataset.step === n) el.classList.add("is-on"); }); };
+    var stageTo = function (n) {
+      itrack.forEach(function (li) {
+        var k = +li.dataset.stage;
+        li.classList.toggle("is-on", k === n);
+        li.classList.toggle("is-past", k < n);
+      });
+    };
+    var ipct = function (n) { irender.style.setProperty("--p", n); ilabel.innerHTML = 'Rendering <b>' + n + "%</b>"; };
     var itype = typer(iinput, ilater);
+    var finish = function () {
+      isteps.forEach(function (el) { el.classList.add("is-on"); });
+      ipick.classList.add("is-pick");
+      stageTo(5);
+      irender.classList.add("is-off");
+      iposts.forEach(function (em) { em.textContent = "Posted"; em.classList.add("is-done"); });
+    };
     var istart = function () {
       itimers.forEach(clearTimeout); itimers = [];
       isteps.forEach(function (el) { el.classList.remove("is-on"); });
       ipick.classList.remove("is-pick");
-      ipct.textContent = "0%";
+      irender.classList.remove("is-off");
+      irender.style.setProperty("--p", 0);
+      ilabel.textContent = "Waiting for an idea";
       iposts.forEach(function (em) { em.textContent = "Posting"; em.classList.remove("is-done"); });
+      stageTo(1);
       var t = itype("/pick-idea /roblox-stories", 400, null, function () { ishow(0); });
-      t += 700; ilater(function () { ishow(1); }, t);
-      t += 500; ilater(function () { ishow(2); }, t);
-      t += 1700; ilater(function () { ipick.classList.add("is-pick"); }, t);
-      t += 900; ilater(function () { ishow(3); }, t);
-      t += 900; ilater(function () { ishow(4); }, t);
+      t += 600; ilater(function () { ishow(1); }, t);
+      t += 400; ilater(function () { ishow(2); }, t);
+      t += 1600; ilater(function () { stageTo(2); ipick.classList.add("is-pick"); }, t);
+      t += 800; ilater(function () { ishow(3); }, t);
+      t += 700; ilater(function () { stageTo(3); ipct(0); if (!ivid.src) ivid.src = ivid.dataset.src; }, t);
       for (var p = 1; p <= 20; p++) {
-        (function (n) { ilater(function () { ipct.textContent = n * 5 + "%"; }, t + n * 100); })(p);
+        (function (n) { ilater(function () { ipct(n * 5); }, t + n * 110); })(p);
       }
-      t += 2300; ilater(function () {
-        ishow(5);
-        if (!ivid.src) ivid.src = ivid.dataset.src;
-        play(ivid);
-      }, t);
-      t += 1600; ilater(function () { ishow(6); }, t);
+      t += 2500; ilater(function () { irender.classList.add("is-off"); ivid.currentTime = 0; play(ivid); }, t);
+      t += 1200; ilater(function () { stageTo(4); ishow(4); }, t);
       iposts.forEach(function (em, i) {
-        ilater(function () { em.textContent = "Posted"; em.classList.add("is-done"); }, t + 900 + i * 650);
+        ilater(function () { em.textContent = "Posted"; em.classList.add("is-done"); }, t + 900 + i * 600);
       });
+      ilater(function () { stageTo(5); }, t + 900 + iposts.length * 600);
     };
     if (reduce) {
-      isteps.forEach(function (el) { el.classList.add("is-on"); });
-      ipick.classList.add("is-pick");
-      ipct.textContent = "100%";
-      iposts.forEach(function (em) { em.textContent = "Posted"; em.classList.add("is-done"); });
+      finish();
       onView(idemo, function (inView) { if (inView) { if (!ivid.src) ivid.src = ivid.dataset.src; } else ivid.pause(); });
     } else {
       idemo.classList.add("idemo-live");
       onView(idemo, function (inView) {
         if (inView && !irun) { irun = true; istart(); }
-        else if (inView && ivid.src && idemo.querySelector(".clipcard").classList.contains("is-on")) play(ivid);
+        else if (inView && irender.classList.contains("is-off")) play(ivid);
         else if (!inView) ivid.pause();
       }, { threshold: 0.35 });
     }

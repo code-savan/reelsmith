@@ -164,57 +164,59 @@
 </section>
 
 <section class="sec sec--tint" id="ideas">
-  <div class="wrap ideas">
-    <div class="ideas__copy">
+  <div class="wrap">
+    <div class="split-head">
       <h2>Stuck on what to post? Claude picks it, makes it and posts it.</h2>
-      <p>Reelsmith comes with an idea generator. Ask for ideas in your style and you get topics shaped by our research into what goes viral there. Pick one yourself or let Claude choose. It makes the Short, writes the captions and posts it to YouTube, Instagram and X for you.</p>
-      <ol class="ideas__steps">
-        <li><b>Ask</b> for ideas in your style</li>
-        <li><b>Pick</b> one, or let Claude pick</li>
-        <li><b>Get</b> the finished Short</li>
-        <li><b>Post</b> it everywhere, automatically</li>
-      </ol>
-      <p class="ideas__fine">Posting runs through a scheduler like Buffer. Follow the guide once to connect your YouTube, Instagram and X accounts. It works on free plans, within each tool's limits. The ideas give you a strong start, but no tool can promise views.</p>
+      <p>Ask for ideas in your style and you get topics shaped by our research into what goes viral there. Pick one yourself or let Claude choose. It makes the Short, writes the captions and posts it to YouTube, Instagram and X for you.</p>
     </div>
-    <figure class="ideas__demo" data-idemo>
-      <div class="chat chat--ideas" aria-hidden="true">
-        <div class="chat__top">
-          <span class="chat__title">Ideas</span>
+
+    <figure class="iwin" data-idemo>
+      <div class="iwin__app" aria-hidden="true">
+        <div class="iwin__top">
+          <span class="iwin__dots"><i></i><i></i><i></i></span>
+          <ol class="iwin__track">
+            <li data-stage="1">Ideas</li>
+            <li data-stage="2">Pick</li>
+            <li data-stage="3">Render</li>
+            <li data-stage="4">Post</li>
+          </ol>
           <span class="chat__proj"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M2 4.5A1.5 1.5 0 0 1 3.5 3h3l1.5 1.5h4.5A1.5 1.5 0 0 1 14 6v5.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 11.5z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span>Reelsmith Styles</span></span>
         </div>
-        <div class="chat__body">
-          <div class="bubble bubble--me" data-step="0"><span class="cmd">/pick-idea</span> <span class="cmd">/roblox-stories</span></div>
-          <div class="ai">
-            <p class="ai__line" data-step="1">Here are 5 Roblox Stories ideas, ranked for watch time:</p>
-            <ol class="idea-list">
-              <li data-step="2"><span>Every lie you tell makes your avatar one block shorter.</span></li>
-              <li data-step="2"><span>The shop sells luck, and the price goes up every time you buy.</span></li>
-              <li data-step="2" data-pick><span>A door appears on your 13th birthday. Only you can see it.</span><em>Picked</em></li>
-              <li data-step="2"><span>You wake up as the last player on a server that never shuts down.</span></li>
-              <li data-step="2"><span>Your pet starts warning you about the other players.</span></li>
-            </ol>
-            <p class="ai__line" data-step="3">I'd make number 3. It opens on a mystery and pays it off in the last line. Making it now.</p>
-            <ul class="ai__todo" data-step="4">
-              <li><span class="tick"></span>Wrote the script and built the scenes</li>
-              <li><span class="tick"></span>Rendering the video <span class="pct" data-ipct>0%</span></li>
-            </ul>
-            <div class="clipcard" data-step="5">
-              <video data-ivid data-audio muted playsinline loop preload="none" poster="https://makeable-app.com/media/clips/roblox-fast-door.webp" data-src="https://makeable-app.com/media/clips/roblox-fast-door.mp4" width="270" height="480"></video>
-              <p><b>birthday-door.mp4</b><span>Ready to post</span></p>
+        <div class="iwin__main">
+          <div class="iwin__chat">
+            <div class="iwin__body">
+              <div class="bubble bubble--me" data-step="0"><span class="cmd">/pick-idea</span> <span class="cmd">/roblox-stories</span></div>
+              <p class="ai__line" data-step="1">Here are 5 Roblox Stories ideas, ranked for watch time:</p>
+              <ol class="idea-list">
+                <li data-step="2"><span>Every lie you tell makes your avatar one block shorter.</span></li>
+                <li data-step="2"><span>The shop sells luck, and the price goes up every time you buy.</span></li>
+                <li data-step="2" data-pick><span>A door appears on your 13th birthday. Only you can see it.</span><em>Picked</em></li>
+                <li data-step="2"><span>You wake up as the last player on a server that never shuts down.</span></li>
+                <li data-step="2"><span>Your pet starts warning you about the other players.</span></li>
+              </ol>
+              <p class="ai__line" data-step="3">Number 3 opens on a mystery and pays it off in the last line. Making it now.</p>
             </div>
-            <p class="ai__line" data-step="6">Captions written. Posting through Buffer:</p>
-            <ul class="posts" data-step="6">
-              <li><span class="posts__ic"><svg viewBox="0 0 20 20" width="16" height="16"><rect x="1.5" y="4" width="17" height="12" rx="3.5" fill="currentColor"/><path d="M8.3 7.4v5.2l4.4-2.6z" fill="#fff"/></svg></span>YouTube Shorts<em data-post>Posting</em></li>
-              <li><span class="posts__ic"><svg viewBox="0 0 20 20" width="16" height="16"><rect x="2.5" y="2.5" width="15" height="15" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="10" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="14.4" cy="5.7" r="1" fill="currentColor"/></svg></span>Instagram Reels<em data-post>Posting</em></li>
+            <div class="chat__input"><span class="chat__field"><span class="chat__ph" data-ph>Reply to Claude</span><span data-prompt></span><span class="caret"></span></span><i><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3m-4 4 4-4 4 4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
+          </div>
+          <div class="iwin__out">
+            <div class="iwin__phone">
+              <video data-ivid data-audio muted playsinline loop preload="none" poster="https://makeable-app.com/media/clips/roblox-fast-door.webp" data-src="https://makeable-app.com/media/clips/roblox-fast-door.mp4" width="270" height="480"></video>
+              <div class="iwin__render" data-irender>
+                <svg class="render__ring" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><circle class="render__arc" cx="24" cy="24" r="20" pathLength="100"/></svg>
+                <span class="render__txt" data-ilabel>Waiting for an idea</span>
+              </div>
+            </div>
+            <ul class="posts" data-step="4">
+              <li><span class="posts__ic"><svg viewBox="0 0 20 20" width="16" height="16"><rect x="1.5" y="4" width="17" height="12" rx="3.5" fill="currentColor"/><path d="M8.3 7.4v5.2l4.4-2.6z" fill="#fff"/></svg></span>YouTube<em data-post>Posting</em></li>
+              <li><span class="posts__ic"><svg viewBox="0 0 20 20" width="16" height="16"><rect x="2.5" y="2.5" width="15" height="15" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="10" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="14.4" cy="5.7" r="1" fill="currentColor"/></svg></span>Instagram<em data-post>Posting</em></li>
               <li><span class="posts__ic"><svg viewBox="0 0 20 20" width="16" height="16"><path d="M3.5 3.5l13 13m0-13l-13 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>X<em data-post>Posting</em></li>
             </ul>
           </div>
         </div>
-        <div class="chat__input"><span class="chat__field"><span class="chat__ph" data-ph>Reply to Claude</span><span data-prompt></span><span class="caret"></span></span><i><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3m-4 4 4-4 4 4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
       </div>
-      <figcaption class="ideas__note">An illustrated chat. Sample ideas, written for this page. The clip is a real Roblox Stories render. Reelsmith isn't made by or partnered with Buffer, YouTube, Instagram or X.</figcaption>
+      <figcaption class="iwin__note">An illustrated chat. The ideas are samples written for this page; the clip is a real Roblox Stories render. Posting runs through a scheduler like Buffer after you connect your accounts once by following the guide. It works on free plans, within each tool's limits. Reelsmith isn't made by or partnered with Buffer, YouTube, Instagram or X, and no tool can promise views.</figcaption>
     </figure>
-    </div>
+  </div>
 </section>
 
 <section class="sec" id="get">
