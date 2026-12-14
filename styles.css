@@ -813,3 +813,36 @@ s{text-decoration-thickness:1.5px}
 .legal__list li{position:relative;padding-left:20px;margin-top:6px}
 .legal__list li::before{content:"";position:absolute;left:4px;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--signal)}
 .legal__contact .btn{margin-top:20px}
+
+/* Phones: hero demo stacks, chat full width, finished Short below with its caption */
+@media (max-width:720px){
+  .stage__row{grid-template-columns:minmax(0,1fr);gap:14px}
+  .app{min-height:500px}
+  .phone{display:grid;grid-template-columns:clamp(124px,40vw,168px) minmax(0,1fr);gap:16px;align-items:center;max-width:none;width:100%;padding:2px 4px 0}
+  .phone__screen{border-radius:22px}
+  .phone__cap{margin:0;text-align:left;font-size:14px;line-height:1.4;color:var(--text-2)}
+  .phone__cap::before{content:"Finished Short";display:block;margin-bottom:6px;font:400 10.5px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--signal-2)}
+  .render__txt{font-size:11px}
+  .posts{min-width:0}
+  .posts li{min-width:0;gap:8px}
+  .posts em{padding:4px 7px;font-size:11px}
+}
+@media (max-width:480px){
+  .earn thead{display:none}
+  .earn,.earn tbody{display:block}
+  .earn tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+  .earn tbody tr:last-child{border-bottom:0}
+  .earn th,.earn td{padding:0;border:0}
+  .earn td:last-child{font-size:14.5px}
+  .earn td:nth-child(2){grid-column:1/-1;grid-row:2;margin-top:8px;display:flex;align-items:center;gap:10px;font-size:13px}
+  .earn__bar{display:inline-block;margin:0;width:calc(var(--w) * 72%)}
+  .iwin__out{padding:14px 10px;gap:10px}
+  .iwin__phone{width:116px}
+  .posts{padding:6px 8px;font-size:12.5px}
+  .posts__ic{width:22px;height:22px}
+}
+@media (max-width:400px){
+  .iwin__phone{width:104px}
+  .posts__ic{display:none}
+  .posts li{padding:5px 0}
+}
