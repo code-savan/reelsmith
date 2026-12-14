@@ -166,6 +166,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 
 /* Sections */
 .sec{padding:clamp(72px,10vw,128px) 0}
+.sec:not(.sec--tint):not(.sec--ink)+.sec:not(.sec--tint):not(.sec--ink){padding-top:0}
+.hero+.sec{padding-top:clamp(32px,4vw,56px)}
 .sec--tint{background:var(--surface)}
 .sec--ink{background:var(--ink);color:var(--paper)}
 .sec--ink .split-head p{color:var(--on-ink-2)}
@@ -338,6 +340,10 @@ ul,ol{margin:0;padding:0;list-style:none}
 .tile--ink{grid-column:span 3;background:var(--ink);color:var(--paper)}
 .tile--ink>p:last-child{color:var(--on-ink-2)}
 .tile__big{font:700 clamp(44px,5vw,64px)/1 var(--f-display);letter-spacing:-.04em}
+.tile>.tile__big{font-size:clamp(44px,5vw,64px);color:var(--paper)}
+.tile--styles .tile__looks{flex:1;margin-top:8px}
+.tile--styles .tile__looks li{display:flex;flex-direction:column;min-height:0}
+.tile--styles .tile__looks img{flex:1 1 0;min-height:220px;height:auto;aspect-ratio:auto}
 .tile__looks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:auto}
 .tile__looks img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:var(--line)}
 .tile__looks span{display:block;margin-top:8px;font-size:14px;font-weight:600}
@@ -421,7 +427,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .iwin__track{justify-self:center}
   .iwin__track li{padding:5px 8px;font-size:12px;gap:5px}
   .iwin__track li::before{width:16px;height:16px;font-size:10px}
-  .iwin__main{grid-template-columns:1fr;min-height:0}
+  .iwin__main{grid-template-columns:minmax(0,1fr);min-height:0}
   .iwin__chat{border-right:0;border-bottom:1px solid var(--c-line)}
   .iwin__body{padding:16px 14px 6px;gap:10px}
   .iwin__body .ai__line{font-size:14.5px}
@@ -456,7 +462,9 @@ ul,ol{margin:0;padding:0;list-style:none}
   .vs__flow video{width:160px}
   .bento{grid-template-columns:1fr}
   .tile--script,.tile--ideas,.tile--setup,.tile--ink{grid-column:auto}
-  .tile__looks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tile__looks{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .tile--styles .tile__looks img{flex:none;min-height:0;aspect-ratio:9/16}
+  .tile__looks span{font-size:12px}
   .beats{grid-template-columns:1fr;row-gap:44px}
   .earn{min-width:0;font-size:15px}
   .earn td:nth-child(2){width:auto}
