@@ -1,154 +1,161 @@
 (function () {
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var hasIO = 'IntersectionObserver' in window;
-  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
-  function once(els, fn, opts) {
-    if (!hasIO) { els.forEach(fn); return; }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) { fn(e.target); io.unobserve(e.target); } });
-    }, opts || { rootMargin: '0px 0px -12% 0px' });
-    els.forEach(function (el) { io.observe(el); });
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var hasIO = "IntersectionObserver" in window;
+
+  function onView(el, fn, opts) {
+    if (!hasIO) { fn(true); return; }
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { fn(e.isIntersecting, e); });
+    }, opts || { threshold: 0.25 }).observe(el);
   }
-  function play(v) { if (!v) return; if (v.preload === 'none') v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  function play(v) { if (!v) return; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
 
-  /* Countdown to Dec 31, 23:59:59 local time */
-  var end = new Date(2026, 11, 31, 23, 59, 59).getTime();
-  var shortEls = $$('[data-countdown-short]'), longEls = $$('[data-countdown]'), blockEls = $$('[data-countdown-blocks]');
-  function pad(n) { return n < 10 ? '0' + n : '' + n; }
-  function tick() {
-    var ms = Math.max(0, end - Date.now());
-    var d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
-    var short = ms ? d + 'd ' + pad(h) + 'h ' + pad(m) + 'm' : 'ended';
-    var long = ms ? d + ' days ' + pad(h) + ':' + pad(m) + ':' + pad(s) + ' left' : 'This price has ended';
-    shortEls.forEach(function (el) { el.textContent = short; });
-    longEls.forEach(function (el) { el.textContent = long; });
-    blockEls.forEach(function (el) {
-      el.innerHTML = [[d, 'days'], [pad(h), 'hours'], [pad(m), 'min'], [pad(s), 'sec']].map(function (p) {
-        return '<div><strong>' + p[0] + '</strong><span>' + p[1] + '</span></div>';
-      }).join('');
-    });
-  }
-  tick(); setInterval(tick, 1000);
+  /* Nav border once scrolled */
+  var nav = document.querySelector(".nav");
+  function navState() { nav.classList.toggle("is-scrolled", window.scrollY > 8); }
+  navState();
+  window.addEventListener("scroll", navState, { passive: true });
 
-  /* Scroll reveals and one-shot animations */
-  once($$('.reveal, [data-save]'), function (el) { el.classList.add('in'); });
-
-  /* Animated counters */
-  once($$('[data-count]'), function (el) {
-    var target = parseFloat(el.getAttribute('data-count'));
-    var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
-    var suf = el.getAttribute('data-suffix') || '';
-    if (reduce) return;
-    var t0 = null, dur = 1600;
-    function step(t) {
-      if (!t0) t0 = t;
-      var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-      el.textContent = (target * e).toFixed(dec) + suf;
-      if (k < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }, { threshold: 0.6 });
-
-  /* Hero demo: type the prompt, tick the steps, play the result */
-  var demo = document.querySelector('[data-demo]');
-  if (demo) {
-    var typed = demo.querySelector('[data-typed]');
-    var steps = $$('.demo__steps li', demo);
-    var vid = demo.querySelector('[data-demo-video]');
-    var text = typed.getAttribute('data-typed');
-    function finish() { steps.forEach(function (s) { s.className = 'ok'; }); demo.classList.add('is-done'); play(vid); }
-    if (reduce) { finish(); }
-    else {
-      typed.textContent = '';
-      var i = 0;
-      (function type() {
-        typed.textContent = text.slice(0, ++i);
-        if (i < text.length) return setTimeout(type, 34);
-        var n = 0;
-        (function next() {
-          if (n > 0) steps[n - 1].className = 'ok';
-          if (n === steps.length) return finish();
-          steps[n].className = 'run'; n++;
-          setTimeout(next, 900);
-        })();
-      })();
-      if (vid) { vid.preload = 'auto'; }
-    }
+  /* Countdown to the end of Dec 31 */
+  var cd = document.querySelector("[data-countdown]");
+  if (cd) {
+    var end = new Date(2026, 11, 31, 23, 59, 59).getTime();
+    var tick = function () {
+      var ms = Math.max(0, end - Date.now());
+      var d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
+      cd.textContent = ms ? d + " days, " + h + " hours and " + m + " minutes left." : "";
+    };
+    tick();
+    setInterval(tick, 30000);
   }
 
-  /* Lazy videos: play only while on screen */
-  if (hasIO) {
-    var vio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) play(e.target); else e.target.pause(); });
-    }, { rootMargin: '120px' });
-    $$('video[data-lazy]').forEach(function (v) { vio.observe(v); });
-  }
+  /* Hero stage: prompt typed, steps stream, the Short plays */
+  var stage = document.querySelector("[data-stage]");
+  if (stage) {
+    var base = "https://makeable-app.com/media/clips/";
+    var scenes = [
+      { dir: "3d-explainer", style: "3D Explainer", prompt: "Make a Short about what a blood clot does inside a vein", file: "videos/blood-clot.mp4", clip: "explainer-blood", cap: "What a clot does in a vein, 3D Explainer" },
+      { dir: "roblox-stories", style: "Roblox Stories", prompt: "Make a Short: a door appears on your 13th birthday", file: "videos/birthday-door.mp4", clip: "roblox-x-door", cap: "The Door on Your 13th Birthday, Roblox Stories" },
+      { dir: "ps1-style", style: "PS1 style", prompt: "Make a Short: a casino dealer's confession", file: "videos/dealer-confession.mp4", clip: "ps1-casino", cap: "The dealer's confession, PS1 style" }
+    ];
+    var q = function (s) { return stage.querySelector(s); };
+    var dirEl = q("[data-dir]"), promptEl = q("[data-prompt]"), l1 = q("[data-l1]"), barEl = q("[data-bar]"),
+        fileEl = q("[data-file]"), capEl = q("[data-cap]"), vid = q("[data-stage-video]");
+    var lines = stage.querySelectorAll("[data-log] li");
+    var timers = [], running = false, idx = 0, visible = false;
 
-  /* Before / after toggle */
-  $$('[data-compare]').forEach(function (box) {
-    var btns = $$('[data-side]', box);
-    var auto = true;
-    function set(side) {
-      box.setAttribute('data-state', side);
-      btns.forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-side') === side ? 'true' : 'false'); });
-    }
-    set('old');
-    btns.forEach(function (b) { b.addEventListener('click', function () { auto = false; set(b.getAttribute('data-side')); }); });
-    once([box], function () { setTimeout(function () { if (auto) set('new'); }, reduce ? 0 : 1400); }, { threshold: 0.5 });
-  });
+    var later = function (fn, ms) { timers.push(setTimeout(fn, ms)); };
+    var clear = function () { timers.forEach(clearTimeout); timers = []; };
 
-  /* How it works: highlight the step in view, swap the screen */
-  var flow = document.querySelector('[data-flow]');
-  if (flow) {
-    var items = $$('[data-step]', flow), screens = $$('[data-screen]', flow);
-    function show(n) {
-      items.forEach(function (li) { li.classList.toggle('on', li.getAttribute('data-step') === n); });
-      screens.forEach(function (sc) { sc.classList.toggle('on', sc.getAttribute('data-screen') === n); });
-    }
-    show('0');
-    if (hasIO) {
-      var fio = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) { if (e.isIntersecting) show(e.target.getAttribute('data-step')); });
-      }, { rootMargin: '-45% 0px -45% 0px' });
-      items.forEach(function (li) { fio.observe(li); });
+    if (reduce) {
+      onView(stage, function (inView) { if (inView) play(vid); else vid.pause(); }, { threshold: 0.2 });
+    } else {
+      var run = function () {
+        var s = scenes[idx % scenes.length];
+        clear();
+        stage.classList.remove("is-done");
+        lines.forEach(function (li) { li.classList.remove("is-on"); });
+        dirEl.textContent = "~/Reelsmith Styles/" + s.dir;
+        l1.textContent = "Loading the " + s.style + " style";
+        fileEl.textContent = s.file;
+        capEl.textContent = s.cap;
+        promptEl.textContent = "";
+        barEl.textContent = "▱▱▱▱▱▱▱▱▱▱ 0%";
+        vid.pause();
+        vid.poster = base + s.clip + ".webp";
+        vid.src = base + s.clip + ".mp4";
+        vid.load();
+
+        var t = 500;
+        for (var i = 1; i <= s.prompt.length; i++) {
+          (function (n) { later(function () { promptEl.textContent = s.prompt.slice(0, n); }, t + n * 38); })(i);
+        }
+        t += s.prompt.length * 38 + 450;
+        later(function () { lines[0].classList.add("is-on"); }, t); t += 650;
+        later(function () { lines[1].classList.add("is-on"); }, t); t += 900;
+        later(function () { lines[2].classList.add("is-on"); }, t); t += 800;
+        later(function () { lines[3].classList.add("is-on"); }, t);
+        for (var b = 1; b <= 10; b++) {
+          (function (n) {
+            later(function () { barEl.textContent = "▰".repeat(n) + "▱".repeat(10 - n) + " " + n * 10 + "%"; }, t + n * 140);
+          })(b);
+        }
+        t += 1700;
+        later(function () { lines[4].classList.add("is-on"); }, t); t += 450;
+        later(function () { stage.classList.add("is-done"); vid.currentTime = 0; play(vid); }, t);
+        t += 7000;
+        later(function () { idx++; if (visible) run(); else running = false; }, t);
+      };
+
+      stage.classList.add("is-live");
+      promptEl.textContent = "";
+      onView(stage, function (inView) {
+        visible = inView;
+        if (inView && !running) { running = true; run(); }
+        else if (inView && stage.classList.contains("is-done")) { play(vid); }
+        else if (!inView) { vid.pause(); }
+      }, { threshold: 0.3 });
     }
   }
 
   /* Style tabs */
-  $$('[data-tabs]').forEach(function (wrap) {
-    var tabs = $$('[role=tab]', wrap), panels = $$('[role=tabpanel]', wrap), inView = false;
-    function select(i, focus) {
-      tabs.forEach(function (t, j) { t.setAttribute('aria-selected', j === i ? 'true' : 'false'); t.tabIndex = j === i ? 0 : -1; });
-      panels.forEach(function (p, j) {
-        p.classList.toggle('on', j === i);
-        var v = p.querySelector('video');
-        if (v) { if (j === i && inView) play(v); else v.pause(); }
+  var tabsRoot = document.querySelector("[data-tabs]");
+  if (tabsRoot) {
+    var tabs = Array.prototype.slice.call(tabsRoot.querySelectorAll('[role="tab"]'));
+    var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
+    var tabsVisible = false;
+    var select = function (i, focus) {
+      tabs.forEach(function (t, j) {
+        var on = i === j;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        panels[j].hidden = !on;
+        var v = panels[j].querySelector("video");
+        if (on && tabsVisible) play(v); else v.pause();
       });
       if (focus) tabs[i].focus();
-    }
+    };
     tabs.forEach(function (t, i) {
-      t.addEventListener('click', function () { select(i); });
-      t.addEventListener('keydown', function (e) {
-        if (e.key === 'ArrowRight') select((i + 1) % tabs.length, true);
-        if (e.key === 'ArrowLeft') select((i - 1 + tabs.length) % tabs.length, true);
+      t.addEventListener("click", function () { select(i); });
+      t.addEventListener("keydown", function (e) {
+        var k = e.key, n = tabs.length, to = null;
+        if (k === "ArrowDown" || k === "ArrowRight") to = (i + 1) % n;
+        else if (k === "ArrowUp" || k === "ArrowLeft") to = (i - 1 + n) % n;
+        else if (k === "Home") to = 0;
+        else if (k === "End") to = n - 1;
+        if (to !== null) { e.preventDefault(); select(to, true); }
       });
     });
     select(0);
-    if (hasIO) {
-      new IntersectionObserver(function (entries) {
-        inView = entries[0].isIntersecting;
-        var cur = tabs.findIndex ? tabs.findIndex(function (t) { return t.getAttribute('aria-selected') === 'true'; }) : 0;
-        select(cur < 0 ? 0 : cur);
-      }, { rootMargin: '80px' }).observe(wrap);
-    }
+    onView(tabsRoot, function (inView) {
+      tabsVisible = inView && !reduce;
+      var cur = tabs.findIndex(function (t) { return t.getAttribute("aria-selected") === "true"; });
+      var v = panels[cur].querySelector("video");
+      if (tabsVisible) play(v); else v.pause();
+    });
+  }
+
+  /* Strip videos: load near view, play while visible */
+  document.querySelectorAll("video[data-lazy]").forEach(function (v) {
+    onView(v, function (inView) {
+      if (inView) {
+        if (!v.src) v.src = v.dataset.src;
+        if (!reduce) play(v);
+      } else { v.pause(); }
+    }, { rootMargin: "200px 0px", threshold: 0.4 });
   });
 
-  /* Mobile buy bar: after the hero, hidden while the pricing card is on screen */
-  var bar = document.querySelector('.buybar'), hero = document.querySelector('.hero'), deal = document.querySelector('#pricing .deal__main');
-  if (bar && hero && hasIO) {
-    var pastHero = false, dealOn = false;
-    function upd() { bar.classList.toggle('show', pastHero && !dealOn); }
-    new IntersectionObserver(function (e) { pastHero = !e[0].isIntersecting; upd(); }).observe(hero);
-    if (deal) new IntersectionObserver(function (e) { dealOn = e[0].isIntersecting; upd(); }).observe(deal);
+  /* Mobile buy bar: after the hero, hidden over the final call */
+  var bar = document.querySelector("[data-buybar]");
+  var hero = document.querySelector(".hero");
+  var fin = document.querySelector(".final");
+  if (bar && hero && fin && hasIO) {
+    var pastHero = false, atFinal = false;
+    var upd = function () { bar.classList.toggle("is-on", pastHero && !atFinal); };
+    onView(hero, function (inView) { pastHero = !inView; upd(); }, { threshold: 0 });
+    onView(fin, function (inView) { atFinal = inView; upd(); }, { threshold: 0 });
+  } else if (bar) {
+    bar.classList.add("is-on");
   }
 })();
