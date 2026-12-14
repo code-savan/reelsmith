@@ -99,7 +99,7 @@
   /* Hero stage: a chat in the Claude app, a render, then the Short */
   var stage = document.querySelector("[data-stage]");
   if (stage) {
-    var base = "https://makeable-app.com/media/clips/";
+    var base = "/media/clips/";
     var scenes = [
       { style: "Roblox Stories", cmd: "/roblox-stories", text: "a door appears on your 13th birthday", file: "birthday-door.mp4", clip: "roblox-x-door", audio: true, cap: "The Door on Your 13th Birthday, Roblox Stories" },
       { style: "Toon Story", cmd: "/toon-story", text: "the instinct that makes you crash", file: "instinct.mp4", clip: "toon-story", audio: true, cap: "The Instinct That Makes You Crash, Toon Story" },
