@@ -355,12 +355,25 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (max-width:720px){
   body{font-size:16px}
   .nav .btn{display:none}
-  .stage{grid-template-columns:1fr;padding:12px}
-  .phone{max-width:220px}
+  .stage{grid-template-columns:minmax(0,1fr) clamp(112px,30vw,140px);gap:10px;padding:10px;align-items:start}
+  .phone__screen{border-width:5px;border-radius:18px}
+  .sound{bottom:8px;padding:7px 10px;font-size:11px;gap:5px}
+  .sound svg{width:12px;height:12px}
+  .phone__cap{font-size:12px;line-height:1.35;margin-top:8px}
+  .chat__top{padding:9px 12px}
+  .chat__input{display:none}
+  .bubble{font-size:13.5px;padding:8px 11px;max-width:100%}
+  .ai__todo{font-size:12.5px;padding:8px 9px}
+  .ai__todo li{gap:7px;align-items:flex-start}
+  .tick{width:14px;height:14px;margin-top:1px}
+  .tick::after{left:4px;top:2px}
+  .frames{display:none}
+  .render__ring{width:44px;height:44px}
+  .render__txt{font-size:11px}
   .chat{min-height:0}
-  .chat__body{padding:16px 14px 6px}
+  .chat__body{padding:12px 10px 12px;gap:10px}
   .chat__title{display:none}
-  .ai{font-size:15px}
+  .ai{font-size:14px;gap:8px}
   .stage{background-image:url(/img/hero-bg-900.webp)}
   .stage::before{background:rgba(242,243,239,.7)}
   .shorts{grid-template-columns:repeat(2,minmax(0,1fr))}
