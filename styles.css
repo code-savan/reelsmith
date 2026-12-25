@@ -70,6 +70,8 @@ s{text-decoration-thickness:1.5px}
 .btn--ghost svg{transition:transform .2s var(--ease)}
 .btn--quiet{background:#fff;color:#0b0c10}
 .btn--quiet:hover{background:#dfe5ff;color:#0b0c10}
+.btn--soon,.btn--soon:hover{background:rgba(255,255,255,.07);box-shadow:0 0 0 1px var(--line-2) inset;color:var(--text-2);cursor:default}
+.btn--soon:active{transform:none}
 @media (hover:hover) and (pointer:fine){.btn--ghost:hover svg{transform:translateX(3px)}}
 
 /* Nav */
@@ -86,7 +88,7 @@ s{text-decoration-thickness:1.5px}
 
 /* Pills, eyebrows */
 .pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 12px;border-radius:999px;background:rgba(255,255,255,.05);box-shadow:0 0 0 1px var(--line-2) inset;font-size:14px;color:var(--text-2)}
-.pill__dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(95,211,148,.6);animation:ping 2.4s var(--ease) infinite}
+.pill__dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(95,211,148,.6);animation:ping 2.4s var(--ease) infinite}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(95,211,148,.55)}70%,100%{box-shadow:0 0 0 9px rgba(95,211,148,0)}}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font:400 12.5px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--signal-2);margin-bottom:18px}
 .eyebrow::before{content:"";width:18px;height:1px;background:currentColor}
