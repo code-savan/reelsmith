@@ -104,6 +104,7 @@
     var btn = document.createElement("button");
     btn.type = "button";
     btn.className = "vsound";
+    btn.dataset.track = "sound-" + (voiced.length + 1) + "-" + (v.dataset.src || v.currentSrc || v.src).split("/").pop().replace(".mp4", ""); // for stats.js
     btn.innerHTML = ICON;
     var wrap = document.createElement("span");
     wrap.className = "vwrap";

@@ -28,17 +28,17 @@
   <symbol id="play" viewBox="0 0 24 24"><path d="M8 5.3v13.4c0 .9 1 1.4 1.7.9l9.8-6.7c.6-.4.6-1.4 0-1.8L9.7 4.4C9 3.9 8 4.4 8 5.3z" fill="currentColor"/></symbol>
 </svg>
 
-<a class="skip" href="#main">Skip to content</a>
+<a data-track="skip" class="skip" href="#main">Skip to content</a>
 
-<a class="lf-deal" href="#price" data-deal>
+<a data-track="deal-strip" class="lf-deal" href="#price" data-deal>
   <span class="wrap"><span class="lf-deal__say"><b>$20</b> <s class="was"><span class="vh">going up to </span>$29</s> <span data-deal-say>until 31 December</span></span><span class="lf-clock" data-clock hidden></span></span>
   <i class="lf-deal__left" aria-hidden="true"></i>
 </a>
 
 <header class="nav">
   <div class="wrap nav__in">
-    <a class="brand" href="/" aria-label="Reelsmith home"><svg class="brand__mark" aria-hidden="true"><use href="#mark"/></svg><span>Reelsmith</span></a>
-    <a class="btn btn--sm lf-navbuy" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get it for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
+    <a data-track="logo-top" class="brand" href="/" aria-label="Reelsmith home"><svg class="brand__mark" aria-hidden="true"><use href="#mark"/></svg><span>Reelsmith</span></a>
+    <a data-track="buy-top" class="btn btn--sm lf-navbuy" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get it for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
   </div>
 </header>
 
@@ -49,30 +49,31 @@
     <h1><span>Give your AI agent your app’s link.</span> <span>Get a launch film.</span></h1>
     <p class="lf-hero__say">It audits your app, finds the story that sells it, writes the script and builds the whole video on your computer. You just say yes or no.</p>
     <figure class="lf-screen">
-      <div class="lf-screen__frame" data-player data-full="/media/launch-film/launch-film.mp4">
+      <div class="lf-screen__frame" data-track="film-play" data-player data-full="/media/launch-film/launch-film.mp4">
         <video muted loop playsinline preload="none" poster="/media/launch-film/launch-film.webp" src="/media/launch-film/launch-film-quiet.mp4" width="1280" height="720"></video>
-        <button type="button" class="lf-play"><svg aria-hidden="true"><use href="#sound"/></svg><span data-play-say>Play with sound</span></button>
+        <button data-track="film-play" type="button" class="lf-play"><svg aria-hidden="true"><use href="#sound"/></svg><span data-play-say>Play with sound</span></button>
       </div>
       <figcaption>This film was made with the skill you're downloading. 26 seconds.</figcaption>
     </figure>
     <div class="lf-hero__buy">
-      <a class="btn btn--lg" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get the skill for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
+      <a data-track="buy-hero" class="btn btn--lg" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get the skill for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
       <p><span data-deal><b>$29 from 1 January.</b> </span>Pay once, make as many films as you like.</p>
-      <a class="lf-seen" href="#proof"><b>2 million views</b> on the film for our own app. See the numbers</a>
-      <p class="lf-small">Stuck? Message <a href="https://www.instagram.com/codesavan/">@codesavan</a>.</p>
+      <a data-track="see-proof" class="lf-seen" href="#proof"><b>2 million views</b> on the film for our own app. See the numbers</a>
+      <a class="lf-try" data-track="try-scene" href="/launch-film/scene"><b>Try it free.</b> Get your first scene in two taps</a>
+      <p class="lf-small">Stuck? Message <a data-track="help-hero" href="https://www.instagram.com/codesavan/">@codesavan</a>.</p>
       <div class="lf-phone">
         <p>On your phone? The skill runs on a computer.</p>
-        <button type="button" data-send>Send this page to my computer</button>
+        <button data-track="send-hero" type="button" data-send>Send this page to my computer</button>
       </div>
     </div>
   </div>
 </section>
 
-<section class="lf-proof" id="proof">
+<section class="lf-proof" id="proof" data-reach="proof">
   <div class="wrap">
     <div class="lf-reel" data-player>
       <video preload="none" playsinline poster="/media/launch-film/veylit-tall.webp" src="/media/launch-film/veylit-tall.mp4" width="720" height="1280"></video>
-      <button type="button" class="lf-play"><svg aria-hidden="true"><use href="#play"/></svg>Play the reel</button>
+      <button data-track="reel-play" type="button" class="lf-play"><svg aria-hidden="true"><use href="#play"/></svg>Play the reel</button>
     </div>
     <div class="lf-proof__body">
       <h2><span>We made one for our own app.</span> <span>It got two million views.</span></h2>
@@ -86,20 +87,20 @@
   </div>
 </section>
 
-<section class="lf-steps" id="steps">
+<section class="lf-steps" id="steps" data-reach="steps">
   <div class="wrap">
     <div class="lf-steps__top">
       <h2>Watch it work on a real app</h2>
       <div class="lf-pick" role="group" aria-label="Show it in">
-        <button type="button" data-agent="claude" aria-pressed="true">Claude Code</button>
-        <button type="button" data-agent="codex" aria-pressed="false">Codex</button>
+        <button data-track="demo-claude" type="button" data-agent="claude" aria-pressed="true">Claude Code</button>
+        <button data-track="demo-codex" type="button" data-agent="codex" aria-pressed="false">Codex</button>
       </div>
     </div>
     <div class="demo" data-demo data-app="claude">
       <div class="demo__stage" role="img" aria-label="A replay inside your agent's own window. You paste one message with your link. It studies the website and the app, writes a brief, tries ten story ideas, writes and checks the script, lets you pick a voice speed, shows you pictures, changes one you don't like, then builds a wide and a tall film."></div>
       <div class="demo__below">
-        <button type="button" class="demo__pause" data-pause>Pause</button>
-        <div class="demo__chapters" role="group" aria-label="Jump to a step"></div>
+        <button data-track="demo-pause" type="button" class="demo__pause" data-pause>Pause</button>
+        <div class="demo__chapters" data-track-each="demo-step" role="group" aria-label="Jump to a step"></div>
         <p class="demo__say"><b data-say-head>You paste one message.</b> <span data-say-more>Your link goes in it, and the work starts.</span></p>
       </div>
     </div>
@@ -107,7 +108,7 @@
   </div>
 </section>
 
-<section class="lf-how" id="how">
+<section class="lf-how" id="how" data-reach="how">
   <div class="wrap">
     <h2><span>Download it.</span> <span>Paste one message.</span> <span>Say yes.</span></h2>
     <ol>
@@ -118,8 +119,8 @@
       <li>
         <h3>Paste this into your agent</h3>
         <label class="lf-mine"><span>Try it now with your app's link</span><input type="text" data-mine placeholder="yourapp.com" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="60" enterkeyhint="done"></label>
-        <div class="lf-say"><p data-say>Use the launch-film skill. I want a 60 second launch video for my app. Here is the website: <mark data-mine-out>[your link]</mark>. First check that my computer can do it.</p><button type="button" data-copy>Copy</button></div>
-        <p class="lf-small lf-ready" data-ready hidden>That's all you have to write. It works as soon as the skill is in your agent. <a data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/">Get it for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></a></p>
+        <div class="lf-say"><p data-say>Use the launch-film skill. I want a 60 second launch video for my app. Here is the website: <mark data-mine-out>[your link]</mark>. First check that my computer can do it.</p><button data-track="copy-message" type="button" data-copy>Copy</button></div>
+        <p class="lf-small lf-ready" data-ready hidden>That's all you have to write. It works as soon as the skill is in your agent. <a data-track="buy-how" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/">Get it for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></a></p>
       </li>
       <li>
         <h3>Say yes or no</h3>
@@ -129,7 +130,7 @@
   </div>
 </section>
 
-<section class="lf-why" id="why">
+<section class="lf-why" id="why" data-reach="why">
   <div class="wrap">
     <div class="lf-why__say">
       <h2>Why not use a free one?</h2>
@@ -160,7 +161,7 @@
   </div>
 </section>
 
-<section class="lf-kit" id="get">
+<section class="lf-kit" id="get" data-reach="what-you-get">
   <div class="wrap">
     <h2>What you get for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></h2>
     <svg width="0" height="0" class="lf-defs" aria-hidden="true"><defs><linearGradient id="k-sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a4c"/><stop offset=".55" stop-color="#d9793f"/><stop offset="1" stop-color="#f6c27a"/></linearGradient></defs></svg>
@@ -178,7 +179,7 @@
   </div>
 </section>
 
-<section class="lf-get" id="price">
+<section class="lf-get" id="price" data-reach="price">
   <div class="wrap">
     <div class="lf-box">
       <div class="lf-box__buy">
@@ -189,11 +190,11 @@
           <p class="lf-clock lf-clock--big" data-clock hidden></p>
           <p class="lf-small">From 1 January the same download costs $9 more. $20 ends 31 December, 11:59 pm New York time.</p>
         </div>
-        <a class="btn btn--lg btn--full" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get the skill for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
-        <p class="lf-small">Instant download on Whop. <a href="/terms/">Terms</a></p>
+        <a data-track="buy-price" class="btn btn--lg btn--full" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get the skill for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
+        <p class="lf-small">Instant download on Whop. <a data-track="terms-price" href="/terms/">Terms</a></p>
         <div class="lf-phone">
         <p>On your phone? The skill runs on a computer.</p>
-        <button type="button" data-send>Send this page to my computer</button>
+        <button data-track="send-price" type="button" data-send>Send this page to my computer</button>
       </div>
       </div>
       <div class="lf-box__need">
@@ -205,37 +206,37 @@
           <dt>Node.js</dt><dd>Free. Your agent can help you install it. One command then installs everything else.</dd>
           <dt>Time</dt><dd>Your computer draws every frame. On a basic M1 Mac, one minute of film takes about 30 minutes for each shape.</dd>
         </dl>
-        <p class="lf-small">Not sure about yours? Ask <a href="https://www.instagram.com/codesavan/" target="_blank" rel="noopener">@codesavan</a> before you buy.</p>
+        <p class="lf-small">Not sure about yours? Ask <a data-track="help-computer" href="https://www.instagram.com/codesavan/" target="_blank" rel="noopener">@codesavan</a> before you buy.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="lf-faq" id="questions">
+<section class="lf-faq" id="questions" data-reach="questions">
   <div class="wrap">
     <h2>Before you buy</h2>
     <div class="faq">
-      <details><summary>What happens after I pay?</summary><div><p>You go straight to your download on Whop: one zip. Whop also emails you a link back to it. Unzip it, put the folder where your agent keeps its skills, and paste the first message. The start page inside shows you where.</p></div></details>
-      <details data-deal><summary>Is the price really going up?</summary><div><p>Yes. It has been $20 since we launched on 25 December 2026. When 31 December ends in New York it becomes $29, for everyone, and this page changes by itself. If you buy now, you keep it for the $20 you paid.</p></div></details>
-      <details><summary>Can I buy on my phone?</summary><div><p>Yes. Pay on your phone, then open the email from Whop on your computer, or sign in at whop.com with the same email, and download it there. The skill needs a computer to run.</p></div></details>
-      <details><summary>How long does the first film take?</summary><div><p>Setup is one command and about a 1 GB download. Then you go through the script, the voice and the pictures with your agent, at your own speed. On a basic M1 Mac, a one-minute film then takes about 30 minutes to draw for each shape, wide and tall. Newer computers are faster. You can stop and carry on later.</p></div></details>
-      <details><summary>Will it look AI-made?</summary><div><p>Judge it yourself: the film at the top of this page was made with it. It uses a realistic laptop, phone and desk with your real app on the screen, not cartoon shapes on a gradient. The script is written like one person telling a friend, and you can say no to any line.</p></div></details>
-      <details><summary>I can't code or edit video. Can I use it?</summary><div><p>Yes. You talk and your agent does the work. You do need to be fine with installing something on your computer. If you want a hand, message <a href="https://www.instagram.com/codesavan/">@codesavan on Instagram</a>. You'll get a reply right away, or within 6 hours at most.</p></div></details>
-      <details><summary>Where should I post the video?</summary><div><p>It's made for Instagram trial reels. When you post, turn on "Trial" and Instagram shows the reel to people who don't follow you first. That's how a small account gets seen by strangers. Your agent walks you through it.</p><p>The same tall video fits TikTok and YouTube Shorts too. We've only measured it on Instagram so far. You also get a wide one for your website, X and YouTube.</p></div></details>
-      <details><summary>Will my video blow up too?</summary><div><p>That part's up to Instagram. What you get is a film built to show what your app does and make people want it. Post it and see how people react. If they like it, you can run it as an ad too.</p><p>And if one doesn't land, make another. You don't pay again.</p></div></details>
-      <details><summary>What if it doesn't work for me?</summary><div><p>Message @codesavan on Instagram and we'll help you finish. If your computer meets the list above and we still can't get it running, you get your money back. The rest is in the <a href="/terms/#refunds">refund policy</a>.</p></div></details>
-      <details><summary>Does it only work for apps?</summary><div><p>No. Websites, online services, tools and physical products work too. If you can explain what it does, it can have a film.</p></div></details>
-      <details><summary>Is there anything else to pay for?</summary><div><p>Only your AI agent's own plan, if it needs one. The kit runs on Remotion, which is free for one person and for companies of up to three people. Bigger companies need their own Remotion licence.</p></div></details>
-      <details><summary>Who owns the videos?</summary><div><p>You do. Post them and use them however you like. Please don't share or resell the skill itself.</p></div></details>
+      <details><summary data-track="q-after-paying">What happens after I pay?</summary><div><p>You go straight to your download on Whop: one zip. Whop also emails you a link back to it. Unzip it, put the folder where your agent keeps its skills, and paste the first message. The start page inside shows you where.</p></div></details>
+      <details data-deal><summary data-track="q-price-going-up">Is the price really going up?</summary><div><p>Yes. It has been $20 since we launched on 25 December 2026. When 31 December ends in New York it becomes $29, for everyone, and this page changes by itself. If you buy now, you keep it for the $20 you paid.</p></div></details>
+      <details><summary data-track="q-buy-on-phone">Can I buy on my phone?</summary><div><p>Yes. Pay on your phone, then open the email from Whop on your computer, or sign in at whop.com with the same email, and download it there. The skill needs a computer to run.</p></div></details>
+      <details><summary data-track="q-how-long">How long does the first film take?</summary><div><p>Setup is one command and about a 1 GB download. Then you go through the script, the voice and the pictures with your agent, at your own speed. On a basic M1 Mac, a one-minute film then takes about 30 minutes to draw for each shape, wide and tall. Newer computers are faster. You can stop and carry on later.</p></div></details>
+      <details><summary data-track="q-ai-look">Will it look AI-made?</summary><div><p>Judge it yourself: the film at the top of this page was made with it. It uses a realistic laptop, phone and desk with your real app on the screen, not cartoon shapes on a gradient. The script is written like one person telling a friend, and you can say no to any line.</p></div></details>
+      <details><summary data-track="q-cant-code">I can't code or edit video. Can I use it?</summary><div><p>Yes. You talk and your agent does the work. You do need to be fine with installing something on your computer. If you want a hand, message <a data-track="help-question" href="https://www.instagram.com/codesavan/">@codesavan on Instagram</a>. You'll get a reply right away, or within 6 hours at most.</p></div></details>
+      <details><summary data-track="q-where-to-post">Where should I post the video?</summary><div><p>It's made for Instagram trial reels. When you post, turn on "Trial" and Instagram shows the reel to people who don't follow you first. That's how a small account gets seen by strangers. Your agent walks you through it.</p><p>The same tall video fits TikTok and YouTube Shorts too. We've only measured it on Instagram so far. You also get a wide one for your website, X and YouTube.</p></div></details>
+      <details><summary data-track="q-blow-up">Will my video blow up too?</summary><div><p>That part's up to Instagram. What you get is a film built to show what your app does and make people want it. Post it and see how people react. If they like it, you can run it as an ad too.</p><p>And if one doesn't land, make another. You don't pay again.</p></div></details>
+      <details><summary data-track="q-doesnt-work">What if it doesn't work for me?</summary><div><p>Message @codesavan on Instagram and we'll help you finish. If your computer meets the list above and we still can't get it running, you get your money back. The rest is in the <a data-track="refund-policy" href="/terms/#refunds">refund policy</a>.</p></div></details>
+      <details><summary data-track="q-only-apps">Does it only work for apps?</summary><div><p>No. Websites, online services, tools and physical products work too. If you can explain what it does, it can have a film.</p></div></details>
+      <details><summary data-track="q-anything-else">Is there anything else to pay for?</summary><div><p>Only your AI agent's own plan, if it needs one. The kit runs on Remotion, which is free for one person and for companies of up to three people. Bigger companies need their own Remotion licence.</p></div></details>
+      <details><summary data-track="q-who-owns">Who owns the videos?</summary><div><p>You do. Post them and use them however you like. Please don't share or resell the skill itself.</p></div></details>
     </div>
   </div>
 </section>
 
-<section class="lf-end">
+<section class="lf-end" data-reach="end">
   <div class="wrap">
     <h2><span>You built <span data-yours>the app</span>.</span> <span>Go make people want it.</span></h2>
     <p class="lf-end__say">Good apps go unseen every day because nobody told their story. Yours has one. Go and find it.</p>
-    <a class="btn btn--lg" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get the skill for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
+    <a data-track="buy-end" class="btn btn--lg" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get the skill for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
     <p data-deal><span data-ends-say>The price goes up in</span> <span class="lf-clock" data-clock hidden></span></p>
   </div>
 </section>
@@ -244,13 +245,13 @@
 
 <div class="lf-bar" data-bar inert>
   <p><b><span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></b> <span data-deal>$29 from 1 January</span></p>
-  <a class="btn" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/">Get the skill</a>
+  <a data-track="buy-bar" class="btn" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/">Get the skill</a>
 </div>
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <a class="brand" href="/"><svg class="brand__mark" aria-hidden="true"><use href="#mark"/></svg><span>Reelsmith</span></a>
-    <p>Price in US dollars. Payments by Whop. <a href="/terms/">Terms and privacy</a>. Help: <a href="https://www.instagram.com/codesavan/">@codesavan on Instagram</a> or <a href="mailto:hello@usereelsmith.com">hello@usereelsmith.com</a></p>
+    <a data-track="logo-foot" class="brand" href="/"><svg class="brand__mark" aria-hidden="true"><use href="#mark"/></svg><span>Reelsmith</span></a>
+    <p>Price in US dollars. Payments by Whop. <a data-track="terms-foot" href="/terms/">Terms and privacy</a>. Help: <a data-track="help-foot" href="https://www.instagram.com/codesavan/">@codesavan on Instagram</a> or <a data-track="email-foot" href="mailto:hello@usereelsmith.com">hello@usereelsmith.com</a></p>
   </div>
 </footer>
 

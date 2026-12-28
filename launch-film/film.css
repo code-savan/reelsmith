@@ -51,8 +51,8 @@ html{scroll-padding-top:128px}
 .lf-hero__say{font-size:clamp(18px,1.5vw,20px);line-height:1.5;padding-top:.3em}
 .lf-hero__buy{grid-column:2;grid-row:2;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
 .lf-hero__buy .btn{margin-bottom:4px}
-.lf-seen{font-size:16px;line-height:1.45;color:var(--text-2);text-underline-offset:3px}
-.lf-seen b{color:var(--dusk);font-weight:600}
+.lf-seen,.lf-try{font-size:16px;line-height:1.45;color:var(--text-2);text-underline-offset:3px}
+.lf-seen b,.lf-try b{color:var(--dusk);font-weight:600}
 .lf-hero__buy .lf-small,.lf-box__buy .lf-small{margin:0}
 
 /* Only for people reading on a phone: get the page onto the computer */
