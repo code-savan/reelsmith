@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Launch Film Skill: your AI agent makes your launch video | Reelsmith</title>
-<meta name="description" content="A download for your AI agent. Give it the link to your app and it finds the story, writes the script and builds the launch video on your computer. $20, once.">
+<meta name="description" content="A download for your AI agent. Give it the link to your app and it finds the story, writes the script and builds the launch video on your computer. Pay once.">
 <link rel="canonical" href="https://www.usereelsmith.com/launch-film/">
 <meta name="theme-color" content="#07080b">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Your app deserves a real launch film">
-<meta property="og:description" content="Give your AI agent this skill and the link to your app. You just say yes or no.">
+<meta property="og:title" content="Give your AI agent your app's link. Get a launch film.">
+<meta property="og:description" content="It finds the story, writes the script and builds the whole video on your computer. You just say yes or no.">
 <meta property="og:url" content="https://www.usereelsmith.com/launch-film/">
 <meta property="og:image" content="https://www.usereelsmith.com/media/launch-film/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,20 +18,27 @@
 <link rel="preload" href="/fonts/instrument-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/launch-film/film.css">
+<link rel="stylesheet" href="/launch-film/demo.css">
 </head>
 <body class="lf">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="mark" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#2f5bff"/><path d="M10.5 10.2v12.6c0 1 1.1 1.6 1.9 1l9.4-6.3c.7-.5.7-1.5 0-2l-9.4-6.3c-.8-.6-1.9 0-1.9 1z" fill="#fff"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.4L12 18.6V5.4L7.4 9.5z" fill="currentColor"/><path d="M15.2 9.2a4 4 0 0 1 0 5.6M17.9 6.6a7.7 7.7 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
   <symbol id="play" viewBox="0 0 24 24"><path d="M8 5.3v13.4c0 .9 1 1.4 1.7.9l9.8-6.7c.6-.4.6-1.4 0-1.8L9.7 4.4C9 3.9 8 4.4 8 5.3z" fill="currentColor"/></symbol>
 </svg>
 
 <a class="skip" href="#main">Skip to content</a>
 
+<a class="lf-deal" href="#price" data-deal>
+  <span class="wrap"><span class="lf-deal__say"><b>$20</b> <s class="was"><span class="vh">going up to </span>$29</s> <span data-deal-say>until 31 December</span></span><span class="lf-clock" data-clock hidden></span></span>
+  <i class="lf-deal__left" aria-hidden="true"></i>
+</a>
+
 <header class="nav">
   <div class="wrap nav__in">
     <a class="brand" href="/" aria-label="Reelsmith home"><svg class="brand__mark" aria-hidden="true"><use href="#mark"/></svg><span>Reelsmith</span></a>
-    <a class="btn btn--sm lf-navbuy" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/">Get it for $20</a>
+    <a class="btn btn--sm lf-navbuy" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get it for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
   </div>
 </header>
 
@@ -39,20 +46,26 @@
 
 <section class="lf-hero">
   <div class="wrap">
-    <h1>Your app deserves a real launch film.</h1>
-    <div class="lf-hero__side">
-      <p>Give your AI agent this skill and the link to your app. It finds the story, writes the script and builds the whole video. You just say yes or no. Made for Instagram trial reels.</p>
-      <a class="btn btn--lg" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/">Get the skill for $20</a>
-      <p class="lf-small">Pay once. Instant download on Whop. Please read the <a href="/terms/">terms and refund policy</a>.</p>
+    <h1><span>Give your AI agent your app’s link.</span> <span>Get a launch film.</span></h1>
+    <p class="lf-hero__say">It audits your app, finds the story that sells it, writes the script and builds the whole video on your computer. You just say yes or no.</p>
+    <figure class="lf-screen">
+      <div class="lf-screen__frame" data-player data-full="/media/launch-film/launch-film.mp4">
+        <video muted loop playsinline preload="none" poster="/media/launch-film/launch-film.webp" src="/media/launch-film/launch-film-quiet.mp4" width="1280" height="720"></video>
+        <button type="button" class="lf-play"><svg aria-hidden="true"><use href="#sound"/></svg><span data-play-say>Play with sound</span></button>
+      </div>
+      <figcaption>This film was made with the skill you're downloading. 26 seconds.</figcaption>
+    </figure>
+    <div class="lf-hero__buy">
+      <a class="btn btn--lg" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get the skill for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
+      <p><span data-deal><b>$29 from 1 January.</b> </span>Pay once, make as many films as you like.</p>
+      <a class="lf-seen" href="#proof"><b>2 million views</b> on the film for our own app. See the numbers</a>
+      <p class="lf-small">Stuck? Message <a href="https://www.instagram.com/codesavan/">@codesavan</a>.</p>
+      <div class="lf-phone">
+        <p>On your phone? The skill runs on a computer.</p>
+        <button type="button" data-send>Send this page to my computer</button>
+      </div>
     </div>
   </div>
-  <figure class="wrap lf-screen">
-    <div class="lf-screen__frame" data-player>
-      <video preload="none" playsinline poster="/media/launch-film/launch-film.webp" src="/media/launch-film/launch-film.mp4" width="1280" height="720"></video>
-      <button type="button" class="lf-play"><svg aria-hidden="true"><use href="#play"/></svg>Play with sound</button>
-    </div>
-    <figcaption>This film was made with the skill you're downloading. 26 seconds, sound on.</figcaption>
-  </figure>
 </section>
 
 <section class="lf-proof" id="proof">
@@ -62,14 +75,14 @@
       <button type="button" class="lf-play"><svg aria-hidden="true"><use href="#play"/></svg>Play the reel</button>
     </div>
     <div class="lf-proof__body">
-      <h2><span>We made one for our own app.</span> <span>It got a million views.</span></h2>
-      <p class="lf-lede">This is the film for Veylit, our small Mac app, made the same way. 99.9% of those views came from people who don't follow us. These are screenshots of our own numbers, taken on 25 December 2026.</p>
+      <h2><span>We made one for our own app.</span> <span>It got two million views.</span></h2>
+      <p class="lf-lede">This is the film for Veylit, our small Mac app, made the same way. 99.9% of those views came from people who don't follow us. These are screenshots of our own numbers, taken on 28 December 2026.</p>
       <div class="lf-shots">
-        <figure><img src="/media/launch-film/ig-views.webp" alt="Instagram insights for the reel: 1,020,347 views, 0.1% from followers and 99.9% from non-followers" width="790" height="360" loading="lazy"><figcaption><b>1,020,347 views</b> on Instagram</figcaption></figure>
-        <figure><img src="/media/launch-film/ig-reactions.webp" alt="Instagram insights for the reel: 35,862 likes, 1,847 comments, 24,534 saves and 14,461 shares" width="790" height="360" loading="lazy"><figcaption><b>24,534 saves</b> and 14,461 shares</figcaption></figure>
-        <figure class="lf-shots__light"><img src="/media/launch-film/installs.webp" alt="Veylit's daily users chart, flat until 23 December, then 1,800 users on 24 December 2026" width="904" height="328" loading="lazy"><figcaption><b>More than 1,700 installs</b> in one day, 24 December</figcaption></figure>
+        <figure><img src="/media/launch-film/ig-views-2m.webp" alt="Instagram insights for the reel: 2,083,591 views, 0.1% from followers and 99.9% from non-followers" width="784" height="376" loading="lazy"><figcaption><b>2,083,591 views</b> on Instagram</figcaption></figure>
+        <figure><img src="/media/launch-film/ig-reactions-2m.webp" alt="Instagram insights for the reel: 81,887 likes, 4,309 comments, 53,717 saves and 31,191 shares" width="784" height="360" loading="lazy"><figcaption><b>53,717 saves</b> and 31,191 shares</figcaption></figure>
+        <figure class="lf-shots__light"><img src="/media/launch-film/installs-28dec.webp" alt="Veylit's daily users chart, flat until 23 December, then 3,621 users on 27 December 2026, with 5,535 users in total" width="1568" height="749" loading="lazy"><figcaption><b>More than 5,500 installs</b> since 24 December</figcaption></figure>
       </div>
-      <p class="lf-small">Veylit is a free app, and one film did this once. We can't promise your video gets the same.</p>
+      <p class="lf-small">Veylit is a free app, and this happened once. We can't promise your video gets the same.</p>
     </div>
   </div>
 </section>
@@ -77,27 +90,21 @@
 <section class="lf-steps" id="steps">
   <div class="wrap">
     <div class="lf-steps__top">
-      <h2>What it looks like when you use it</h2>
+      <h2>Watch it work on a real app</h2>
       <div class="lf-pick" role="group" aria-label="Show it in">
-        <button type="button" data-agent="Claude Code" aria-pressed="true">Claude Code</button>
-        <button type="button" data-agent="Codex" aria-pressed="false">Codex</button>
+        <button type="button" data-agent="claude" aria-pressed="true">Claude Code</button>
+        <button type="button" data-agent="codex" aria-pressed="false">Codex</button>
       </div>
     </div>
-    <figure>
-      <div class="demo" data-demo>
-        <div class="demo__stage" role="img" aria-label="A replay: you send the link to your app, the agent reads it and writes a script, you say no to one line and yes to the new one, you pick a voice speed, you say yes to the pictures, and the film renders behind the chat.">
-          <div class="demo__film"><video muted playsinline loop preload="none" poster="/media/launch-film/steps-film.webp" src="/media/launch-film/steps-film.mp4" tabindex="-1"></video><i class="demo__undrawn"></i></div>
-          <div class="demo__win">
-            <div class="demo__bar"><b data-name>Claude Code</b><ol><li>Script</li><li>Voice</li><li>Pictures</li><li>Film</li></ol></div>
-            <div class="demo__feed"><div class="demo__log"></div></div>
-            <div class="demo__type"><span data-type></span></div>
-          </div>
-          <svg class="demo__hand" viewBox="0 0 24 24"><path d="M5 2.5 19.5 13l-6.4.9 3.5 6.6-2.9 1.5-3.5-6.7L5 19.6z" fill="#fff" stroke="#07080b" stroke-width="1.3" stroke-linejoin="round"/></svg>
-        </div>
+    <div class="demo" data-demo data-app="claude">
+      <div class="demo__stage" role="img" aria-label="A replay inside your agent's own window. You paste one message with your link. It studies the website and the app, writes a brief, tries ten story ideas, writes and checks the script, lets you pick a voice speed, shows you pictures, changes one you don't like, then builds a wide and a tall film."></div>
+      <div class="demo__below">
         <button type="button" class="demo__pause" data-pause>Pause</button>
+        <div class="demo__chapters" role="group" aria-label="Jump to a step"></div>
+        <p class="demo__say"><b data-say-head>You paste one message.</b> <span data-say-more>Your link goes in it, and the work starts.</span></p>
       </div>
-      <figcaption>Sped up, using the Veylit film. The steps are the same in Claude Code and Codex.</figcaption>
-    </figure>
+    </div>
+    <p class="lf-small lf-steps__note">A sped-up replay, using the film we made for Veylit. The steps are the same in Claude Code and Codex.</p>
   </div>
 </section>
 
@@ -111,7 +118,9 @@
       </li>
       <li>
         <h3>Paste this into your agent</h3>
-        <div class="lf-say"><p data-say>Use the launch-film skill. I want a 60 second launch video for my app. Here is the website: [your link]. First check that my computer can do it.</p><button type="button" data-copy>Copy</button></div>
+        <label class="lf-mine"><span>Try it now with your app's link</span><input type="text" data-mine placeholder="yourapp.com" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="60" enterkeyhint="done"></label>
+        <div class="lf-say"><p data-say>Use the launch-film skill. I want a 60 second launch video for my app. Here is the website: <mark data-mine-out>[your link]</mark>. First check that my computer can do it.</p><button type="button" data-copy>Copy</button></div>
+        <p class="lf-small lf-ready" data-ready hidden>That's all you have to write. It works as soon as the skill is in your agent. <a data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/">Get it for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></a></p>
       </li>
       <li>
         <h3>Say yes or no</h3>
@@ -121,30 +130,84 @@
   </div>
 </section>
 
-<section class="lf-get" id="get">
+<section class="lf-why" id="why">
   <div class="wrap">
-    <div>
-      <h2>What you get</h2>
-      <ul class="ticks">
-        <li>The skill: how to find the story, write the script, plan the shots and time the sound</li>
-        <li>A film kit with a realistic laptop, phone and desk, camera moves, captions and sound</li>
-        <li>One command that installs everything: the video engine, a small 3D tool, the voice</li>
-        <li>A free English voice that works offline, or use your own, at three speeds to pick from</li>
-        <li>A strict checklist every step has to pass before you see it</li>
-        <li>A wide film, a tall film and covers, as normal video files you own</li>
-        <li>The mistakes we made, so your agent skips them</li>
-      </ul>
-      <p class="lf-small">No fill-in templates. If every film looked the same, nobody would watch yours.</p>
+    <div class="lf-why__say">
+      <h2>Why not use a free one?</h2>
+      <p>A free one makes a video of the idea you type in. If the idea is “show my app and its features”, that's the video you get, and people scroll past it.</p>
+      <p>This one starts with an audit of your app. It works out who it's for, what annoyed them before, and the one thing that makes people say “wait, what?” Then it tries ten stories and builds the one that sells it.</p>
+      <p class="lf-why__turn">You get the thinking that comes before a good video, and then the video.</p>
     </div>
-    <div>
-      <h2>What you need</h2>
-      <dl class="reqs">
-        <dt>AI agent</dt><dd>Claude Code or Codex, on your computer</dd>
-        <dt>Mac</dt><dd>M1 or newer, macOS 15 or newer, 8 GB memory, 6 GB free</dd>
-        <dt>Windows</dt><dd>Windows 11, 64-bit, 8 GB memory (16 is better), 6 GB free</dd>
-        <dt>Node.js</dt><dd>Free. Your agent can help you install it. One command then installs everything else.</dd>
-        <dt>Time</dt><dd>Your computer draws every frame. On a basic M1 Mac, one minute of film takes about 30 minutes for each shape.</dd>
+    <table class="lf-vs">
+      <caption class="vh">Free ones compared with this skill</caption>
+      <thead><tr><td></td><th scope="col">Free ones, usually</th><th scope="col">This skill</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Starts with</th><td>The idea you type</td><td>An audit of your app</td></tr>
+        <tr><th scope="row">The story</th><td>The first one that comes up</td><td>Ten ideas, then the one that sells</td></tr>
+        <tr><th scope="row">The words</th><td>A list of features</td><td>One person talking, and you approve every line</td></tr>
+        <tr><th scope="row">The picture</th><td>Flat shapes and text</td><td>Your app on a laptop and phone that look real</td></tr>
+        <tr><th scope="row">Checking</th><td>You, once it's finished</td><td>Every step, before you see it</td></tr>
+      </tbody>
+    </table>
+    <div class="lf-costs">
+      <h3>What a launch film costs</h3>
+      <dl>
+        <div class="is-us"><dt>This skill</dt><dd><b><span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s> once</b> Make ten films and it's <span data-each>$2</span> each.</dd></div>
+        <div><dt>Someone makes it for you</dt><dd><b>About $30 and up</b> Ten films cost $300 or more.</dd></div>
+        <div><dt>A video studio</dt><dd><b>Often thousands</b> For one minute.</dd></div>
       </dl>
+      <p class="lf-small">Prices we found in December 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section class="lf-kit" id="get">
+  <div class="wrap">
+    <h2>What you get for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></h2>
+    <svg width="0" height="0" class="lf-defs" aria-hidden="true"><defs><linearGradient id="k-sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a4c"/><stop offset=".55" stop-color="#d9793f"/><stop offset="1" stop-color="#f6c27a"/></linearGradient></defs></svg>
+    <ul>
+      <li><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><rect x="26" y="20" width="146" height="110" rx="10" class="k1"/><circle cx="38" cy="32" r="2.6" class="k3"/><circle cx="47" cy="32" r="2.6" class="k3"/><circle cx="56" cy="32" r="2.6" class="k3"/><rect x="38" y="44" width="122" height="34" rx="5" class="k2"/><rect x="38" y="86" width="54" height="32" rx="5" class="k2"/><rect x="98" y="86" width="62" height="32" rx="5" class="k2"/><rect x="46" y="54" width="50" height="5" rx="3" class="k3"/><rect x="46" y="64" width="34" height="5" rx="3" class="k3"/><g class="pop"><path d="M176 104l26 25" class="ln" stroke-width="9"/><circle cx="154" cy="80" r="35" class="lens"/><circle cx="154" cy="70" r="10" class="kd"/><path d="M134 100c0-12 9-18 20-18s20 6 20 18z" class="kd"/></g></svg><h3>An audit of your app</h3><p>Who it’s for, what annoys them, what to show.</p></li>
+      <li><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g opacity="0.55"><rect x="22" y="16" width="33" height="50" rx="5" class="k2"/><rect x="28" y="25" width="21" height="4" rx="2" class="k3"/><rect x="28" y="33" width="14" height="4" rx="2" class="k3"/><path d="M29 57l19-15" class="lns"/></g><g opacity="0.55"><rect x="63" y="16" width="33" height="50" rx="5" class="k2"/><rect x="69" y="25" width="21" height="4" rx="2" class="k3"/><rect x="69" y="33" width="14" height="4" rx="2" class="k3"/><path d="M70 57l19-15" class="lns"/></g><g opacity="0.55"><rect x="104" y="16" width="33" height="50" rx="5" class="k2"/><rect x="110" y="25" width="21" height="4" rx="2" class="k3"/><rect x="110" y="33" width="14" height="4" rx="2" class="k3"/><path d="M111 57l19-15" class="lns"/></g><g opacity="0.8"><rect x="145" y="16" width="33" height="50" rx="5" class="k2"/><rect x="151" y="25" width="21" height="4" rx="2" class="k3"/><rect x="151" y="33" width="14" height="4" rx="2" class="k3"/><path d="M152 57l19-15" class="lns"/></g><g opacity="0.8"><rect x="186" y="16" width="33" height="50" rx="5" class="k2"/><rect x="192" y="25" width="21" height="4" rx="2" class="k3"/><rect x="192" y="33" width="14" height="4" rx="2" class="k3"/><path d="M193 57l19-15" class="lns"/></g><g opacity="0.8"><rect x="22" y="78" width="33" height="50" rx="5" class="k2"/><rect x="28" y="87" width="21" height="4" rx="2" class="k3"/><rect x="28" y="95" width="14" height="4" rx="2" class="k3"/><path d="M29 119l19-15" class="lns"/></g><g opacity="0.8"><rect x="63" y="78" width="33" height="50" rx="5" class="k2"/><rect x="69" y="87" width="21" height="4" rx="2" class="k3"/><rect x="69" y="95" width="14" height="4" rx="2" class="k3"/><path d="M70 119l19-15" class="lns"/></g><g opacity="0.8"><rect x="145" y="78" width="33" height="50" rx="5" class="k2"/><rect x="151" y="87" width="21" height="4" rx="2" class="k3"/><rect x="151" y="95" width="14" height="4" rx="2" class="k3"/><path d="M152 119l19-15" class="lns"/></g><g opacity="0.8"><rect x="186" y="78" width="33" height="50" rx="5" class="k2"/><rect x="192" y="87" width="21" height="4" rx="2" class="k3"/><rect x="192" y="95" width="14" height="4" rx="2" class="k3"/><path d="M193 119l19-15" class="lns"/></g><g class="pop"><rect x="97" y="62" width="48" height="72" rx="7" class="kd"/><rect x="105" y="73" width="32" height="5" rx="2.5" class="kk"/><rect x="105" y="83" width="22" height="5" rx="2.5" class="kk"/><path d="M121 97l3.9 8 8.8 1.2-6.4 6.1 1.6 8.7-7.9-4.2-7.9 4.2 1.6-8.7-6.4-6.1 8.8-1.2z" class="kk"/></g></svg><h3>Ten story ideas</h3><p>Then the one that sells it.</p></li>
+      <li><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g transform="rotate(-3 116 76)"><rect x="66" y="10" width="104" height="130" rx="7" class="kt"/><rect x="80" y="28" width="74" height="5" rx="2.5" class="kp"/><rect x="80" y="41" width="60" height="5" rx="2.5" class="kp"/><rect x="80" y="54" width="70" height="5" rx="2.5" class="kp"/><g class="pop"><rect x="75" y="66" width="88" height="17" rx="4" class="kd"/><rect x="81" y="72" width="66" height="5" rx="2.5" class="kk"/></g><rect x="80" y="93" width="68" height="5" rx="2.5" class="kp"/><rect x="80" y="106" width="76" height="5" rx="2.5" class="kp"/><rect x="80" y="119" width="44" height="5" rx="2.5" class="kp"/></g><g class="pop"><circle cx="176" cy="118" r="16.5" class="ko"/><path d="M169.1 118.6l4.800000000000001 4.949999999999999 9.0-10.5" class="lnk" stroke-width="3.5999999999999996"/></g></svg><h3>A script</h3><p>You approve every line.</p></li>
+      <li><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><text x="26" y="39" class="tx">1.2x</text><g class="k3"><rect x="76" y="32.0" width="2.4" height="4.0" rx="1.2"/><rect x="80" y="28.4" width="2.4" height="11.3" rx="1.2"/><rect x="84" y="24.8" width="2.4" height="18.4" rx="1.2"/><rect x="88" y="23.1" width="2.4" height="21.9" rx="1.2"/><rect x="92" y="24.3" width="2.4" height="19.5" rx="1.2"/><rect x="96" y="28.2" width="2.4" height="11.6" rx="1.2"/><rect x="100" y="30.4" width="2.4" height="7.2" rx="1.2"/><rect x="104" y="25.6" width="2.4" height="16.7" rx="1.2"/><rect x="108" y="23.2" width="2.4" height="21.6" rx="1.2"/><rect x="112" y="23.8" width="2.4" height="20.5" rx="1.2"/><rect x="116" y="26.7" width="2.4" height="14.5" rx="1.2"/><rect x="120" y="30.6" width="2.4" height="6.9" rx="1.2"/><rect x="124" y="30.5" width="2.4" height="7.0" rx="1.2"/><rect x="128" y="29.5" width="2.4" height="9.0" rx="1.2"/><rect x="132" y="30.4" width="2.4" height="7.2" rx="1.2"/><rect x="136" y="31.9" width="2.4" height="4.2" rx="1.2"/><rect x="140" y="31.0" width="2.4" height="6.1" rx="1.2"/><rect x="144" y="31.7" width="2.4" height="4.5" rx="1.2"/><rect x="148" y="29.7" width="2.4" height="8.5" rx="1.2"/><rect x="152" y="26.6" width="2.4" height="14.9" rx="1.2"/><rect x="156" y="24.4" width="2.4" height="19.1" rx="1.2"/><rect x="160" y="24.7" width="2.4" height="18.6" rx="1.2"/><rect x="164" y="27.8" width="2.4" height="12.4" rx="1.2"/><rect x="168" y="31.2" width="2.4" height="5.6" rx="1.2"/><rect x="172" y="26.1" width="2.4" height="15.8" rx="1.2"/><rect x="176" y="22.8" width="2.4" height="22.3" rx="1.2"/><rect x="180" y="22.6" width="2.4" height="22.8" rx="1.2"/><rect x="184" y="25.3" width="2.4" height="17.4" rx="1.2"/><rect x="188" y="29.6" width="2.4" height="8.8" rx="1.2"/><rect x="192" y="30.4" width="2.4" height="7.3" rx="1.2"/><rect x="196" y="28.1" width="2.4" height="11.8" rx="1.2"/><rect x="200" y="28.1" width="2.4" height="11.8" rx="1.2"/><rect x="204" y="29.7" width="2.4" height="8.6" rx="1.2"/><rect x="208" y="31.5" width="2.4" height="4.9" rx="1.2"/></g><rect x="14" y="56" width="212" height="38" rx="10" class="k2"/><text x="26" y="80" class="tx on">1.25x</text><g class="kd pop"><rect x="76" y="66.4" width="2.4" height="17.2" rx="1.2"/><rect x="80" y="64.2" width="2.4" height="21.5" rx="1.2"/><rect x="84" y="64.8" width="2.4" height="20.3" rx="1.2"/><rect x="88" y="68.3" width="2.4" height="13.3" rx="1.2"/><rect x="92" y="72.4" width="2.4" height="5.2" rx="1.2"/><rect x="96" y="67.4" width="2.4" height="15.2" rx="1.2"/><rect x="100" y="64.4" width="2.4" height="21.2" rx="1.2"/><rect x="104" y="64.4" width="2.4" height="21.2" rx="1.2"/><rect x="108" y="67.0" width="2.4" height="15.9" rx="1.2"/><rect x="112" y="70.9" width="2.4" height="8.3" rx="1.2"/><rect x="116" y="71.9" width="2.4" height="6.2" rx="1.2"/><rect x="120" y="70.5" width="2.4" height="9.0" rx="1.2"/><rect x="124" y="71.1" width="2.4" height="7.9" rx="1.2"/><rect x="128" y="72.7" width="2.4" height="4.6" rx="1.2"/><rect x="132" y="72.1" width="2.4" height="5.8" rx="1.2"/><rect x="136" y="72.5" width="2.4" height="5.1" rx="1.2"/><rect x="140" y="71.3" width="2.4" height="7.4" rx="1.2"/><rect x="144" y="68.2" width="2.4" height="13.6" rx="1.2"/><rect x="148" y="65.7" width="2.4" height="18.5" rx="1.2"/><rect x="152" y="65.5" width="2.4" height="19.0" rx="1.2"/><rect x="156" y="68.1" width="2.4" height="13.8" rx="1.2"/><rect x="160" y="72.8" width="2.4" height="4.3" rx="1.2"/><rect x="164" y="67.9" width="2.4" height="14.1" rx="1.2"/><rect x="168" y="64.2" width="2.4" height="21.6" rx="1.2"/><rect x="172" y="63.4" width="2.4" height="23.3" rx="1.2"/><rect x="176" y="65.6" width="2.4" height="18.8" rx="1.2"/><rect x="180" y="69.7" width="2.4" height="10.5" rx="1.2"/><rect x="184" y="72.0" width="2.4" height="6.0" rx="1.2"/><rect x="188" y="69.3" width="2.4" height="11.4" rx="1.2"/><rect x="192" y="68.9" width="2.4" height="12.3" rx="1.2"/><rect x="196" y="70.3" width="2.4" height="9.5" rx="1.2"/></g><text x="26" y="121" class="tx">1.3x</text><g class="k3"><rect x="76" y="105.5" width="2.4" height="21.0" rx="1.2"/><rect x="80" y="108.5" width="2.4" height="14.9" rx="1.2"/><rect x="84" y="113.6" width="2.4" height="4.8" rx="1.2"/><rect x="88" y="109.2" width="2.4" height="13.6" rx="1.2"/><rect x="92" y="105.7" width="2.4" height="20.6" rx="1.2"/><rect x="96" y="105.1" width="2.4" height="21.7" rx="1.2"/><rect x="100" y="107.4" width="2.4" height="17.3" rx="1.2"/><rect x="104" y="111.1" width="2.4" height="9.7" rx="1.2"/><rect x="108" y="113.4" width="2.4" height="5.3" rx="1.2"/><rect x="112" y="111.5" width="2.4" height="8.9" rx="1.2"/><rect x="116" y="111.8" width="2.4" height="8.5" rx="1.2"/><rect x="120" y="113.3" width="2.4" height="5.4" rx="1.2"/><rect x="124" y="113.3" width="2.4" height="5.4" rx="1.2"/><rect x="128" y="113.3" width="2.4" height="5.4" rx="1.2"/><rect x="132" y="112.8" width="2.4" height="6.3" rx="1.2"/><rect x="136" y="109.8" width="2.4" height="12.4" rx="1.2"/><rect x="140" y="107.1" width="2.4" height="17.8" rx="1.2"/><rect x="144" y="106.4" width="2.4" height="19.2" rx="1.2"/><rect x="148" y="108.4" width="2.4" height="15.1" rx="1.2"/><rect x="152" y="112.9" width="2.4" height="6.2" rx="1.2"/><rect x="156" y="109.8" width="2.4" height="12.4" rx="1.2"/><rect x="160" y="105.7" width="2.4" height="20.6" rx="1.2"/><rect x="164" y="104.3" width="2.4" height="23.5" rx="1.2"/><rect x="168" y="106.0" width="2.4" height="20.1" rx="1.2"/><rect x="172" y="109.9" width="2.4" height="12.2" rx="1.2"/><rect x="176" y="113.7" width="2.4" height="4.6" rx="1.2"/><rect x="180" y="110.6" width="2.4" height="10.9" rx="1.2"/><rect x="184" y="109.7" width="2.4" height="12.6" rx="1.2"/></g></svg><h3>A voice</h3><p>Free and offline, or your own. Three speeds.</p></li>
+      <li><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><rect width="240" height="150" class="wall"/><path d="M150 0h34l-60 150H90z" class="ray"/><rect y="112" width="240" height="38" class="desk"/><path d="M28 112V84m0 12c-12-2-16-12-15-22 10 2 15 10 15 22zm0-10c1-13 8-20 18-22 1 12-6 20-18 22z" class="leaf"/><rect x="19" y="98" width="18" height="18" rx="3" class="pot"/><rect x="62" y="34" width="112" height="76" rx="6" class="kk"/><rect x="66" y="38" width="104" height="66" rx="3" fill="url(#k-sun)"/><path d="M66 84c22-9 40-7 56-2s32 3 48-4v23a3 3 0 0 1-3 3H69a3 3 0 0 1-3-3z" class="hill"/><path d="M50 110h136l8 9a3 3 0 0 1-3 4H45a3 3 0 0 1-3-4z" class="alu"/><path d="M104 110h28l-3 4h-22z" class="aluD"/><g class="pop"><rect x="196" y="62" width="30" height="60" rx="6" class="kk"/><rect x="199" y="65" width="24" height="54" rx="4" fill="url(#k-sun)"/></g></svg><h3>A film set</h3><p>A laptop, phone and desk that look real.</p></li>
+      <li><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><rect x="20" y="20" width="44" height="22" rx="6" class="k2"/><rect x="28" y="29" width="28" height="4" rx="2" class="k3"/><rect x="70" y="20" width="30" height="22" rx="6" class="k2"/><rect x="78" y="29" width="14" height="4" rx="2" class="k3"/><rect x="106" y="20" width="52" height="22" rx="6" class="k2"/><rect x="114" y="29" width="36" height="4" rx="2" class="k3"/><rect x="164" y="20" width="38" height="22" rx="6" class="k2"/><rect x="172" y="29" width="22" height="4" rx="2" class="k3"/><path d="M20 78q6 -13 12 0t12 0q6 -21 12 0t12 0q6 -21 12 0t12 0q6 -13 12 0t12 0q6 -14 12 0t12 0q6 -21 12 0t12 0q6 -20 12 0t12 0q6 -12 12 0t12 0" class="lnd"/><path d="M28 104v24" class="lns"/><circle cx="28" cy="116" r="6" class="k3"/><path d="M78 104v24" class="lns"/><circle cx="78" cy="116" r="6" class="kd"/><path d="M114 104v24" class="lns"/><circle cx="114" cy="116" r="6" class="k3"/><path d="M142 104v24" class="lns"/><circle cx="142" cy="116" r="6" class="k3"/><path d="M172 104v24" class="lns"/><circle cx="172" cy="116" r="6" class="kd"/><path d="M198 104v24" class="lns"/><circle cx="198" cy="116" r="6" class="k3"/><g class="pop"><path d="M114 10v130" class="lnw"/><path d="M107 6h14v7l-7 7-7-7z" class="kt"/></g></svg><h3>Music and captions</h3><p>Timed to what’s on screen.</p></li>
+      <li><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><rect x="30" y="16" width="180" height="25" rx="7" class="k2"/><rect x="64" y="26" width="112" height="5" rx="2.5" class="k3"/><g class="pop"><circle cx="47" cy="28.5" r="8.03" class="ko"/><path d="M43.642 28.792l2.336 2.409 4.38-5.109999999999999" class="lnk" stroke-width="1.752"/></g><rect x="30" y="47" width="180" height="25" rx="7" class="k2"/><rect x="64" y="57" width="88" height="5" rx="2.5" class="k3"/><g class="pop"><circle cx="47" cy="59.5" r="8.03" class="ko"/><path d="M43.642 59.792l2.336 2.409 4.38-5.109999999999999" class="lnk" stroke-width="1.752"/></g><rect x="30" y="78" width="180" height="25" rx="7" class="k2"/><rect x="64" y="88" width="120" height="5" rx="2.5" class="k3"/><circle cx="47" cy="90.5" r="8" class="kd"/><path d="M43.4 90.6a3.7 3.7 0 1 1 1.4 2.9m-2.2.6 2.3-.7-.5-2.3" class="lnk" stroke-width="1.7"/><rect x="30" y="109" width="180" height="25" rx="7" class="k2"/><rect x="64" y="119" width="96" height="5" rx="2.5" class="k3"/><g class="pop"><circle cx="47" cy="121.5" r="8.03" class="ko"/><path d="M43.642 121.792l2.336 2.409 4.38-5.109999999999999" class="lnk" stroke-width="1.752"/></g></svg><h3>Strict checks</h3><p>Every step has to pass before you see it.</p></li>
+      <li><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><rect x="16" y="26" width="152" height="86" rx="8" fill="url(#k-sun)"/><path d="M16 84c34-12 58-8 82-2s46 4 70-6v28a8 8 0 0 1-8 8H24a8 8 0 0 1-8-8z" class="hill"/><path d="M82 55v28l24-14z" class="kt"/><g class="pop"><rect x="146" y="14" width="66" height="116" rx="11" class="kk"/><rect x="150" y="18" width="58" height="108" rx="8" fill="url(#k-sun)"/><path d="M150 92c12-6 24-6 34-3s16 2 24-2v31a8 8 0 0 1-8 8h-42a8 8 0 0 1-8-8z" class="hill"/><path d="M172 58v24l20-12z" class="kt"/></g><rect x="16" y="122" width="34" height="16" rx="4" class="k2"/><rect x="56" y="122" width="34" height="16" rx="4" class="kd"/><rect x="96" y="122" width="34" height="16" rx="4" class="k2"/></svg><h3>Your finished film</h3><p>Wide, tall and covers. Normal files you own.</p></li>
+    </ul>
+    <p class="lf-kit__more">One command installs it all. The mistakes we made are written down inside too, so your agent skips them. There are no fill-in templates, because if every film looked the same, nobody would watch yours.</p>
+  </div>
+</section>
+
+<section class="lf-get" id="price">
+  <div class="wrap">
+    <div class="lf-box">
+      <div class="lf-box__buy">
+        <h2>Launch Film Skill</h2>
+        <p class="lf-cost"><b data-price>$20</b> <s class="was" data-deal><span class="vh">going up to </span>$29</s> <span>once</span></p>
+        <div class="lf-ends" data-deal>
+          <p data-ends-say>The price goes up in</p>
+          <p class="lf-clock lf-clock--big" data-clock hidden></p>
+          <p class="lf-small">From 1 January the same download costs $9 more. $20 ends 31 December, 11:59 pm New York time.</p>
+        </div>
+        <a class="btn btn--lg btn--full" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get the skill for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
+        <p class="lf-small">Instant download on Whop. <a href="/terms/">Terms</a></p>
+        <div class="lf-phone">
+        <p>On your phone? The skill runs on a computer.</p>
+        <button type="button" data-send>Send this page to my computer</button>
+      </div>
+      </div>
+      <div class="lf-box__need">
+        <h3>Check your computer can run it</h3>
+        <dl class="reqs">
+          <dt>AI agent</dt><dd>Claude Code or Codex, on your computer</dd>
+          <dt>Mac</dt><dd>M1 or newer, macOS 15 or newer, 8 GB memory, 6 GB free</dd>
+          <dt>Windows</dt><dd>Windows 11, 64-bit, 8 GB memory (16 is better), 6 GB free</dd>
+          <dt>Node.js</dt><dd>Free. Your agent can help you install it. One command then installs everything else.</dd>
+          <dt>Time</dt><dd>Your computer draws every frame. On a basic M1 Mac, one minute of film takes about 30 minutes for each shape.</dd>
+        </dl>
+        <p class="lf-small">Not sure about yours? Ask <a href="https://www.instagram.com/codesavan/" target="_blank" rel="noopener">@codesavan</a> before you buy.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -153,6 +216,11 @@
   <div class="wrap">
     <h2>Before you buy</h2>
     <div class="faq">
+      <details><summary>What happens after I pay?</summary><div><p>You go straight to your download on Whop: one zip. Whop also emails you a link back to it. Unzip it, put the folder where your agent keeps its skills, and paste the first message. The start page inside shows you where.</p></div></details>
+      <details data-deal><summary>Is the price really going up?</summary><div><p>Yes. It has been $20 since we launched on 25 December 2026. When 31 December ends in New York it becomes $29, for everyone, and this page changes by itself. If you buy now, you keep it for the $20 you paid.</p></div></details>
+      <details><summary>Can I buy on my phone?</summary><div><p>Yes. Pay on your phone, then open the email from Whop on your computer, or sign in at whop.com with the same email, and download it there. The skill needs a computer to run.</p></div></details>
+      <details><summary>How long does the first film take?</summary><div><p>Setup is one command and about a 1 GB download. Then you go through the script, the voice and the pictures with your agent, at your own speed. On a basic M1 Mac, a one-minute film then takes about 30 minutes to draw for each shape, wide and tall. Newer computers are faster. You can stop and carry on later.</p></div></details>
+      <details><summary>Will it look AI-made?</summary><div><p>Judge it yourself: the film at the top of this page was made with it. It uses a realistic laptop, phone and desk with your real app on the screen, not cartoon shapes on a gradient. The script is written like one person telling a friend, and you can say no to any line.</p></div></details>
       <details><summary>I can't code or edit video. Can I use it?</summary><div><p>Yes. You talk and your agent does the work. You do need to be fine with installing something on your computer. If you want a hand, message <a href="https://www.instagram.com/codesavan/">@codesavan on Instagram</a>. You'll get a reply right away, or within 6 hours at most.</p></div></details>
       <details><summary>Where should I post the video?</summary><div><p>It's made for Instagram trial reels. When you post, turn on "Trial" and Instagram shows the reel to people who don't follow you first. That's how a small account gets seen by strangers. Your agent walks you through it.</p><p>The same tall video fits TikTok and YouTube Shorts too. We've only measured it on Instagram so far. You also get a wide one for your website, X and YouTube.</p></div></details>
       <details><summary>What if it doesn't work for me?</summary><div><p>Message @codesavan on Instagram and we'll help you finish. If your computer meets the list above and we still can't get it running, you get your money back. The rest is in the <a href="/terms/#refunds">refund policy</a>.</p></div></details>
@@ -165,12 +233,19 @@
 
 <section class="lf-end">
   <div class="wrap">
-    <h2><span>You built the app.</span> <span>Go make people want it.</span></h2>
-    <a class="btn btn--lg" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/">Get the skill for $20</a>
+    <h2><span>You built <span data-yours>the app</span>.</span> <span>Go make people want it.</span></h2>
+    <p class="lf-end__say">Good apps go unseen every day because nobody told their story. Yours has one. Go and find it.</p>
+    <a class="btn btn--lg" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/"><span>Get the skill for <span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></span></a>
+    <p data-deal><span data-ends-say>The price goes up in</span> <span class="lf-clock" data-clock hidden></span></p>
   </div>
 </section>
 
 </main>
+
+<div class="lf-bar" data-bar inert>
+  <p><b><span data-price>$20</span> <s class="was" data-deal><span class="vh">going up to </span>$29</s></b> <span data-deal>$29 from 1 January</span></p>
+  <a class="btn" data-buy="launch-film" href="https://whop.com/checkout/plan_gE2cDh7pOqWj4/">Get the skill</a>
+</div>
 
 <footer class="foot">
   <div class="wrap foot__in">
@@ -180,6 +255,7 @@
 </footer>
 
 <script src="/launch-film/film.js" defer></script>
+<script src="/launch-film/demo.js" defer></script>
 <script src="/stats.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
