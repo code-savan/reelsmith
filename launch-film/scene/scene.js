@@ -11,38 +11,14 @@
      /scene-shown (they got a scene) and /scene-finished (they reached the offer). */
   function count(name) { if (window.stat) window.stat("/scene-" + name); }
 
-  /* The price goes up at the same moment as on /launch-film. Keep these two in step (launch-film/film.js). */
-  var NOW = "https://whop.com/checkout/plan_gE2cDh7pOqWj4/";
-  var DEAL = { ends: Date.UTC(2027, 0, 1, 4, 59), price: "$29", link: "https://whop.com/checkout/plan_i31V7gXuUjYXz/" }, clock, over = false;
-  function draw(e, units) {
-    if (e.children.length !== units.length) e.innerHTML = units.map(function () { return "<span><b></b><i></i></span>"; }).join("");
-    var big = e.classList.contains("lf-clock--big");
-    units.forEach(function (u, i) { var c = e.children[i]; c.firstChild.textContent = u[0]; c.lastChild.textContent = big ? u[2] : u[1]; });
-    e.hidden = false;
-  }
-  function tick() {
-    var left = Math.ceil((DEAL.ends - Date.now()) / 1000);
-    if (left <= 0) {
-      clearInterval(clock); over = true; body.classList.add("is-over");
-      all("[data-deal]", function (e) { e.hidden = true; });
-      all("[data-price]", function (e) { e.textContent = DEAL.price; });
-      all("a[data-buy]", function (e) { e.href = DEAL.link; });
-      return;
-    }
-    var two = function (n) { return (n < 10 ? "0" : "") + n; }, d = Math.floor(left / 86400);
-    var units = [[d, "d", d === 1 ? "day" : "days"], [two(Math.floor(left / 3600) % 24), "h", "hours"], [two(Math.floor(left / 60) % 60), "m", "min"], [two(left % 60), "s", "sec"]];
-    all("[data-clock]", function (e) { draw(e, units); });
-    var heat = left <= 21600 ? 4 : left <= 86400 ? 3 : left <= 172800 ? 2 : 1;
-    [2, 3, 4].forEach(function (n) { body.classList.toggle("heat-" + n, heat === n); });
-    if (heat === 4) all("[data-deal-say]", function (e) { e.textContent = "for the last few hours"; });
-  }
+  /* The price and the checkout link. /launch-film has them in its HTML: change both together. */
+  var BUY = "https://whop.com/checkout/plan_i31V7gXuUjYXz/", PRICE = '$29 <s class="was"><span class="vh">not </span>$40</s>';
   function buyLink(kind, id) {
-    return '<a data-track="' + id + '" class="btn btn--lg btn--full' + (kind === "ghost" ? " btn--ghost" : "") + '" data-buy href="' + (over ? DEAL.link : NOW) + '"><span>Get the skill for <span data-price>' + (over ? DEAL.price : "$20") + '</span> <s class="was" data-deal' + (over ? " hidden" : "") + '><span class="vh">going up to </span>$29</s></span></a>';
+    return '<a data-track="' + id + '" class="btn btn--lg btn--full' + (kind === "ghost" ? " btn--ghost" : "") + '" data-buy href="' + BUY + '"><span>Get the skill for ' + PRICE + "</span></a>";
   }
   function buyBox(kind) {
-    return '<div class="sc-buy" data-buybox-in><div class="sc-buy__clock" data-deal><p><b>$20</b> <s class="was"><span class="vh">going up to </span>$29</s> <span data-deal-say>until 31 December</span></p><div class="lf-clock lf-clock--big" data-clock hidden></div></div>' +
-      buyLink(kind, kind === "scene" ? "buy-offer" : "buy-nothing-built") + '<p class="lf-small">' + (kind === "scene" ? (phone ? "Buy on your phone, make the film on your computer. " : "") + "Whop emails you the link to download it. " : "") +
-      '<span data-deal><b>$29 from 1 January.</b> </span>Pay once, make as many films as you like.</p></div>';
+    return '<div class="sc-buy" data-buybox-in>' + buyLink(kind, kind === "scene" ? "buy-offer" : "buy-nothing-built") + '<p class="lf-small">' +
+      (kind === "scene" ? (phone ? "Buy on your phone, make the film on your computer. " : "") + "Whop emails you the link to download it. " : "") + "Pay once, make as many films as you like.</p></div>";
   }
 
   /* The three questions about their computer */
@@ -190,8 +166,7 @@
       if (tapped) count("shown");
     }
     if (tapped && s.view === "new") count("finished");
-    clearInterval(clock); if (!over) clock = setInterval(tick, 1000);
-    tick(); watchBuy(s);
+    watchBuy(s);
 
     /* Put the next thing in front of them */
     if (sameScene) {
@@ -308,7 +283,6 @@
 
   all("[data-buybox]", function (e) { e.innerHTML = buyBox(e.dataset.buybox); });
   addEventListener("popstate", function () { show(read(), false); });
-  addEventListener("pageshow", tick);
   show(read(), false);
   document.documentElement.classList.remove("sc-wait");
 })();

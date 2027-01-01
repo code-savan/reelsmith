@@ -1,6 +1,6 @@
 /* /launch-film/scene: left is always a real film, right is always the words. Phones stack them. */
 .sc-wait .sc-main{visibility:hidden}
-.sc{--strip:0px;-webkit-tap-highlight-color:transparent;display:flex;flex-direction:column;min-height:100svh}
+.sc{-webkit-tap-highlight-color:transparent;display:flex;flex-direction:column;min-height:100svh}
 .sc .nav{background:var(--bg)}
 .sc .nav__in{justify-content:space-between}
 .sc button,.sc .btn{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -88,7 +88,6 @@
 .sc-end .btn--full{white-space:normal;text-align:center}
 .sc-buy{margin:22px 0 12px;padding:20px;border-radius:20px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line-2)}
 .sc-buy .lf-small{padding-top:14px}
-.sc-buy__clock p b{font:700 26px/1 var(--f-display)}
 .sc-more a{text-decoration-color:var(--text-3)}
 
 /* Our film, with notes */
@@ -114,15 +113,11 @@
 .sc-later h3{margin-bottom:12px;font-size:28px}
 
 /* The buy bar */
-.sc-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:11px 0 calc(11px + env(safe-area-inset-bottom));background:#12151c;border-top:2px solid var(--heat);visibility:hidden;transform:translateY(100%);transition:transform .24s var(--ease),visibility 0s .24s}
+.sc-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:11px 0 calc(11px + env(safe-area-inset-bottom));background:#12151c;border-top:1px solid var(--line-2);visibility:hidden;transform:translateY(100%);transition:transform .24s var(--ease),visibility 0s .24s}
 .sc-bar.is-up{visibility:visible;transform:none;transition:transform .28s var(--ease)}
 .sc-bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 22px}
 .sc-bar p{margin:0;display:flex;align-items:center;gap:6px 20px;line-height:1.2;color:var(--text-2)}
 .sc-bar b{font:700 23px/1 var(--f-display);color:var(--text)}
-.sc-bar .lf-clock b{font:inherit;color:inherit}
-.sc-bar .lf-clock span{min-width:42px;justify-content:center;padding:6px 7px;border-radius:7px;background:var(--heat);color:var(--heat-ink)}
-.sc-bar .sc-bar__over{display:none}
-.is-over .sc-bar .sc-bar__over{display:flex}
 
 @media (hover:hover) and (pointer:fine){
   .sc-link:hover{color:var(--text)}
@@ -166,12 +161,9 @@
 }
 @media (max-width:559px){
   .sc-bar p{display:block;font-size:14.500px}
-  .sc-bar__say{display:block;padding-bottom:6px}
   .sc-bar b{font-size:20px}
-  .sc-bar .lf-clock span{min-width:33px;padding:4px 4px;font-size:14.500px}
   .sc-bar .btn{padding:0 18px}
 }
-@media (max-width:359px){.sc-bar [data-deal-say]{display:none}}
 
 /* Motion */
 @media (prefers-reduced-motion:no-preference){
