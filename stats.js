@@ -5,7 +5,7 @@
      /buy-button-clicked        any buy button, on any page
      /buy-after-quiz            any buy button, pressed by someone who opened the quiz
      /scene-...                 the quiz (launch-film/scene): shown, finished, buy-clicked
-   Pages are called home, launch-film, scene and terms. The free plan stops at 50,000 of these a month. */
+   Pages are called home, launch-film, scene, brands and terms. The free plan stops at 50,000 of these a month. */
 (function () {
   "use strict";
   var page = location.pathname.replace(/index\.html$/, "").split("/").filter(Boolean).pop() || "home";
